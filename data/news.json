@@ -1,7 +1,137 @@
 {
-  "updatedAt": null,
-  "provider": null,
-  "model": null,
-  "items": [],
-  "seenUrls": []
+  "updatedAt": "2026-12-20T07:42:36.456Z",
+  "provider": "Gemini",
+  "model": "gemini-3.1-flash-lite-preview",
+  "items": [
+    {
+      "id": "ai-1797752556456-0cxfc",
+      "cat": "Cine & TV",
+      "date": "2026-12-20T02:44:21.000Z",
+      "headline": "El romance que nació de la ficción",
+      "text": "Ryan Gosling y Eva Mendes comenzaron su relación en 2011 tras conocerse en el rodaje de 'Cruce de caminos', donde interpretaban a una pareja, pasando de la ficción a la realidad al darse cuenta de que no querían dejar de ser una familia.",
+      "fullText": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+      "source": "Hacker News · Gemini",
+      "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+      "q": "¿En qué película se conocieron Ryan Gosling y Eva Mendes?",
+      "opts": [
+        "Cruce de caminos",
+        "La La Land",
+        "Drive",
+        "Blade Runner 2049"
+      ],
+      "ans": 0,
+      "exp": "La película 'Cruce de caminos' (The Place Beyond the Pines) fue el escenario donde ambos actores iniciaron su relación sentimental."
+    },
+    {
+      "id": "ai-1797752556456-pv3ll",
+      "cat": "Ciencia",
+      "date": "2026-12-19T20:43:28.000Z",
+      "headline": "Un 'dragón' diminuto de hace 156 millones de años",
+      "text": "Investigadores descubrieron un reptil prehistórico de apenas 45 centímetros de longitud que habitó Norteamérica hace 156 millones de años, destacando por tener dos cuernos simétricos en la parte posterior de su cabeza.",
+      "fullText": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+      "source": "TechCrunch AI · Gemini",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "q": "¿Qué característica física inusual tenía este reptil prehistórico descubierto recientemente?",
+      "opts": [
+        "Dos cuernos en la parte posterior de la cabeza",
+        "Alas membranosas",
+        "Una cola con púas",
+        "Escamas bioluminiscentes"
+      ],
+      "ans": 0,
+      "exp": "El hallazgo describe a un pequeño reptil con dos protuberancias óseas similares a cuernos en la parte trasera de su cráneo."
+    },
+    {
+      "id": "ai-1797752556456-hv73c",
+      "cat": "Tech",
+      "date": "2026-12-19T15:00:00.000Z",
+      "headline": "La escasez de memoria que marcará el 2027",
+      "text": "La demanda de inteligencia artificial es tan alta que Micron ya ha vendido toda su producción de memoria HBM (High Bandwidth Memory) prevista para el año 2027, lo que augura una escasez global de DRAM.",
+      "fullText": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover.\n\nThis was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got even angrier about all of it: the data centers, the money, and the tech CEOs lined up at the White House.\n\nAnthropic went from a sleepy enterprise company to a public one, Nvidia’s Jensen Huang went from the face of the industry to the star of a congressional hearing, and now a new Democratic Congress is pledging to hold the tech industry accountable.\n\nSo Hayden and I looked back at all of it and made some predictions about what comes next.\n\nA quick heads up: on January 7, we’re taking over the Brooklyn Bowl in Las Vegas for a live Decoder at CES with Billboard’s Kristin Robinson, digging into the future of tech and entertainment.\n\nI’ll also be joined by Rick Osterloh, Google’s senior vice president of platforms and devices. There’s a lot of ground to cover, especially at CES, and I’m excited to sit down with him.\n\nThen stick around, because The Vergecast is taking the stage right after. It’s free, but you’ll need to RSVP at theverge.com/decoderlive . There’ll be bowling, food, and free drinks — and frankly, after a day on the CES floor, you’re going to need the drinks.\n\nAnd as always, don’t forget to subscribe to Decoder on YouTube, where we put out new episodes every Monday and Thursday.",
+      "source": "The Verge AI · Gemini",
+      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "q": "¿Qué tipo de memoria está agotando su producción para 2027 debido a la IA?",
+      "opts": [
+        "HBM",
+        "DDR3",
+        "Flash NAND",
+        "SRAM"
+      ],
+      "ans": 0,
+      "exp": "La memoria HBM es fundamental para los procesadores de IA, y su alta demanda está absorbiendo la capacidad de fabricación de empresas como Micron."
+    },
+    {
+      "id": "ai-1797752556456-y7365",
+      "cat": "IA",
+      "date": "2026-12-19T21:28:08.000Z",
+      "headline": "IA que se niega a trabajar con biología",
+      "text": "El modelo de lenguaje Opus 5.5 ha comenzado a rechazar tareas relacionadas con código que tenga cualquier tipo de conexión con la biología, una restricción de seguridad que ha sorprendido a los desarrolladores.",
+      "fullText": "La vida de Ryan Gosling cambió para siempre durante el rodaje de 'Cruce de caminos' , la película en cuyo rodaje conoció a Eva Mendes . Allí interpretaban a una pareja, algo que acabaría trasladándose a la vida real, iniciando en 2011 una relación que todavía hoy perdura.\n\n\"Hubo momentos en que estábamos fingiendo ser una familia y ya no quería seguir fingiendo\" , recuerda Gosling en GQ sobre el rodaje del largometraje de Derek Ciafrance . La chispa fue entonces más allá de lo que requerían sus personajes y el actor añadió al respecto lo siguiente: \" Me di cuenta de la suerte que tenía de vivir así\".\n\n\"No es vuestro trabajo\": Ryan Gosling deja claro quiénes tienen que mantener las salas de cine vivas, y creo que tiene más razón que un santo\n\nEl propio Gosling ha hecho una confesión muy personal sobre su deseo de ser padre: \" No creía que fuera a tener hijos antes de conocerla, y entonces me di cuenta de que no quería tener hijos con nadie más que con Eva \". Una sensación tan poderosa que ya en 2014 era padre de Esmeralda Amada Gosling, mientras que dos años más tarde nacía Amada Lee Gosling, la segunda y última hija que el actor ha tenido con Mendes.\n\nGosling ha alabado en multitud de ocasiones a Mendes a lo largo de los años, quien curiosamente decidió retirarse de la actuación tras participar en 'Lost River' , el primer (y por ahora único) largometraje escrito y dirigido por su marido. Eso sí, no se arrepiente para nada de su decisión, pues ha confesado que no lo echa de menos .\n\nAdemás, Gosling ha reconocido que ha dado un nuevo rumbo a su carrera pensando en su familia, pues \" ya no quiero coger papeles que me lleven a lugares oscuros \". En su lugar da prioridad a personajes cuya preparación le permita disfrutar junto a sus seres queridos.\n\nPor su parte, Gosling pasa por uno de los mejores momentos de su carrera , pues este año ha disfrutado de un gran éxito con 'Proyecto salvación' , por la que no sería tan raro que consiguiera su cuarta nominación al Óscar. Anteriormente fue aspirante por 'Half Nelson' , 'La La Land' y 'Barbie' , pero todavía nunca ha conseguido la preciada estatuilla que entrega la Academia de Hollywood.\n\nEn Espinof | Las 9 mejores películas de Ryan Gosling",
+      "source": "Espinof · Gemini",
+      "url": "https://www.espinof.com/actores-y-actrices/ryan-gosling-su-esposa-actriz-eva-mendes-estabamos-fingiendo-ser-familia-no-queria-seguir-fingiendo",
+      "q": "¿Qué tipo de código se niega a procesar el modelo Opus 5.5?",
+      "opts": [
+        "Código relacionado con la biología",
+        "Código de criptomonedas",
+        "Código de videojuegos",
+        "Código de sistemas operativos"
+      ],
+      "ans": 0,
+      "exp": "El modelo ha implementado filtros estrictos que bloquean cualquier solicitud que sea 'biológicamente adyacente' por motivos de seguridad."
+    },
+    {
+      "id": "ai-1797752556456-8jrfl",
+      "cat": "Ciencia",
+      "date": "2026-12-19T17:15:11.000Z",
+      "headline": "El misterio de los electrodomésticos submarinos",
+      "text": "En 2017, exploradores submarinos descubrieron a 1500 metros de profundidad contenedores de carga llenos de electrodomésticos, un hallazgo que inicialmente confundieron con un naufragio histórico.",
+      "fullText": "Cuando un equipo de exploración submarina detecta con el sonar un gran objeto rodeado de restos en el fondo marino, la primera hipótesis suele apuntar a un naufragio. Eso llevó en 2017 a la Administración Nacional Oceánica y Atmosférica de Estados Unidos (NOAA) a descender hasta unos 1.500 metros de profundidad en el golfo de México. Sin embargo, su vehículo operado por control remoto (ROV) no encontró ningún pecio, sino un campo de electrodomésticos semienterrados en el sedimento: lavadoras, frigoríficos, arcones congeladores y lavavajillas caídos de un contenedor marítimo. \"Esto es un poco surrealista\", comentó un miembro de la expedición.\n\nLas imágenes las grabó el ROV 'Deep Discoverer' el 14 de diciembre de 2017, durante una inmersión retransmitida en directo que alcanzó los 1.567,6 metros de profundidad máxima. El vídeo pasó después al archivo oficial de la NOAA con el título 'Deep Clean' y ha vuelto a hacerse viral a finales de 2026.\n\nAustria explora la mina de sal más antigua del mundo y encuentra un laberinto de hace 7.300 años\n\nCómo llegó allí el contenedor de 40 pies (unos 12 metros) sigue sin confirmarse. Aunque los investigadores plantearon que pudo caer por la borda con mal tiempo, los registros de la inmersión no identifican el barco ni prueban la causa. Sí recogen las marcas de identificación del contenedor, que podrían ayudar a rastrearlo y a estimar cuándo llegó al fondo. Al faltar el embalaje, el equipo sospecha que la carga iba a reciclaje. En el directo, un espectador estableció febrero de 1993 como la fecha más temprana de fabricación de algunas máquinas, un dato que no dice cuándo se hundieron. Parte de los aparatos estaban cubiertos de sedimento y otros ya servían de refugio para fauna de aguas profundas.\n\nLa World Shipping Council estima que en 2025 se perdieron en el mar 1.478 contenedores , el 0,0005% de los unos 280 millones transportados. Algunas pérdidas de este tipo se han vuelto célebres: 28.800 patitos de goma cayeron al Pacífico en 1992 y la ciencia aún los rastrea.\n\nEl cambio climático tiene un efecto silencioso en tu taza de café: está degradando su sabor\n\nAun así, lo que más abunda en las costas del mundo es mucho más corriente que una carga de lavadoras. Para concretarlo, un equipo de la Universidad de Plymouth (Reino Unido) y el Centro de Investigación en Oceanografía de la Agencia Nacional de Investigación e Innovación (BRIN) de Yakarta (Indonesia) analizó 355 estudios sobre más de 5.300 tramos costeros en 112 países (18 de ellos, estimados a partir de sus vecinos), en un estudio publicado en 'One Earth' en mayo de 2026. El trabajo recuerda que cada año acaban en el medio ambiente unos 20 millones de toneladas de plásticos en todo el mundo.\n\nLos envases de alimentos encabezan la lista: figuran entre los tres objetos más frecuentes en el 53% de los países estudiados, seguidos por los tapones y tapas (51%) y las botellas de plástico (51%). Si se agrupan todos los plásticos de comida y bebida, están entre los tres más abundantes en el 93% de los países. A distancia llegan las bolsas de plástico (40%) y las colillas (38%), y los productos de pesca y transporte marítimo alcanzan el 34%.",
+      "source": "Xataka Ciencia · Gemini",
+      "url": "https://www.xatakaciencia.com/geologia/surrealista-investigadores-aguas-profundas-descubren-contenedores-transporte-llenos-electrodomesticos-a-profundidad-1500-metros",
+      "q": "¿A qué profundidad se encontraron los contenedores con electrodomésticos?",
+      "opts": [
+        "1500 metros",
+        "500 metros",
+        "3000 metros",
+        "100 metros"
+      ],
+      "ans": 0,
+      "exp": "El sonar detectó grandes objetos que parecían restos de un naufragio, pero resultaron ser carga perdida de un buque comercial."
+    },
+    {
+      "id": "ai-1797752556456-idid0",
+      "cat": "Cine & TV",
+      "date": "2026-12-19T09:50:47.000Z",
+      "headline": "El regreso a Hogwarts convence a la crítica",
+      "text": "Las primeras reacciones a la nueva serie de 'Harry Potter' de HBO han sido muy positivas, con críticos señalando que los fans del universo creado por J.K. Rowling estarán muy satisfechos con la adaptación.",
+      "fullText": "Un reciente informe del Instituto de Investigación de Capgemini, Frontier AI and cybersecurity: Building machine-speeddefense in theagentic era , pone de relieve el creciente desafío que supone responder con suficiente rapidez a un número cada vez mayor de ciberamenazas. La compañía encuestó a 1.050 directivos de organizaciones con ingresos anuales superiores a 1.000 millones de dólares, pertenecientes a 13 sectores y distribuidas en 14 países de Norteamérica, Sudamérica, Europa, Asia y Australia. El estudio se complementó con 12 entrevistas cualitativas a altos directivos de organizaciones líderes a nivel mundial y trabajo de investigación documental, para confirmar lo que ya sabemos: la IA ha cambiado la reglas de la ciberseguridad .\n\nLa IA de frontera está intensificando esta presión al permitir detectar vulnerabilidades con mayor rapidez, mientras que los últimos avances han puesto de manifiesto debilidades en los sistemas criptográficos . Las conclusiones del estudio destacan la importancia de priorizar y corregir las vulnerabilidades con mayor rapidez, gestionar los costes de la ciberdefensa impulsada por IA y mantener el control sobre sistemas cada vez más autónomos para reforzar la ciberresiliencia.\n\nLa IA de frontera está cambiando las reglas de la ciberseguridad\n\nEl estudio apunta a una posible brecha entre la detección y la corrección de vulnerabilidades a medida que avanzan las capacidades de la IA de frontera, y revela que el 85% de las organizaciones teme verse desbordado por la gestión y corrección de vulnerabilidades. Según el informe, a medida que se acelera su detección, las empresas deberán centrarse en aquellas debilidades que supongan un mayor riesgo y corregirlas con mayor rapidez.\n\nLos recientes avances en IA de frontera también demuestran su potencial para descubrir debilidades matemáticas en los diseños criptográficos. A medida que evolucionen estas capacidades, podrían acelerar la detección y explotación de vulnerabilidades en los sistemas existentes, especialmente en aquellos que dependen de implementaciones criptográficas débiles o protocolos de seguridad obsoletos. Junto con los avances en computación cuántica, estos desarrollos refuerzan la necesidad de que las organizaciones mejoren su agilidad criptográfica y adapten sus mecanismos de defensa a las amenazas emergentes.\n\n“La IA de frontera está cambiando las reglas de la ciberseguridad, desplazando el reto de detectar vulnerabilidades al de responder a ellas con suficiente rapidez”, explica Karine Brunet, Chief Operations and Delivery Officer de Capgemini y miembro del Comité Ejecutivo del Grupo. “La prioridad debe ser transformar un mayor conocimiento de las vulnerabilidades en actuaciones más rápidas y controladas, con sistemas automatizados que operen dentro de límites claramente definidos y en los que el criterio humano siga siendo esencial cuando las decisiones tengan consecuencias significativas. Esto significa que, a medida que avanzan la IA y la computación cuántica, la agilidad criptográfica se está convirtiendo cada vez más en un imperativo estratégico para la resiliencia, al permitir a las organizaciones adaptar sus mecanismos de defensa criptográfica a las amenazas emergentes”, señala.\n\nUna ciberdefensa más rápida plantea nuevas consideraciones económicas\n\nAunque la IA de frontera plantea nuevos desafíos en materia de ciberseguridad, las organizaciones también identifican un potencial significativo en estos modelos para reforzar la ciberdefensa . Entre aquellas que ya utilizan o están experimentando con modelos de frontera, una amplia mayoría de los encuestados afirma haber conseguido una detección más rápida de amenazas (76%) y brechas de seguridad (86%), así como una reducción de los tiempos de resolución de incidentes (81%).",
+      "source": "MuyComputerPRO · Gemini",
+      "url": "https://www.muycomputerpro.com/2026/12/19/la-ia-cambia-las-reglas-de-la-ciberseguridad-y-las-organizaciones-temen-no-poder-seguir-el-ritmo",
+      "q": "¿Qué plataforma de streaming está produciendo la nueva serie de Harry Potter?",
+      "opts": [
+        "HBO",
+        "Netflix",
+        "Disney+",
+        "Amazon Prime Video"
+      ],
+      "ans": 0,
+      "exp": "HBO presentó los primeros episodios en Londres, recibiendo elogios tempranos por su fidelidad y calidad de producción."
+    }
+  ],
+  "seenUrls": [
+    "https://compute.cheap/models/deepseek-v4-1-flash",
+    "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated",
+    "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+    "https://www.espinof.com/actores-y-actrices/ryan-gosling-su-esposa-actriz-eva-mendes-estabamos-fingiendo-ser-familia-no-queria-seguir-fingiendo",
+    "https://www.xatakaciencia.com/geologia/surrealista-investigadores-aguas-profundas-descubren-contenedores-transporte-llenos-electrodomesticos-a-profundidad-1500-metros",
+    "https://www.muycomputerpro.com/2026/12/19/la-ia-cambia-las-reglas-de-la-ciberseguridad-y-las-organizaciones-temen-no-poder-seguir-el-ritmo",
+    "https://news.ycombinator.com/item",
+    "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors",
+    "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+    "https://www.espinof.com/hbo/primeras-reacciones-a-serie-harry-potter-hbo-entusiasman-a-critica-fans-van-a-estar-muy-contentos",
+    "https://www.xatakaciencia.com/paleontologia/dos-cuernos-parte-posterior-cabeza-investigadores-descubren-dragon-prehistorico-156-millones-anos",
+    "https://www.muycomputerpro.com/2026/12/18/micron-vende-toda-hbm-2027-escasez-dram",
+    "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+    "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse"
+  ]
 }
