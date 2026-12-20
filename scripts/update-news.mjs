@@ -238,74 +238,71 @@ function extractJsonArray(rawText) {
 
 async function tryGemini(key, prompt) {
   if (!key) return null;
-  const isVertexExpress = key.startsWith('AQ.');
-  const fallbackModels = ['gemini-2.5-flash-lite', 'gemini-2.5-flash', 'gemini-2.0-flash-lite', 'gemini-2.0-flash'];
-
-  const endpoints = [];
-  if (isVertexExpress) {
-    for (const model of fallbackModels.slice(0, 2)) {
-      endpoints.push({
-        label: `vertex-v1/${model}`,
-        model,
-        url: `https://aiplatform.googleapis.com/v1/publishers/google/models/${encodeURIComponent(model)}:generateContent?key=${encodeURIComponent(key)}`
-      });
-      endpoints.push({
-        label: `vertex-v1beta1/${model}`,
-        model,
-        url: `https://aiplatform.googleapis.com/v1beta1/publishers/google/models/${encodeURIComponent(model)}:generateContent?key=${encodeURIComponent(key)}`
-      });
-    }
-    // Also try standard Gemini API endpoint with header in case the key works there
-    endpoints.push({
-      label: 'gla-v1beta/gemini-2.5-flash-lite',
-      model: 'gemini-2.5-flash-lite',
-      url: 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-lite:generateContent',
+  let discovered = [];
+  try {
+    const listRes = await fetchJson('https://generativelanguage.googleapis.com/v1beta/models', {
       headers: { 'x-goog-api-key': key }
-    });
-  } else {
-    let discovered = [];
-    try {
-      const listRes = await fetchJson(`https://generativelanguage.googleapis.com/v1beta/models?key=${encodeURIComponent(key)}`);
-      if (listRes.ok && Array.isArray(listRes.json?.models)) {
-        discovered = listRes.json.models
-          .filter((m) => Array.isArray(m.supportedGenerationMethods) && m.supportedGenerationMethods.includes('generateContent'))
-          .map((m) => m.name.replace(/^models\//, ''))
-          .filter((m) => /(flash-lite|flash|gemma)/i.test(m) && !/(pro|ultra|imagen|veo|embedding|aqa|tts|audio|live|robotics|computer-use)/i.test(m));
-      }
-    } catch {}
-    const ordered = [...new Set([...fallbackModels.filter((m) => !discovered.length || discovered.includes(m)), ...discovered, ...fallbackModels])].slice(0, 5);
-    for (const model of ordered) {
-      endpoints.push({
-        label: `gla/${model}`,
-        model,
-        url: `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent?key=${encodeURIComponent(key)}`
-      });
+    }, 15000);
+    if (listRes.ok && Array.isArray(listRes.json?.models)) {
+      discovered = listRes.json.models
+        .filter((m) => Array.isArray(m.supportedGenerationMethods) && m.supportedGenerationMethods.includes('generateContent'))
+        .map((m) => m.name.replace(/^models\//, ''))
+        .filter((m) => /(flash-lite|flash|gemma)/i.test(m) && !/(pro|ultra|imagen|veo|embedding|aqa|tts|audio|live|robotics|computer-use|image|preview-tts)/i.test(m));
+    } else {
+      console.warn(`Gemini model list HTTP ${listRes.status}: ${(listRes.json?.error?.message || '').slice(0, 120)}`);
     }
+  } catch (e) {
+    console.warn('Gemini model list error:', e.message);
   }
 
-  for (const ep of endpoints) {
+  // Prefer newest flash-lite / flash / gemma models first
+  const rank = (m) => {
+    let s = 0;
+    if (/flash-lite/i.test(m)) s += 30;
+    else if (/flash/i.test(m)) s += 25;
+    else if (/gemma/i.test(m)) s += 15;
+    if (/3\.1|3\.0|3-/.test(m)) s += 20;
+    else if (/2\.5/.test(m)) s += 10;
+    if (/latest/i.test(m)) s += 8;
+    if (/thinking|exp/i.test(m)) s -= 10;
+    return s;
+  };
+  discovered.sort((a, b) => rank(b) - rank(a));
+  console.log(`Gemini live models discovered (${discovered.length}):`, discovered.slice(0, 10).join(', '));
+
+  const fallbacks = ['gemini-3.1-flash-lite', 'gemini-2.5-flash', 'gemini-flash-latest'];
+  const ordered = [...new Set([...discovered, ...fallbacks])].slice(0, 6);
+
+  for (const model of ordered) {
     try {
-      const res = await fetchJson(ep.url, {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json', ...(ep.headers || {}) },
-        body: JSON.stringify({
-          contents: [{ role: 'user', parts: [{ text: prompt }] }],
-          generationConfig: { temperature: 0.25 }
-        })
-      }, 45000);
+      const res = await fetchJson(
+        `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent`,
+        {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            'x-goog-api-key': key
+          },
+          body: JSON.stringify({
+            contents: [{ role: 'user', parts: [{ text: prompt }] }],
+            generationConfig: { temperature: 0.25 }
+          })
+        },
+        45000
+      );
       if (!res.ok) {
         const errMsg = res.json?.error?.message || res.text?.slice(0, 120) || '';
-        console.warn(`Gemini (${ep.label}) HTTP ${res.status}: ${errMsg.replace(/\s+/g, ' ').slice(0, 120)}`);
+        console.warn(`Gemini (${model}) HTTP ${res.status}: ${errMsg.replace(/\s+/g, ' ').slice(0, 140)}`);
         continue;
       }
       const txt = res.json?.candidates?.[0]?.content?.parts?.[0]?.text || '';
       const parsed = extractJsonArray(txt);
       if (parsed) {
-        return { provider: 'Gemini', model: ep.model, items: parsed };
+        return { provider: 'Gemini', model, items: parsed };
       }
-      console.warn(`Gemini (${ep.label}) returned non-JSON response`);
+      console.warn(`Gemini (${model}) returned non-JSON (len=${txt.length})`);
     } catch (e) {
-      console.warn(`Gemini (${ep.label}) error:`, e.message);
+      console.warn(`Gemini (${model}) error:`, e.message);
     }
   }
   return null;
