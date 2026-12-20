@@ -212,14 +212,27 @@ Candidatos:
 
 function extractJsonArray(rawText) {
   if (!rawText) return null;
-  const cleaned = rawText.replace(/^```(?:json)?\s*/i, '').replace(/\s*```$/i, '').trim();
-  const m = cleaned.match(/\[[\s\S]*\]/);
-  if (!m) return null;
+  const cleaned = String(rawText)
+    .replace(/<think>[\s\S]*?<\/think>/gi, '')
+    .replace(/^```(?:json)?\s*/i, '')
+    .replace(/\s*```$/i, '')
+    .trim();
+  const start = cleaned.indexOf('[');
+  const end = cleaned.lastIndexOf(']');
+  if (start === -1) return null;
+  const slice = end > start ? cleaned.slice(start, end + 1) : cleaned.slice(start);
   try {
-    const parsed = JSON.parse(m[0]);
+    const parsed = JSON.parse(slice);
     return Array.isArray(parsed) && parsed.length ? parsed : null;
   } catch {
-    return null;
+    // Fallback: recover complete JSON objects if response was truncated near the end
+    const objs = [];
+    const re = /\{[^{}]*"text"\s*:\s*"[\s\S]*?"[^{}]*\}/g;
+    let m;
+    while ((m = re.exec(slice)) !== null) {
+      try { objs.push(JSON.parse(m[0])); } catch {}
+    }
+    return objs.length ? objs : null;
   }
 }
 
@@ -230,14 +243,26 @@ async function tryGemini(key, prompt) {
 
   const endpoints = [];
   if (isVertexExpress) {
-    for (const model of fallbackModels) {
+    for (const model of fallbackModels.slice(0, 2)) {
       endpoints.push({
+        label: `vertex-v1/${model}`,
         model,
         url: `https://aiplatform.googleapis.com/v1/publishers/google/models/${encodeURIComponent(model)}:generateContent?key=${encodeURIComponent(key)}`
       });
+      endpoints.push({
+        label: `vertex-v1beta1/${model}`,
+        model,
+        url: `https://aiplatform.googleapis.com/v1beta1/publishers/google/models/${encodeURIComponent(model)}:generateContent?key=${encodeURIComponent(key)}`
+      });
     }
+    // Also try standard Gemini API endpoint with header in case the key works there
+    endpoints.push({
+      label: 'gla-v1beta/gemini-2.5-flash-lite',
+      model: 'gemini-2.5-flash-lite',
+      url: 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-lite:generateContent',
+      headers: { 'x-goog-api-key': key }
+    });
   } else {
-    // Discover live Flash/Gemma models first for AI Studio keys
     let discovered = [];
     try {
       const listRes = await fetchJson(`https://generativelanguage.googleapis.com/v1beta/models?key=${encodeURIComponent(key)}`);
@@ -251,6 +276,7 @@ async function tryGemini(key, prompt) {
     const ordered = [...new Set([...fallbackModels.filter((m) => !discovered.length || discovered.includes(m)), ...discovered, ...fallbackModels])].slice(0, 5);
     for (const model of ordered) {
       endpoints.push({
+        label: `gla/${model}`,
         model,
         url: `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent?key=${encodeURIComponent(key)}`
       });
@@ -261,14 +287,15 @@ async function tryGemini(key, prompt) {
     try {
       const res = await fetchJson(ep.url, {
         method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
+        headers: { 'Content-Type': 'application/json', ...(ep.headers || {}) },
         body: JSON.stringify({
           contents: [{ role: 'user', parts: [{ text: prompt }] }],
           generationConfig: { temperature: 0.25 }
         })
-      }, 30000);
+      }, 45000);
       if (!res.ok) {
-        console.warn(`Gemini (${ep.model}) returned HTTP ${res.status}`);
+        const errMsg = res.json?.error?.message || res.text?.slice(0, 120) || '';
+        console.warn(`Gemini (${ep.label}) HTTP ${res.status}: ${errMsg.replace(/\s+/g, ' ').slice(0, 120)}`);
         continue;
       }
       const txt = res.json?.candidates?.[0]?.content?.parts?.[0]?.text || '';
@@ -276,9 +303,9 @@ async function tryGemini(key, prompt) {
       if (parsed) {
         return { provider: 'Gemini', model: ep.model, items: parsed };
       }
-      console.warn(`Gemini (${ep.model}) returned non-JSON response`);
+      console.warn(`Gemini (${ep.label}) returned non-JSON response`);
     } catch (e) {
-      console.warn(`Gemini (${ep.model}) error:`, e.message);
+      console.warn(`Gemini (${ep.label}) error:`, e.message);
     }
   }
   return null;
@@ -301,14 +328,24 @@ async function tryRequesty(key, prompt) {
         return ip !== undefined && op !== undefined && Number(ip) === 0 && Number(op) === 0;
       };
       const freeIds = raw.filter(isFree).map((m) => m.id).filter(Boolean);
-      const lightIds = raw.map((m) => m.id).filter((id) => /(gemma-3|gemini-2\.5-flash-lite|gemini-2\.0-flash-lite|flash-lite|gpt-4o-mini)/i.test(id));
-      models = [...new Set([...freeIds, ...lightIds])].slice(0, 6);
+      // Score models so fast, non-reasoning, small/medium instruction models run first
+      const score = (id) => {
+        let s = 0;
+        if (/(gemma-3|gemma-4-12b|gemma-4-27b|gemma-4-31b|llama-3|qwen|mistral|gemini.*flash)/i.test(id)) s += 20;
+        if (/(27b|12b|8b|7b|9b|mini|lite|flash|nano)/i.test(id)) s += 10;
+        if (/(reasoning|think|550b|ultra|omni|r1)/i.test(id)) s -= 25;
+        return s;
+      };
+      freeIds.sort((a, b) => score(b) - score(a));
+      console.log(`Requesty free models found (${freeIds.length}):`, freeIds.slice(0, 12).join(', '));
+      const lightIds = raw.map((m) => m.id).filter((id) => /(gemma|flash-lite|gpt-4o-mini|llama-3\.3)/i.test(id));
+      models = [...new Set([...freeIds, ...lightIds])].slice(0, 10);
     }
   } catch (e) {
     console.warn('Requesty models list error:', e.message);
   }
   if (!models.length) {
-    models = ['google/gemini-2.5-flash-lite', 'google/gemini-2.0-flash-lite', 'openai/gpt-4o-mini'];
+    models = ['google/gemma-4-31b-it', 'google/gemini-2.5-flash-lite', 'openai/gpt-4o-mini'];
   }
 
   for (const model of models) {
@@ -321,21 +358,26 @@ async function tryRequesty(key, prompt) {
         },
         body: JSON.stringify({
           model,
-          messages: [{ role: 'user', content: prompt }],
-          temperature: 0.25,
-          max_tokens: 1800
+          messages: [
+            { role: 'system', content: 'Responde únicamente con un JSON array válido, sin texto adicional ni razonamiento.' },
+            { role: 'user', content: prompt }
+          ],
+          temperature: 0.2,
+          max_tokens: 3500
         })
-      }, 30000);
+      }, 60000);
       if (!res.ok) {
-        console.warn(`Requesty (${model}) returned HTTP ${res.status}`);
+        const errMsg = res.json?.error?.message || res.text?.slice(0, 120) || '';
+        console.warn(`Requesty (${model}) HTTP ${res.status}: ${errMsg.replace(/\s+/g, ' ').slice(0, 120)}`);
         continue;
       }
-      const txt = res.json?.choices?.[0]?.message?.content || '';
+      const msg = res.json?.choices?.[0]?.message || {};
+      const txt = msg.content || '';
       const parsed = extractJsonArray(txt);
       if (parsed) {
         return { provider: 'Requesty', model, items: parsed };
       }
-      console.warn(`Requesty (${model}) returned non-JSON response`);
+      console.warn(`Requesty (${model}) returned non-JSON (len=${txt.length}): ${txt.replace(/\s+/g, ' ').slice(0, 120)}`);
     } catch (e) {
       console.warn(`Requesty (${model}) error:`, e.message);
     }
