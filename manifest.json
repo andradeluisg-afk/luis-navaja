@@ -1,0 +1,77 @@
+{
+  "id": "/luis-navaja/",
+  "name": "Luis Navaja",
+  "short_name": "Luis Navaja",
+  "description": "Tu navaja suiza personal: tareas, finanzas Ecuador, noticias curadas con IA, trivia y utilidades offline.",
+  "start_url": "/luis-navaja/",
+  "scope": "/luis-navaja/",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "portrait-primary",
+  "background_color": "#090d16",
+  "theme_color": "#090d16",
+  "lang": "es-EC",
+  "categories": ["productivity", "utilities", "finance"],
+  "icons": [
+    {
+      "src": "/luis-navaja/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/luis-navaja/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/luis-navaja/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "/luis-navaja/icons/screenshot-mobile.png",
+      "sizes": "540x960",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Luis Navaja en móvil"
+    },
+    {
+      "src": "/luis-navaja/icons/screenshot-desktop.png",
+      "sizes": "1280x720",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "Luis Navaja en escritorio"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Tareas",
+      "short_name": "Tareas",
+      "url": "/luis-navaja/#tasks",
+      "icons": [{ "src": "/luis-navaja/icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "Gastos y Plata",
+      "short_name": "Plata",
+      "url": "/luis-navaja/#money",
+      "icons": [{ "src": "/luis-navaja/icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "Datos y Trivia",
+      "short_name": "Datos",
+      "url": "/luis-navaja/#datos",
+      "icons": [{ "src": "/luis-navaja/icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "Herramientas",
+      "short_name": "Tools",
+      "url": "/luis-navaja/#tools",
+      "icons": [{ "src": "/luis-navaja/icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    }
+  ]
+}

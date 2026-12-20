@@ -9,11 +9,28 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Luis Navaja">
 <meta name="description" content="Tu navaja suiza personal: tareas, finanzas Ecuador, noticias curadas con IA, trivia y utilidades offline.">
-<link rel="manifest" href="./manifest.webmanifest">
+<link rel="manifest" href="./manifest.json">
 <link rel="icon" type="image/svg+xml" href="./icons/icon.svg">
 <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png">
 <link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png">
 <title>Luis Navaja</title>
+<script>
+window.__deferredPwaPrompt = null;
+window.addEventListener('beforeinstallprompt', function(e){
+  e.preventDefault();
+  window.__deferredPwaPrompt = e;
+  if(typeof window.updatePwaUI === 'function') window.updatePwaUI();
+});
+if('serviceWorker' in navigator){
+  navigator.serviceWorker.register('./sw.js', { scope: './' }).then(function(reg){
+    window.__swReg = reg;
+    if(typeof window.updatePwaUI === 'function') window.updatePwaUI();
+  }).catch(function(err){
+    window.__swErr = String(err && err.message || err || 'Error SW');
+    if(typeof window.updatePwaUI === 'function') window.updatePwaUI();
+  });
+}
+</script>
 <style>
 :root{
   --bg:#090d16;
@@ -2911,7 +2928,6 @@ function doReset(){
 }
 
 /* ======== PWA INSTALL & SERVICE WORKER ======== */
-let deferredPwaPrompt = null;
 function isStandalonePWA(){
   return window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone === true;
 }
@@ -2920,57 +2936,61 @@ function updatePwaUI(){
   const cardBtn = document.getElementById('btnInstallPwaCard');
   const badge = document.getElementById('pwaStatusBadge');
   const hint = document.getElementById('pwaInstallHint');
-  const isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent) && !window.MSStream;
+  const ua = navigator.userAgent || '';
+  const isIOS = /iPad|iPhone|iPod/.test(ua) && !window.MSStream;
+  const isEdge = /EdgA|EdgiOS|Edg\//i.test(ua);
+  const swOk = !!window.__swReg || !!(navigator.serviceWorker && navigator.serviceWorker.controller);
+  const diag = `<div class="xs muted" style="margin-top:6px">Estado: ${location.protocol==='https:'?'HTTPS ✓':'Sin HTTPS'} · Service Worker ${swOk?'✓ activo':(window.__swErr?'⚠ '+esc(window.__swErr):'cargando...')}</div>`;
+
   if(isStandalonePWA()){
     if(topBtn) topBtn.style.display = 'none';
     if(cardBtn) cardBtn.style.display = 'none';
     if(badge){ badge.textContent = '✅ Instalada'; badge.className = 'chip ok'; }
-    if(hint) hint.innerHTML = 'Estás usando <strong>Luis Navaja</strong> instalada en modo app (pantalla completa + offline).';
+    if(hint) hint.innerHTML = 'Estás usando <strong>Luis Navaja</strong> instalada en modo app (pantalla completa + offline).' + diag;
     return;
   }
-  if(deferredPwaPrompt){
-    if(topBtn) topBtn.style.display = 'flex';
-    if(cardBtn) cardBtn.style.display = 'inline-flex';
+  if(topBtn) topBtn.style.display = 'flex';
+  if(window.__deferredPwaPrompt){
+    if(cardBtn){ cardBtn.style.display = 'inline-flex'; cardBtn.textContent = '📲 Instalar Luis Navaja ahora'; }
     if(badge){ badge.textContent = 'Lista para instalar'; badge.className = 'chip ok'; }
-    if(hint) hint.innerHTML = 'Toca el botón de abajo (o el ícono 📲 arriba) para instalar <strong>Luis Navaja</strong> directo en tu pantalla de inicio.';
+    if(hint) hint.innerHTML = 'Tu navegador ya detectó la app. Toca el botón de abajo (o 📲 arriba) para instalar <strong>Luis Navaja</strong> en un toque.' + diag;
   }else if(isIOS){
-    if(topBtn) topBtn.style.display = 'none';
     if(cardBtn) cardBtn.style.display = 'none';
     if(badge){ badge.textContent = 'Safari iOS'; badge.className = 'chip acc'; }
-    if(hint) hint.innerHTML = 'En Safari toca <strong>Compartir (□↑)</strong> → <strong>Agregar a pantalla de inicio</strong> para instalar <strong>Luis Navaja</strong> como app.';
+    if(hint) hint.innerHTML = 'En Safari toca <strong>Compartir (□↑)</strong> → <strong>Agregar a pantalla de inicio</strong> para instalar <strong>Luis Navaja</strong> como app.' + diag;
+  }else if(isEdge){
+    if(cardBtn){ cardBtn.style.display = 'inline-flex'; cardBtn.textContent = '📲 Ver cómo instalar en Edge'; }
+    if(badge){ badge.textContent = 'Edge · PWA lista'; badge.className = 'chip acc'; }
+    if(hint) hint.innerHTML = 'En <strong>Edge móvil</strong> toca <strong>≡</strong> → <strong>Agregar al teléfono</strong> (o <strong>Instalar</strong>). En <strong>Edge PC</strong> toca el ícono <strong>⊕</strong> en la barra de dirección o <strong>⋯ → Aplicaciones → Instalar este sitio como aplicación</strong>.' + diag;
   }else{
-    if(topBtn) topBtn.style.display = 'none';
-    if(cardBtn) cardBtn.style.display = 'none';
-    if(badge){ badge.textContent = 'Web'; badge.className = 'chip acc'; }
-    if(hint) hint.innerHTML = 'En el menú de tu navegador (⋮) elige <strong>Instalar aplicación</strong> o <strong>Agregar a pantalla de inicio</strong>.';
+    if(cardBtn){ cardBtn.style.display = 'inline-flex'; cardBtn.textContent = '📲 Ver cómo instalar en Chrome'; }
+    if(badge){ badge.textContent = 'Chrome · PWA lista'; badge.className = 'chip acc'; }
+    if(hint) hint.innerHTML = 'En <strong>Chrome móvil</strong> toca <strong>⋮</strong> → <strong>Agregar a la pantalla principal → Instalar</strong> (si abriste el link desde otra app o en incógnito, ábrelo primero en Chrome normal). En <strong>Chrome PC</strong> toca el ícono de instalar en la barra de dirección o <strong>⋮ → Enviar, guardar y compartir → Instalar página como app</strong>.' + diag;
   }
 }
+window.updatePwaUI = updatePwaUI;
+
 async function triggerPwaInstall(){
-  if(!deferredPwaPrompt){ toast('Usa el menú del navegador → Agregar a pantalla de inicio'); return; }
-  deferredPwaPrompt.prompt();
-  const choice = await deferredPwaPrompt.userChoice;
-  deferredPwaPrompt = null;
-  updatePwaUI();
-  if(choice && choice.outcome==='accepted') toast('¡Instalando Luis Navaja!');
+  const promptEv = window.__deferredPwaPrompt;
+  if(promptEv){
+    promptEv.prompt();
+    const choice = await promptEv.userChoice;
+    window.__deferredPwaPrompt = null;
+    updatePwaUI();
+    if(choice && choice.outcome==='accepted') toast('¡Instalando Luis Navaja!');
+    return;
+  }
+  goTab('tools','backup');
+  setTimeout(()=>document.getElementById('pwaInstallCard')?.scrollIntoView({behavior:'smooth'}), 120);
+  toast('Sigue el paso de instalación en tu navegador');
 }
-window.addEventListener('beforeinstallprompt', (e)=>{
-  e.preventDefault();
-  deferredPwaPrompt = e;
-  updatePwaUI();
-});
 window.addEventListener('appinstalled', ()=>{
-  deferredPwaPrompt = null;
+  window.__deferredPwaPrompt = null;
   updatePwaUI();
   toast('¡Luis Navaja instalada en tu móvil!');
 });
 const topPwaBtn = document.getElementById('btnInstallPwa');
 if(topPwaBtn) topPwaBtn.onclick = triggerPwaInstall;
-
-if('serviceWorker' in navigator){
-  window.addEventListener('load', ()=>{
-    navigator.serviceWorker.register('./sw.js').catch(()=>{});
-  });
-}
 
 /* Command Palette */
 const CMDS = [

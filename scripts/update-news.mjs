@@ -255,13 +255,17 @@ async function tryGemini(key, prompt) {
     console.warn('Gemini model list error:', e.message);
   }
 
-  // Prefer newest flash-lite / flash / gemma models first
+  // Prioritize user-preferred gemini-3.5-flash-lite first, then other newest flash-lite / flash models
   const rank = (m) => {
+    if (m === 'gemini-3.5-flash-lite') return 200;
+    if (/^gemini-3\.5-flash-lite/i.test(m)) return 180;
+    if (m === 'gemini-3.5-flash') return 150;
     let s = 0;
     if (/flash-lite/i.test(m)) s += 30;
     else if (/flash/i.test(m)) s += 25;
     else if (/gemma/i.test(m)) s += 15;
-    if (/3\.1|3\.0|3-/.test(m)) s += 20;
+    if (/3\.5/.test(m)) s += 30;
+    else if (/3\.1|3\.0|3-/.test(m)) s += 20;
     else if (/2\.5/.test(m)) s += 10;
     if (/latest/i.test(m)) s += 8;
     if (/thinking|exp/i.test(m)) s -= 10;
@@ -270,8 +274,8 @@ async function tryGemini(key, prompt) {
   discovered.sort((a, b) => rank(b) - rank(a));
   console.log(`Gemini live models discovered (${discovered.length}):`, discovered.slice(0, 10).join(', '));
 
-  const fallbacks = ['gemini-3.1-flash-lite', 'gemini-2.5-flash', 'gemini-flash-latest'];
-  const ordered = [...new Set([...discovered, ...fallbacks])].slice(0, 6);
+  const preferred = ['gemini-3.5-flash-lite', 'gemini-3.5-flash', 'gemini-3.1-flash-lite'];
+  const ordered = [...new Set([...preferred, ...discovered])].slice(0, 6);
 
   for (const model of ordered) {
     try {
@@ -324,25 +328,26 @@ async function tryRequesty(key, prompt) {
         const op = m.output_price ?? m.pricing?.completion ?? m.pricing?.output;
         return ip !== undefined && op !== undefined && Number(ip) === 0 && Number(op) === 0;
       };
-      const freeIds = raw.filter(isFree).map((m) => m.id).filter(Boolean);
-      // Score models so fast, non-reasoning, small/medium instruction models run first
-      const score = (id) => {
-        let s = 0;
-        if (/(gemma-3|gemma-4-12b|gemma-4-27b|gemma-4-31b|llama-3|qwen|mistral|gemini.*flash)/i.test(id)) s += 20;
-        if (/(27b|12b|8b|7b|9b|mini|lite|flash|nano)/i.test(id)) s += 10;
-        if (/(reasoning|think|550b|ultra|omni|r1)/i.test(id)) s -= 25;
-        return s;
+      const allIds = raw.map((m) => m.id).filter(Boolean);
+      const gemma4Free = raw.filter((m) => isFree(m) && /gemma-4/i.test(String(m.id || ''))).map((m) => m.id);
+      const gemma4Any = allIds.filter((id) => /gemma-4/i.test(id));
+      const otherFree = raw.filter((m) => isFree(m) && !/gemma-4/i.test(String(m.id || ''))).map((m) => m.id);
+      const rankGemma4 = (id) => {
+        if (id === 'google/gemma-4-31b-it') return 200;
+        if (/^google\/gemma-4/i.test(id)) return 160;
+        if (/26B|27B|12B/i.test(id)) return 130;
+        return 100;
       };
-      freeIds.sort((a, b) => score(b) - score(a));
-      console.log(`Requesty free models found (${freeIds.length}):`, freeIds.slice(0, 12).join(', '));
-      const lightIds = raw.map((m) => m.id).filter((id) => /(gemma|flash-lite|gpt-4o-mini|llama-3\.3)/i.test(id));
-      models = [...new Set([...freeIds, ...lightIds])].slice(0, 10);
+      gemma4Free.sort((a, b) => rankGemma4(b) - rankGemma4(a));
+      gemma4Any.sort((a, b) => rankGemma4(b) - rankGemma4(a));
+      console.log(`Requesty Gemma 4 models found (${gemma4Any.length}):`, gemma4Any.slice(0, 8).join(', '));
+      models = [...new Set([...gemma4Free, ...gemma4Any, ...otherFree])].slice(0, 6);
     }
   } catch (e) {
     console.warn('Requesty models list error:', e.message);
   }
   if (!models.length) {
-    models = ['google/gemma-4-31b-it', 'google/gemini-2.5-flash-lite', 'openai/gpt-4o-mini'];
+    models = ['google/gemma-4-31b-it', 'deepinfra/google/gemma-4-26B-A4B-it', 'deepinfra/google/gemma-4-31B-it'];
   }
 
   for (const model of models) {
@@ -362,7 +367,7 @@ async function tryRequesty(key, prompt) {
           temperature: 0.2,
           max_tokens: 3500
         })
-      }, 60000);
+      }, 75000);
       if (!res.ok) {
         const errMsg = res.json?.error?.message || res.text?.slice(0, 120) || '';
         console.warn(`Requesty (${model}) HTTP ${res.status}: ${errMsg.replace(/\s+/g, ' ').slice(0, 120)}`);
@@ -377,6 +382,8 @@ async function tryRequesty(key, prompt) {
       console.warn(`Requesty (${model}) returned non-JSON (len=${txt.length}): ${txt.replace(/\s+/g, ' ').slice(0, 120)}`);
     } catch (e) {
       console.warn(`Requesty (${model}) error:`, e.message);
+      // Small pause if aborted so concurrency slot clears on Requesty before next attempt
+      await new Promise((r) => setTimeout(r, 2500));
     }
   }
   return null;

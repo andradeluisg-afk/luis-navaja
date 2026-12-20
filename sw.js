@@ -1,11 +1,13 @@
-const CACHE_NAME = 'luis-navaja-v1';
+const CACHE_NAME = 'luis-navaja-v2';
 const APP_SHELL = [
   './',
   './index.html',
+  './manifest.json',
   './manifest.webmanifest',
   './icons/icon.svg',
   './icons/icon-192.png',
   './icons/icon-512.png',
+  './icons/icon-maskable-512.png',
   './icons/apple-touch-icon.png'
 ];
 
@@ -32,7 +34,6 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return;
 
-  // Network-first for curated news JSON and HTML navigations so updates arrive promptly
   const isNews = url.pathname.endsWith('/data/news.json');
   const isNav = req.mode === 'navigate' || url.pathname.endsWith('/') || url.pathname.endsWith('/index.html');
 
@@ -51,7 +52,6 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // Cache-first with background refresh for static icons & manifest
   event.respondWith(
     caches.match(req).then((cached) => {
       const networkFetch = fetch(req).then((res) => {
