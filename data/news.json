@@ -1,8 +1,122 @@
 {
-  "updatedAt": "2026-12-20T07:54:38.632Z",
+  "updatedAt": "2026-12-20T15:00:04.867Z",
   "provider": "Gemini",
   "model": "gemini-3.5-flash-lite",
   "items": [
+    {
+      "id": "ai-1797778804867-bhs56",
+      "cat": "IA",
+      "date": "2026-12-20T12:37:23.000Z",
+      "headline": "OpenAI resuelve un Problema del Milenio",
+      "text": "OpenAI ha anunciado que su tecnología ha logrado resolver uno de los problemas matemáticos más complejos y prestigiosos del mundo conocidos como los Problemas del Milenio, un desafío que había desafiado a las mejores mentes matemáticas durante décadas.",
+      "fullText": "Block Anthropic traffic from your websites",
+      "source": "Hacker News · Gemini",
+      "url": "https://github.com/LEXUGE/robotic",
+      "q": "¿Cómo se denominan los famosos y complejos problemas matemáticos a los que pertenece el desafío que OpenAI afirma haber resuelto?",
+      "opts": [
+        "Problemas del Milenio",
+        "Teoremas de Turing",
+        "Conjeturas de Leibniz",
+        "Ecuaciones del Infinito"
+      ],
+      "ans": 0,
+      "exp": "Los Problemas del Milenio son siete problemas matemáticos muy complejos seleccionados por el Instituto Matemático Clay en el año 2000."
+    },
+    {
+      "id": "ai-1797778804867-yh4lo",
+      "cat": "Cine & TV",
+      "date": "2026-12-20T11:59:15.000Z",
+      "headline": "Secuela confirmada para Boku no Hero Academia",
+      "text": "A pesar de que el manga y el anime original llegaron a su conclusión, el creador Kohei Horikoshi está preparando una secuela para continuar expandiendo la historia de Izuku Midoriya y el universo de los héroes.",
+      "fullText": "OpenAI CEO Sam Altman at the G20 Leaders' banquet. | AFP via Getty Images\n\nOpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up.\n\nIn a casually worded X post , OpenAI scientist Dan Roberts said the company had made a \"millennial update\" to its online repository of mathematics results , claiming to have found a solution to the Birch and Swinnerton-Dyer conjecture. The conjecture is one of seven Millennium Prize problems that are widely considered s …\n\nRead the full story at The Verge.",
+      "source": "The Verge AI · Gemini",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "q": "¿Cómo se llama el protagonista principal de 'Boku no Hero Academia' cuya historia continuará en una nueva secuela?",
+      "opts": [
+        "Izuku Midoriya",
+        "Katsuki Bakugo",
+        "Shoto Todoroki",
+        "All Might"
+      ],
+      "ans": 0,
+      "exp": "Izuku Midoriya, también conocido como Deku, es el protagonista principal de la exitosa obra de Kohei Horikoshi."
+    },
+    {
+      "id": "ai-1797778804867-rowzp",
+      "cat": "Ciberseguridad",
+      "date": "2026-12-20T14:31:08.000Z",
+      "headline": "Nuevo récord histórico en robo de criptomonedas",
+      "text": "El robo de activos digitales a través de ciberataques alcanzó un nuevo máximo histórico según datos de la firma TRM Labs, impulsado tanto por el incremento de los fondos sustraídos como por el número de empresas afectadas.",
+      "fullText": "Después del final del manga y el anime, los fans de ' Boku no Hero Academia ' se habían mentalizado definitivamente de que la historia de Izuku Midoriya había llegado a su final. Aunque parece que Kohei Horikoshi aún se estaba guardando un as en la manga, porque ahora se ha confirmado que hay en marcha una película secuela.\n\nLa Jump Festa es la gran celebración de la Shonen Jump, y se estaban reservando el momento para el bombazo sobre su anime de superhéroes . Si pensábamos que 'Boku no Hero Academia' ya había concluido con ocho temporadas de anime y un especial , todavía queda mucha mecha por delante para Deku y compañía.\n\nEl nuevo anime de 'Boku no Hero Academia' por fin nos ha presentado a Deku como héroe profesional, y creo que no podría haber adoptado un nombre mejor\n\nEn el panel especial dedicado al anime, se tratará de una película canon ambientada tras el final del anime, y con una historia inédita creada por el propio Horikoshi. Se centrará en el momento en el que One For All deja el interior de Deku, un evento que nunca se llegó a ver en el manga y que Horikoshi confiesa que no llegó a visualizar hasta que había terminado la publicación.\n\nTodavía hay muchos detalles en el aire y nos toca estar pendiente del nombre de esta secuela y de su lanzamiento. Por ahora sabemos que Bones Film se seguirá encargando de 'Boku no Hero Academia' y que volveremos a contar con los veteranos del anime Kenji Nagasaki y Yoshikiho Umakoshi como director y diseñador de personajes.\n\nIlustración realizada por Kohei Horikoshi para acompañar el anuncio\n\n\"Quiero mostraros en la gran pantalla esa etapa de su vida como estudiante de la Academia U.A. que nunca hemos podido ver ni en el manga ni en el anime\", dijo Horikoshi en una carta para los fans que se compartió durante la Jump Festa 2027. \"El director Nagasaki, que lleva al frente del anime desde la primera temporada, me propuso hacer una última película juntos. Me dijo que le gustaría volver a trabajar conmigo una vez más y, así, ha arrancado la producción de la quinta película de 'Boku no Hero Academia\".\n\nHorikoshi afirma que su motivación para esta nueva película de ' Boku no Hero Academia ' es no dejarse nada en el tintero. No quiere quedarse con ganas de contar nada que haya querido dibujar y no haya podido, así que una quinta película para cines es la forma ideal de contar este último capítulo para Deku.",
+      "source": "Espinof · Gemini",
+      "url": "https://www.espinof.com/anime/boku-no-hero-academia-no-ha-terminado-marcha-secuela-ideada-kohei-horikoshi-para-continuar-historia-deku",
+      "q": "¿Qué firma especializada en blockchain destacó el nuevo máximo histórico en el robo de criptomonedas?",
+      "opts": [
+        "TRM Labs",
+        "Chainalysis",
+        "Elliptic",
+        "CipherTrace"
+      ],
+      "ans": 0,
+      "exp": "TRM Labs es la firma especializada en inteligencia de blockchain que reportó este repunte récord en ciberdelitos criptográficos."
+    },
+    {
+      "id": "ai-1797778804867-xqjep",
+      "cat": "Cine & TV",
+      "date": "2026-12-20T14:01:11.000Z",
+      "headline": "Kagurabachi se perfila como el nuevo titán del anime",
+      "text": "Ante la despedida de gigantes históricos de la revista Weekly Shonen Jump como Jujutsu Kaisen o Kimetsu no Yaiba, el manga 'Kagurabachi' ha confirmado su fecha de estreno para reclamar el trono del anime.",
+      "fullText": "Es frecuente que una vivienda luzca fachada de piedra, suelos de mármol y encimera de granito sin que ninguna de esas piezas soporte el peso del edificio. Detrás de los acabados, el esqueleto suele ser de hormigón o acero, algo que no siempre ocurrió cuando los muros pétreos sostenían forjados y cubiertas.\n\nEn muchas masías catalanas todavía sobreviven restos de aquella lógica constructiva, incluidos los bancos de piedra junto a las ventanas conocidos como festejadores, posibles por el grosor de los muros de carga. El arquitecto Héctor Payá explica por qué se abandonó este sistema y cómo un proyecto de seis viviendas sociales en Mallorca ha vuelto a emplear la piedra con función estructural para recuperar el frescor de verano de la casa antigua y mejorar su comportamiento en invierno.\n\nLlevamos décadas enfriando las casas con máquinas cada vez más caras. El método persa no consume un solo vatio desde hace 2.500 años\n\nLos canteros levantaban muros con piedras irregulares unidas con mortero y reservaban las piezas más trabajadas para esquinas, huecos y remates. Ese método exigía resolver los huecos con arcos que repartieran cargas a ambos lados, como ocurre en el castillo de Bellver, en Palma, levantado a principios del siglo XIV. Abrir un hueco mayor en un muro portante obligaba a pensar dónde apoyar las vigas superiores, mientras que el acero y el hormigón armado facilitaron grandes aberturas y plantas más abiertas, con ritmos repetitivos piso a piso para construir más rápido.\n\nQue la piedra dejara de sostener la estructura no la hizo desaparecer, sino que pasó a colocarse como revestimiento sobre armazones que ya cargaban por sí mismos. El propio Payá señala que la supervivencia de una masía centenaria depende del mantenimiento acumulado generación tras generación, y que una casa de hormigón también puede durar generaciones si se cuida.\n\nEn Santa Eugènia, en el interior de Mallorca, los arquitectos Carles Oliver Barceló y Xim Moyá Costa proyectaron seis viviendas de alquiler social para el Institut Balear de l'Habitatge utilizando marès, una piedra local empleada en construcciones históricas como el castillo de Bellver. Tres viviendas se cubren en planta baja con dos bóvedas de piedra y otras tres se sitúan arriba, donde la estructura de madera del tejado descansa sobre la piedra.\n\nReceta tradicional de sopas mallorquinas, un plato único perfecto para entonar el cuerpo (y el alma)\n\nPara evitar que la mano de obra encareciera el proyecto, los apoyos se fijaron a una distancia constante de 1,60 metros y se estandarizaron medidas, algo que Payá vincula a coordinarse con el cantero antes de dibujar las ventanas. También apunta que la piedra extraída y transportada desde canteras cercanas puede reducir emisiones frente a otros materiales estructurales, aunque no carezca de impacto en esos procesos. La idea de recuperar la piedra maciza como estructura , y no solo como revestimiento, ya se discutía en 2023, con el impacto de las canteras sobre la mesa.",
+      "source": "Xataka Ciencia · Gemini",
+      "url": "https://www.xatakaciencia.com/materiales/hector-paya-arquitecto-antiguas-casas-piedra-eran-frescas-verano-hoy-podemos-mejorar-algo-que-nuestros-abuelos-habrian-agradecido-invierno",
+      "q": "¿Qué influyente revista japonesa publica habitualmente éxitos masivos del manga como 'Kagurabachi', 'Naruto' o 'Dragon Ball'?",
+      "opts": [
+        "Weekly Shonen Jump",
+        "Young Animal",
+        "Monthly Shonen Magazine",
+        "Big Comic Spirits"
+      ],
+      "ans": 0,
+      "exp": "Weekly Shonen Jump es la revista de manga más famosa de Japón, hogar de numerosas obras que han marcado la cultura pop global."
+    },
+    {
+      "id": "ai-1797778804867-odcty",
+      "cat": "Ciencia",
+      "date": "2026-12-18T11:16:09.000Z",
+      "headline": "Escarabajo fósil descubierto en ámbar de 53 millones de años",
+      "text": "Un fragmento de ámbar encontrado en el norte de Francia ha permitido descubrir una nueva especie de escarabajo que quedó perfectamente preservada en el interior de una gota de resina fosilizada hace aproximadamente 53 millones de años.",
+      "fullText": "El robo de criptomonedas se ha disparado este año hasta alcanzar un nuevo máximo histórico , según los datos de la firma especializada en blockchain, TRM Labs , que destaca tanto el aumento de fondos sustraídos como el número de empresas que han sufrido brechas de seguridad.\n\nEn total, el informe afirma que en 2026 se robaron casi 9.000 millones de dólares en diversas criptomonedas. Obviamente, la mayor parte de ese dinero (6.360 millones de dólares) corresponde al impactante caso de Binance , la mayor plataforma de intercambio de criptomonedas del mundo, del que supuestamente se recuperaron casi 3.000 millones de dólares.\n\nSin embargo, en general, 2026 fue el año con mayor volumen de robos en la historia . En términos porcentuales, los delincuentes robaron un 210% más de dinero este año que el anterior, y TRM señala que también se registró un aumento del 180% en el número de incidentes detectados en comparación con 2025.\n\nRobo de criptomonedas, impulsados por la IA\n\nLas tecnologías de inteligencia artificial han facilitado los ciberataques en todos los sectores tecnológicos, criptomonedas incluidas. El descubrimiento de vulnerabilidades gracias a la IA contribuyó a que los ataques fueran más frecuentes y potentes, y quizá realizados por grupos menos especializados que hasta ahora no tenían capacidades para ello .\n\nCitando al Centro Nacional de Ciberseguridad del Reino Unido (NCSC), TRM afirma que los modelos de IA ayudaron a los ciberdelincuentes a encontrar fallos de software de forma más rápida y económica , lo que significa que «incluso un objetivo con una recompensa potencial modesta puede llegar a ser un objetivo que merezca la pena perseguir» .\n\nCuriosamente, la mayoría de estos ataques no se debieron a técnicas de ingeniería social, como el phishing o el fraude por correo electrónico. En cambio, gran parte del aumento de los ataques a criptomonedas este año se debió a vulnerabilidades en el código , en las que los ciberdelincuentes encontraron fallos de software (incluidos errores en los contratos inteligentes) y los explotaron para sustraer los tokens de otras personas. Este tipo de incidentes se multiplicó por más de cuatro en comparación con 2025. Los ataques a la infraestructura aumentaron un 172% interanual.\n\nObviamente, más ciberataques significan también más dinero robado: un 73% más, para ser exactos. En cifras absolutas, eso representa 598 millones de dólares, frente a los 346 millones del año pasado. Las pérdidas por ataques a protocolos disminuyeron un 30%, de 277 millones a 195 millones.",
+      "source": "MuyComputerPRO · Gemini",
+      "url": "https://www.muycomputerpro.com/2026/12/18/el-robo-de-criptomonedas-alcanzo-un-nuevo-maximo-historico-en-2026",
+      "q": "¿En qué material milenario quedó conservado casi intacto este insecto durante más de 50 millones de años?",
+      "opts": [
+        "Ámbar",
+        "Turba",
+        "Permafrost",
+        "Yeso cristalizado"
+      ],
+      "ans": 0,
+      "exp": "El ámbar es resina de árbol fosilizada que a menudo actúa como una cápsula del tiempo perfecta para conservar pequeños insectos y flora antigua."
+    },
+    {
+      "id": "ai-1797778804867-t3dpa",
+      "cat": "Tech",
+      "date": "2026-12-20T07:48:49.000Z",
+      "headline": "ASUS lanza mini PC diseñado para IA agéntica",
+      "text": "ASUS ha introducido en el mercado europeo el ProArt GR1X, un mini PC de escritorio optimizado específicamente para funcionar como centro de operaciones de agentes de inteligencia artificial capaces de trabajar de forma continua y autónoma.",
+      "fullText": "TypeScript's new Content Mapper API is a big deal",
+      "source": "Hacker News · Gemini",
+      "url": "https://colinhacks.com/essays/typescript-content-mappers",
+      "q": "¿Cómo se denomina la categoría de IA para la cual está especialmente diseñado el mini PC ProArt GR1X de ASUS?",
+      "opts": [
+        "IA agéntica",
+        "IA cuántica",
+        "IA generativa básica",
+        "IA holográfica"
+      ],
+      "ans": 0,
+      "exp": "La IA agéntica se refiere a sistemas de inteligencia artificial capaces de planificar y ejecutar acciones de manera autónoma para cumplir objetivos complejos."
+    },
     {
       "id": "ai-1797753278632-o0non",
       "cat": "IA",
@@ -260,6 +374,20 @@
     "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
     "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
     "https://www.espinof.com/todo-lo-que-sabemos/nueva-avatar-no-ha-terminado-todo-que-sabemos-temporadas-2-3-seven-havens-que-depara-futuro-a-pavi-nisha",
-    "https://www.xatakaciencia.com/psicologia/lara-boyd-neurocientifica-fisioterapeuta-fracaso-esfuerzo-dificultad-realidad-muy-buenos-para-cerebro"
+    "https://www.xatakaciencia.com/psicologia/lara-boyd-neurocientifica-fisioterapeuta-fracaso-esfuerzo-dificultad-realidad-muy-buenos-para-cerebro",
+    "https://github.com/lexuge/robotic",
+    "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+    "https://www.espinof.com/anime/boku-no-hero-academia-no-ha-terminado-marcha-secuela-ideada-kohei-horikoshi-para-continuar-historia-deku",
+    "https://www.xatakaciencia.com/materiales/hector-paya-arquitecto-antiguas-casas-piedra-eran-frescas-verano-hoy-podemos-mejorar-algo-que-nuestros-abuelos-habrian-agradecido-invierno",
+    "https://www.muycomputerpro.com/2026/12/18/el-robo-de-criptomonedas-alcanzo-un-nuevo-maximo-historico-en-2026",
+    "https://colinhacks.com/essays/typescript-content-mappers",
+    "https://www.espinof.com/anime/kagurabachi-confirma-su-fecha-estreno-sucesor-jujutsu-kaisen-kimetsu-no-yaiba-viene-pisando-fuerte-para-reclamar-trono-anime",
+    "https://www.xatakaciencia.com/energia/esther-rovira-arquitecta-calefaccion-futuro-radiadores-no-construimos-reformamos-para-clima-1990-sino-para-2030-2040-2050",
+    "https://www.muycomputerpro.com/2026/12/18/red-hat-lanza-servicio-auditoria-gratuito-post-quantum-cryptography-readiness-review",
+    "https://windigoproductions.itch.io/rome-rise-and-fall",
+    "https://www.espinof.com/anime/temporada-4-jujutsu-kaisen-desvela-nuevo-vistazo-explosivo-parte-2-culling-game-sera-uno-mayores-eventos-anime-2027",
+    "https://www.xatakaciencia.com/biologia/hallazgo-ambar-53-millones-anos-resulta-ser-nueva-especie-escarabajo",
+    "https://www.muycomputerpro.com/2026/12/18/proart-gr1x-mini-pc-ia-agentica-asus-llega-espana",
+    "https://www.dcaulfield.com/memorisation-chatgpt"
   ]
 }
