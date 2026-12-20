@@ -1,8 +1,103 @@
 {
-  "updatedAt": "2026-12-20T15:00:04.867Z",
+  "updatedAt": "2026-12-20T19:11:51.392Z",
   "provider": "Gemini",
   "model": "gemini-3.5-flash-lite",
   "items": [
+    {
+      "id": "ai-1797793911392-09ri8",
+      "cat": "Cine & TV",
+      "date": "2026-12-20T18:22:56.000Z",
+      "headline": "Timothée Chalamet pide regulaciones para la IA en Saturday Night Live",
+      "text": "Tras su paso como anfitrión en 'Saturday Night Live', el actor Timothée Chalamet aprovechó las pantallas para lanzar un llamado urgente a la industria tecnológica exigiendo mayores barreras de seguridad frente al avance de la inteligencia artificial.",
+      "fullText": "3FS: High Performance Distributed Filesystem",
+      "source": "Hacker News · Gemini",
+      "url": "https://github.com/deepseek-ai/3fs",
+      "q": "¿Qué actor cerró su participación en Saturday Night Live exigiendo protecciones y límites frente a la IA?",
+      "opts": [
+        "Timothée Chalamet",
+        "Tom Holland",
+        "Ryan Reynolds",
+        "Pedro Pascal"
+      ],
+      "ans": 0,
+      "exp": "Timothée Chalamet cerró su cuarta aparición como anfitrión en SNL con un claro mensaje pidiendo guardarraíles para la industria de la IA."
+    },
+    {
+      "id": "ai-1797793911392-89sii",
+      "cat": "Ciencia",
+      "date": "2026-12-20T17:26:34.000Z",
+      "headline": "La genética influye mucho más en la longevidad de lo que se pensaba",
+      "text": "Durante años se creyó que la genética explicaba apenas un cuarto de nuestra esperanza de vida, pero nuevos estudios sugieren que nuestra fecha de caducidad biológica es mucho más hereditaria de lo que estimaban las viejas mediciones.",
+      "fullText": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+      "source": "TechCrunch AI · Gemini",
+      "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+      "q": "Según nuevas investigaciones científicas citadas, ¿qué aspecto sobre la duración de la vida está cambiando?",
+      "opts": [
+        "Se cree que es mucho más hereditaria de lo estimado",
+        "Se ha demostrado que la dieta es el 90% del factor",
+        "La genética ya no importa en absoluto",
+        "El entorno urbano define el 100% de la salud"
+      ],
+      "ans": 0,
+      "exp": "La ciencia actual está recalculando el peso de la genética frente a los factores ambientales en nuestra fecha de caducidad biológica."
+    },
+    {
+      "id": "ai-1797793911392-rpnmw",
+      "cat": "IA",
+      "date": "2026-12-20T19:01:13.000Z",
+      "headline": "Inversores de capital de riesgo construyen mundos al estilo 'Westworld'",
+      "text": "El inversor Martin Casado está tan volcado en la inteligencia artificial que transformó su propia casa para que sea gestionada por un sistema de IA inspirado en la clásica premisa de ciencia ficción 'Westworld'.",
+      "fullText": "Tras años en desarrollo, finalmente Andy Serkis ha conseguido estrenar su propia adaptación de 'Rebelión en la granja' de George Orwe ll . Aunque en España nos ha llegado con el nombre de ' Desmadre en la granja ', que ya adelanta que la sátira original se ha rebajado bastante para acercar la historia al público infantil.\n\nUn repaso al clásico literario que intenta actualizarlo de cara al siglo XXI, pero que creo que tiene más de un agujero de guion y hay un detalle que me lleva molestando desde que vi la película.\n\nHay muchas cosas que no terminan de cuadrar con 'Desmadre en la granja '. En realidad no se trata tanto de entrar o no al juego que propone, porque que los cerdos que hablan con humanos, utilice smartphones o incluso conduzcan no me molesta tanto. El que todos los personajes estén atrapados en una especie de cápsula del tiempo sí que lo hace.\n\n'Ray Gunn' apuntaba a ser una de las películas de ciencia ficción del año, pero Brad Bird no aprovecha el cheque en blanco de Netflix\n\nLa película arranca con el desahucio del antiguo granjero, con el banco quedándose con su granja y sus terrenos y los animales a punto de ser enviados al matadero. Como ya sabemos, los animales se rebelan y deciden tomar la granja, cultivando ellos mismos el grano e incluso poniéndose a vender sus productos para pagar las deudas y asegurar que la granja animal tenga un futuro.\n\nHasta aquí todo bien y sin problemas en una película así, divertido y con el punto justo de suspensión de realidad. Pero en todo el tiempo que pasa, desde que los animales empiezan a sembrar el grano hasta que lo cosechan y lo venden, en el que incluso vemos pasar varias estaciones, los animales más jóvenes no crecen .\n\nEn el caso de Lucky , el cerdito protagonista, podríamos decir que es un adolescente y su crecimiento es un tanto más lento. Pero ya desde el principio de la película se nos presentan a los mismos pollitos, mismos cerditos e incluso un cachorro de perro cuyo aspecto no varía en toda la película. Que sí, es entrar al juego y aceptar que estos animales pueden usar drones y manejar dinero humano, pero una vez me di cuenta de que el tiempo no pasaba, no dejé de pensar en otra cosa durante toda la película.\n\nAún así, no es el peor error de ' Desmadre en la granja '. Aunque también podemos asumir que la película se ambienta en un extraño escenario en el que las cosechas crecen a un ritmo anormalmente acelerado gracias a los avances tecnológicos, y santas pascuas.",
+      "source": "Espinof · Gemini",
+      "url": "https://www.espinof.com/animacion/he-visto-desmadre-granja-hay-detalle-que-no-tiene-ningun-sentido-pelicula-andy-serkis-no-puedo-dejar-pensar",
+      "q": "¿En qué famosa obra de ciencia ficción se inspira el mundo personalizado que creó Martin Casado con IA?",
+      "opts": [
+        "Westworld",
+        "Matrix",
+        "Blade Runner",
+        "Terminator"
+      ],
+      "ans": 0,
+      "exp": "Martin Casado se volcó tanto en la IA que construyó un entorno persistente en su hogar inspirado directamente en 'Westworld'."
+    },
+    {
+      "id": "ai-1797793911392-5fnxs",
+      "cat": "Ciencia",
+      "date": "2026-12-20T17:01:10.000Z",
+      "headline": "La ventana cerebral ideal para aprender idiomas",
+      "text": "Según el neurocientífico David Bueno, el cerebro humano mantiene una atención óptima y natural para la adquisición y correcta pronunciación de los idiomas desde los seis meses hasta los cinco años de edad.",
+      "fullText": "Durante años, hemos repetido una idea tranquilizadora sobre cuánto vivimos: que los genes explican apenas entre un 20% y un 25% de las diferencias en la duración de la vida de unas personas y otras, y que casi todo lo demás depende de lo que comemos, nos movemos o respiramos. Sin embargo, esa cifra nacía de estimaciones antiguas que mezclaban cosas muy distintas.\n\nUn estudio del Instituto Weizmann de Ciencias, liderado por el doctorando de física Ben Shenhar y con el biólogo de sistemas Uri Alon como autor sénior, publicado en la revista Science sobre heredabilidad de la longevidad intrínseca el 29 de enero de 2026, sostiene que hemos subestimado de forma notable el peso del ADN. Al corregir factores de confusión y separar el desgaste biológico interno de las causas externas, la heredabilidad de la longevidad intrínseca humana ronda el 55%.\n\nQué dicen los centenarios famosos sobre cómo llegar a los 100 años y qué opina la ciencia de sus trucos\n\nLa heredabilidad mide qué parte de las diferencias entre las personas de una población, en un entorno y en una época concretos, se debe a diferencias genéticas. Los estudios clásicos de los años noventa analizaban cohortes de gemelos, sobre todo daneses y suecos, tratando la mortalidad como un bloque único. Si uno de los gemelos moría por un accidente de tráfico a los treinta años y el otro alcanzaba los noventa con un cáncer, el análisis estadístico registraba una distancia enorme entre ambos y atribuía poco papel a la genética.\n\nEl equipo de Shenhar y Alon aborda este problema separando dos conceptos que solían ir juntos. Por un lado está la mortalidad extrínseca, vinculada a factores externos y aleatorios como accidentes, infecciones, pandemias o guerras; por otro, la mortalidad intrínseca, asociada al envejecimiento biológico y al deterioro interno del organismo con el paso del tiempo. Cuando el modelo matemático descuenta ese ruido extrínseco, la correlación genética sube con claridad.\n\nLos autores no se limitaron a una simulación teórica, sino que contrastaron sus modelos con registros históricos y familiares. Reanalizaron los gemelos daneses nacidos entre 1870 y 1900, cuando la mortalidad externa pesaba mucho más, y comprobaron su predicción con gemelos suecos nacidos entre 1900 y 1935: la mortalidad extrínseca se redujo a un tercio y, sin corregirla, la heredabilidad estimada se duplicó. Incluyeron además, por primera vez en este contexto, gemelos criados por separado, y añadieron 2.092 hermanos de centenarios estadounidenses, de 444 familias, para comprobar que el resultado, en torno al 50%, no es exclusivo de las cohortes escandinavas.\n\nTres hermanas brasileñas tienen más de 100 años, igual que su madre: la ciencia está estudiando sus hábitos y genética para dar con su secreto\n\nEl estudio no reparte la otra mitad de la variación. Los autores la atribuyen al entorno (hábitos de vida incluidos), al azar biológico y a otros efectos genéticos, y no calculan cuánto aporta cada uno.",
+      "source": "Xataka Ciencia · Gemini",
+      "url": "https://www.xatakaciencia.com/salud/hemos-estado-midiendo-mal-muerte-ciencia-cree-nuestra-fecha-caducidad-biologica-hereditaria-que-creiamos",
+      "q": "Según la neurociencia, ¿hasta qué edad el cerebro está especialmente atento para aprender idiomas con facilidad?",
+      "opts": [
+        "Cinco años",
+        "Diez años",
+        "Doce años",
+        "Tres años"
+      ],
+      "ans": 0,
+      "exp": "El neurocientífico David Bueno señala que la ventana clave va desde los seis meses hasta los cinco años."
+    },
+    {
+      "id": "ai-1797793911392-cc12e",
+      "cat": "Tech",
+      "date": "2026-12-18T14:51:24.000Z",
+      "headline": "El Bluetooth se prepara para transmitir video en sus próximas versiones",
+      "text": "La popular tecnología de comunicación inalámbrica Bluetooth se está actualizando para permitir próximamente la transmisión directa de video entre dispositivos, superando sus limitaciones históricas de ancho de banda.",
+      "fullText": "Mistral 5 Architecture Notes",
+      "source": "Hacker News · Gemini",
+      "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+      "q": "¿Qué capacidad completamente nueva sumarán las próximas versiones de Bluetooth según los desarrollos tecnológicos?",
+      "opts": [
+        "Transmitir video",
+        "Conectarse a satélites órbita baja",
+        "Cargar baterías a distancia",
+        "Traducir voz en 50 idiomas sin internet"
+      ],
+      "ans": 0,
+      "exp": "Las próximas iteraciones de Bluetooth incorporarán la capacidad de transmitir video de manera inalámbrica."
+    },
     {
       "id": "ai-1797778804867-bhs56",
       "cat": "IA",
@@ -388,6 +483,20 @@
     "https://www.espinof.com/anime/temporada-4-jujutsu-kaisen-desvela-nuevo-vistazo-explosivo-parte-2-culling-game-sera-uno-mayores-eventos-anime-2027",
     "https://www.xatakaciencia.com/biologia/hallazgo-ambar-53-millones-anos-resulta-ser-nueva-especie-escarabajo",
     "https://www.muycomputerpro.com/2026/12/18/proart-gr1x-mini-pc-ia-agentica-asus-llega-espana",
-    "https://www.dcaulfield.com/memorisation-chatgpt"
+    "https://www.dcaulfield.com/memorisation-chatgpt",
+    "https://github.com/deepseek-ai/3fs",
+    "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails",
+    "https://www.espinof.com/animacion/he-visto-desmadre-granja-hay-detalle-que-no-tiene-ningun-sentido-pelicula-andy-serkis-no-puedo-dejar-pensar",
+    "https://www.xatakaciencia.com/salud/hemos-estado-midiendo-mal-muerte-ciencia-cree-nuestra-fecha-caducidad-biologica-hereditaria-que-creiamos",
+    "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+    "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld",
+    "https://www.espinof.com/estrenos/oficial-vengadores-doomsday-supera-a-spider-man-brand-new-day-consigue-mejor-estreno-historia-cines-estados-unidos",
+    "https://www.xatakaciencia.com/psicologia/david-bueno-neurocientifico-cerebro-esta-atento-a-aprender-idiomas-seis-meses-a-cinco-anos",
+    "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
+    "https://www.espinof.com/actores-y-actrices/robert-niro-a-83-anos-me-levanto-a-5-manana-desayuno-cafe-solo-zumo-naranja-huevos-pan-integral",
+    "https://luxir.org",
+    "https://www.espinof.com/entretenimiento/esta-pelicula-nominada-al-oscar-marco-antes-despues-para-toda-generacion-25-anos-despues-su-magia-sigue-intacta",
+    "https://www.uab.edu/medicine/cinl/images/kfriston_freeenergy_braintheory.pdf",
+    "https://www.makeuseof.com/the-next-version-of-bluetooth-will-stream-video"
   ]
 }
