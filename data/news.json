@@ -1,8 +1,122 @@
 {
-  "updatedAt": "2026-12-20T07:42:36.456Z",
+  "updatedAt": "2026-12-20T07:54:38.632Z",
   "provider": "Gemini",
-  "model": "gemini-3.1-flash-lite-preview",
+  "model": "gemini-3.5-flash-lite",
   "items": [
+    {
+      "id": "ai-1797753278632-o0non",
+      "cat": "IA",
+      "date": "2026-12-19T22:47:07.000Z",
+      "headline": "La EFF lanza una extensión para eliminar los resúmenes de IA en buscadores",
+      "text": "La Fundación Frontera Electrónica (EFF) ha lanzado una extensión de navegador gratuita para que los usuarios puedan eliminar por completo los resúmenes generados por inteligencia artificial en Google y Bing, exigiendo mayor control al usuario.",
+      "fullText": "Don't pay Claude API rates",
+      "source": "Hacker News · Gemini",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "q": "¿Qué organización digital lanzó una extensión para eliminar los resúmenes de IA en Google y Bing?",
+      "opts": [
+        "EFF (Electronic Frontier Foundation)",
+        "Greenpeace",
+        "Amnesty International",
+        "Mozilla Foundation"
+      ],
+      "ans": 0,
+      "exp": "La EFF introdujo esta herramienta para dar la opción de desactivar los resúmenes automáticos de IA en los principales buscadores."
+    },
+    {
+      "id": "ai-1797753278632-pytyb",
+      "cat": "IA",
+      "date": "2026-12-18T22:19:44.000Z",
+      "headline": "El choque entre la cautela de Anthropic y las apuestas de Wall Street",
+      "text": "Mientras Anthropic y diversos investigadores de seguridad reclaman frenar y regular el desarrollo de modelos de IA cada vez más potentes, Wall Street proyecta ingresos de billones de dólares y presiona por acelerar su comercialización.",
+      "fullText": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+      "source": "TechCrunch AI · Gemini",
+      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "q": "¿Qué sector financiero presiona para acelerar el desarrollo de la IA a pesar de las peticiones de cautela de sus creadores?",
+      "opts": [
+        "Wall Street",
+        "El Banco Mundial",
+        "El Fondo Monetario Internacional",
+        "La Reserva Federal exclusiva"
+      ],
+      "ans": 0,
+      "exp": "Wall Street proyecta enormes ingresos económicos con la IA, chocando directamente con las peticiones de los investigadores de frenar el ritmo de desarrollo por seguridad."
+    },
+    {
+      "id": "ai-1797753278632-332nr",
+      "cat": "Tech",
+      "date": "2026-12-19T13:00:00.000Z",
+      "headline": "Expansión del control por voz avanzado de ChatGPT a computadoras Windows",
+      "text": "OpenAI ha lanzado su modo de control por voz avanzado (Skydive) para la aplicación de escritorio de ChatGPT en Windows, ampliando además el acceso a planes de suscripción más económicos.",
+      "fullText": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge -iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage .)\n\nThis week, I've been reading about Mira Murati and AI computers and professional stone skimmers , watching Gary Gulman's excellent new stand-up special , becoming surprisingly emotional at an XKCD comic , turning my Xteink reader into an MP3 player with Crossfade , listening to ProPublica's excellent Paper Trail podcast, wondering how in the world to pronounce Arqorem , and once again getting dangerously close to buying an iPhone Duo .\n\nRead the full story at The Verge.",
+      "source": "The Verge AI · Gemini",
+      "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+      "q": "¿Para qué sistema operativo de escritorio lanzó OpenAI recientemente su modo de control por voz avanzado tras llegar a macOS?",
+      "opts": [
+        "Windows",
+        "Linux",
+        "ChromeOS",
+        "Ubuntu"
+      ],
+      "ans": 0,
+      "exp": "Tras estrenarse en macOS, la función de voz avanzada llegó a la aplicación de escritorio de ChatGPT para Windows."
+    },
+    {
+      "id": "ai-1797753278632-tttqx",
+      "cat": "Cine & TV",
+      "date": "2026-12-19T19:01:08.000Z",
+      "headline": "Skydance prepara adaptaciones cinematográficas de grandes franquicias de videojuegos",
+      "text": "En su apuesta por llevar exitosas franquicias del entretenimiento interactivo al cine y la televisión, Skydance ha puesto en marcha las esperadas adaptaciones de las sagas de videojuegos 'Halo' y 'Warcraft'.",
+      "fullText": "Andy Serkis acaba de estrenar película como director, 'Desmadre en la granja' , pero es innegable que la mayoría del público lo que está esperando es 'El señor de los anillos: La caza de Gollum' , la nueva entrega de la franquicia basada en unos párrafos escritos por JRR Tolkien y que se estrenará el 16 de diciembre de 2027, compitiendo, salvo esperables atrasos, con 'Vengadores: Secret Wars' .\n\nPor supuesto, en la entrevista que me concedió esta semana tenía que preguntarle sobre ella, a sabiendas de que no me iba a decir nada específico. Pero oye, este pequeño tessssoro que nos llevamos.\n\nUna película para gobernarlas a todas\n\nRandy Meeks (Espinof): Tengo que preguntar esto, sabes que iba a llegar... Ahora estás en la posproducción de 'El Señor de los Anillos: La caza de Gollum'. ¿Cómo te sientes tras lanzar el primer avance y ver la reacción del público?\n\nAndy Serkis: Es emocionante saber que hay tanta gente realmente entusiasmada con la película. Es encantador saber que la base de fanáticos es tan positiva al respecto. Estamos justo en medio del montaje en este momento, así que es un momento muy interesante y emocionante. Espero que esta historia resuene, y tengo la esperanza de que así sea.\n\nAndy Serkis, director de 'Desmadre en la granja': \"Esta película ha causado un debate enorme y mucha gente la odia, pero Orwell no escribió el libro para ser amado\"\n\nRM: Por definición, cada película o serie de 'El Señor de los Anillos' que se haga a partir de ahora va a tener cierto grado de inventiva. ¿Cómo logras el equilibrio adecuado con 'La caza de Gollum' para que sintamos que proviene directamente de la prosa de Tolkien sin caer en el fanfiction ?\n\nAS: Trabajamos muy de cerca con el Tolkien Estate en todo nuestro material, muy de cerca, en verdad. La forma en que la Tierra Media de Peter Jackson se concibió siempre ha consistido en honrar el material original todo lo posible. Obviamente, si estás interpretando una obra literaria para la pantalla tiene que haber un toma y daca , pero no creo que encuentres a un equipo de cineastas más leal a Tolkien que quienes crearon la franquicia original y quienes han sido los guionistas de esto.",
+      "source": "Espinof · Gemini",
+      "url": "https://www.espinof.com/entrevistas/andy-serkis-senor-anillos-caza-gollum-su-fidelidad-a-tolkien-estas-interpretando-obra-literaria-tiene-que-haber-toma-daca",
+      "q": "¿Qué dos reconocidas franquicias de videojuegos adaptará Skydance al cine y la televisión?",
+      "opts": [
+        "Halo y Warcraft",
+        "Zelda y Mario Bros",
+        "God of War y Fortnite",
+        "Call of Duty y Battlefield"
+      ],
+      "ans": 0,
+      "exp": "Skydance continúa expandiendo las adaptaciones de videojuegos a la gran y pequeña pantalla con 'Halo' y 'Warcraft'."
+    },
+    {
+      "id": "ai-1797753278632-5rzq7",
+      "cat": "Ciencia",
+      "date": "2026-12-19T12:31:10.000Z",
+      "headline": "La ciencia explica por qué las personas que hablan alto no son necesariamente agresivas",
+      "text": "Más de 30 años de investigación en psicología experimental demuestran que el volumen vocal elevado no es señal de agresividad, sino un reflejo de personas que experimentan y procesan las emociones con mayor intensidad.",
+      "fullText": "Cada vez más personas mayores en Inglaterra (y por extensión en otros lugares donde es posible) calientan su casa quemando leña, y sus pulmones, con los años, parecen notarlo. Un estudio de University College de Londres (UCL) que siguió durante 19 años a casi 20.000 personas de más de 50 años concluye que quienes se calientan con combustible sólido, sobre todo con leña, sufren un declive más rápido de la función pulmonar . Los participantes rellenaban cada dos años cuestionarios sobre su salud y su estilo de vida, y uno de los grandes cambios de esas dos décadas fue precisamente cómo caldeaban el hogar.\n\nLa codirectora de este estudio en la UCL, Laura Horsfall, lo explica con cifras señalando que “en dos décadas, el uso de combustible sólido entre los adultos mayores de Inglaterra pasó del 11% al 17% , impulsado por completo por la leña, que casi se duplicó”.\n\nEse aumento no se repartió al azar: la probabilidad de quemar leña era un 62% mayor en las casas grandes, y un 37% mayor en el tercio más acomodado de los participantes, y quienes tenían estudios universitarios, vivían en una casa antigua o residían en el campo tenían más del doble de probabilidades de calentarse con combustible sólido. También conviene señalar que los usuarios de combustible sólido fumaban menos tabaco.\n\nCada cuatro años, enfermeras visitaban a los participantes para medir su función pulmonar, y cerca de 7.000 se hicieron varias pruebas , lo que permitió seguir cómo cambiaba la de cada persona. Inicialmente, parece que quienes quemaban leña parecían salir ganando; pero al comparar varias pruebas a lo largo del tiempo, el resultado cambió.\n\nHasta Apple se ha subido a la ola de la longevidad: iOS 27.3 ya te calcula una \"edad biológica\"\n\nHorsfall lo resume explicando que los participantes que usaban combustible sólido en sus sesentena partían, de media, con unos pulmones más sanos (tras ajustar por todas las diferencias posibles), pero su función pulmonar cayó alrededor de un 29% más deprisa . Se vio con claridad en el FEV1, el volumen de aire que sale en el primer segundo de una espiración a fondo: los usuarios arrancaban con unos 90 ml de ventaja y, aun así, perdieron una media de 322 ml en 19 años, frente a 250 ml en quienes no lo usaban. El descenso fue más rápido entre los mayores, sobre todo entre los hombres, y confirma un análisis previo de ocho años del mismo equipo.\n\nEl tabaco como punto de referencia\n\n¿Es comparable al tabaco? Más o menos, pero a menor escala: la columna señala que el ritmo extra de pérdida fue aproximadamente la mitad del que sufren quienes fuman. Eso sí, el estudio no halló relación con ingresos hospitalarios ni con muertes; y Horsfall advierte de que los usuarios eran mayoritariamente personas con más recursos , cuya ventaja de salud podría tapar un posible daño. La medición del declive pulmonar, añade, se ve menos afectada, porque sigue a las mismas personas a lo largo del tiempo.",
+      "source": "Xataka Ciencia · Gemini",
+      "url": "https://www.xatakaciencia.com/salud/personas-mayores-que-calientan-su-casa-combustible-solido-pierden-funcion-pulmonar-rapido-estudio",
+      "q": "Según estudios de psicología experimental citados por la ciencia, ¿a qué se debe habitualmente que algunas personas hablen muy alto o griten?",
+      "opts": [
+        "A que sienten las emociones con más fuerza",
+        "A un trastorno crónico de las cuerdas vocales",
+        "A un historial de agresividad reprimida",
+        "A problemas severos de audición personal"
+      ],
+      "ans": 0,
+      "exp": "La investigación apunta a que el volumen vocal alto está ligado a una vivencia emocional más intensa, descartando que sea sinónimo automático de ira o agresividad."
+    },
+    {
+      "id": "ai-1797753278632-osqbz",
+      "cat": "Ciencia",
+      "date": "2026-12-19T14:10:05.000Z",
+      "headline": "Por qué la frustración y el esfuerzo al aprender son excelentes para el cerebro",
+      "text": "Según la neurocientífica Lara Boyd, la sensación de frustración al intentar dominar algo difícil no es señal de incapacidad, sino el motor biológico clave que el cerebro necesita para generar cambios neuroplásticos.",
+      "fullText": "What code looks like when you're blind",
+      "source": "Hacker News · Gemini",
+      "url": "https://quin.fyi/posts/what-code-looks-like.html",
+      "q": "Según la neurocientífica Lara Boyd, ¿cómo procesa el cerebro la dificultad y el fracaso al aprender algo nuevo?",
+      "opts": [
+        "Como estímulos muy buenos para su plasticidad y aprendizaje",
+        "Como un daño irreversible a las neuronas",
+        "Como una señal para apagar la memoria a corto plazo",
+        "Como un bloqueo que impide retener información"
+      ],
+      "ans": 0,
+      "exp": "El esfuerzo ante la dificultad activa mecanismos cerebrales esenciales para la adaptación y el aprendizaje profundo."
+    },
     {
       "id": "ai-1797752556456-0cxfc",
       "cat": "Cine & TV",
@@ -132,6 +246,20 @@
     "https://www.xatakaciencia.com/paleontologia/dos-cuernos-parte-posterior-cabeza-investigadores-descubren-dragon-prehistorico-156-millones-anos",
     "https://www.muycomputerpro.com/2026/12/18/micron-vende-toda-hbm-2027-escasez-dram",
     "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
-    "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse"
+    "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse",
+    "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+    "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension",
+    "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+    "https://www.espinof.com/entrevistas/andy-serkis-senor-anillos-caza-gollum-su-fidelidad-a-tolkien-estas-interpretando-obra-literaria-tiene-que-haber-toma-daca",
+    "https://www.xatakaciencia.com/salud/personas-mayores-que-calientan-su-casa-combustible-solido-pierden-funcion-pulmonar-rapido-estudio",
+    "https://quin.fyi/posts/what-code-looks-like.html",
+    "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration",
+    "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+    "https://www.espinof.com/proyectos/skydance-apuesta-videojuegos-marcha-adaptaciones-halo-warcraft-al-cine-television",
+    "https://www.xatakaciencia.com/psicologia/psicologia-dice-que-personas-que-hablan-alto-a-veces-gritan-no-agresivas-realidad-sienten-emociones-fuerza-que-resto",
+    "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
+    "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+    "https://www.espinof.com/todo-lo-que-sabemos/nueva-avatar-no-ha-terminado-todo-que-sabemos-temporadas-2-3-seven-havens-que-depara-futuro-a-pavi-nisha",
+    "https://www.xatakaciencia.com/psicologia/lara-boyd-neurocientifica-fisioterapeuta-fracaso-esfuerzo-dificultad-realidad-muy-buenos-para-cerebro"
   ]
 }
