@@ -1,8 +1,65 @@
 {
-  "updatedAt": "2026-12-21T09:58:22.013Z",
+  "updatedAt": "2026-12-21T20:40:59.436Z",
   "provider": "Gemini",
   "model": "gemini-3.5-flash-lite",
   "items": [
+    {
+      "id": "ai-1797885659436-ef3hc",
+      "cat": "Ciencia",
+      "date": "2026-12-21T17:03:08.000Z",
+      "headline": "El eclipse solar más largo del siglo XXI en tierra firme",
+      "text": "El 2 de agosto de 2027 se producirá el eclipse solar total más largo del siglo XXI visible en tierra firme, cruzando el sur de España, el norte de África y la península arábiga.",
+      "fullText": "España ya vio un eclipse total el 12 de agosto de 2026 y, un año después, el 2 de agosto de 2027, la Luna volverá a tapar el Sol por completo sobre el sur de España, el norte de África y la península arábiga. Será el más largo del siglo XXI en tierra firme. La totalidad alcanzará hasta seis minutos y 23 segundos.\n\nLa franja y la visibilidad. Un eclipse solar total se produce cuando la Luna pasa exactamente entre la Tierra y el Sol y proyecta su sombra sobre una estrecha banda de la superficie terrestre, ocultando por completo el disco solar dentro de esa zona. El Instituto Geográfico Nacional describe una franja que empieza en el Atlántico, cruza el estrecho de Gibraltar de oeste a este, sigue la costa norteafricana hasta Egipto, atraviesa el mar Rojo y continúa por Arabia Saudí, Yemen y el extremo noreste de Somalia; en Europa, solo España tendrá totalidad.\n\nNo es una langosta en miniatura, es uno de los mariscos más sabrosos y caros de Galicia, pero es difícil de encontrar\n\nLa lista de países de Time and Date añade a esa ruta Gibraltar, Marruecos, Argelia, Túnez, Libia y Sudán. En España, la totalidad cubrirá las ciudades autónomas de Ceuta y Melilla, casi toda la provincia de Cádiz, parte de la de Málaga y el extremo sur de las de Granada y Almería, mientras que en el resto del país y en otras áreas de Europa, África, Oriente Medio y Asia se verá de manera parcial.\n\nCeuta tendrá la totalidad más larga, entre las 10:45 y las 10:50 y con cuatro minutos y 48 segundos de duración; en Melilla serán cuatro minutos y 34 segundos, en Cádiz capital dos minutos y 54 segundos y en Málaga un minuto y 48 segundos. Quien quiera saber cómo se verá en su municipio puede consultar un mapa municipio a municipio .\n\nPor qué destaca en duración. Los cálculos de la NASA dan una totalidad máxima de seis minutos y 23 segundos. Eso sitúa a este eclipse como el segundo más largo del siglo XXI, a solo 16 segundos del del 22 de julio de 2009 (seis minutos y 39 segundos, sobre el océano Pacífico), pero como el más largo en tierra firme: no habrá otro de mayor duración hasta el 3 de junio de 2114.\n\nEgipto reúne tanto el punto de máxima duración como el máximo del eclipse, y el IGN considera que los lugares de la línea central egipcia son los mejores del mundo para verlo. Cerca de Luxor, la totalidad supera los seis minutos con el Sol a más de 80 grados sobre el horizonte.\n\nOjo con la norma ISO 12312-2: cómo saber si tus gafas para el eclipse son seguras o una estafa peligrosa",
+      "source": "Xataka Ciencia · Gemini",
+      "url": "https://www.xatakaciencia.com/astronomia/eclipse-solar-largo-siglo-tierra-firme-sera-2027-donde-podra-verse-como-observarlo",
+      "q": "¿En qué año ocurrirá el eclipse solar total más largo del siglo XXI en tierra firme?",
+      "opts": [
+        "2027",
+        "2026",
+        "2030",
+        "2050"
+      ],
+      "ans": 0,
+      "exp": "El eclipse de agosto de 2027 destaca por su inusitada duración sobre territorio continental."
+    },
+    {
+      "id": "ai-1797885659436-tpomw",
+      "cat": "Tech",
+      "date": "2026-12-21T13:17:54.000Z",
+      "headline": "Automatización total de las finanzas corporativas para 2030",
+      "text": "Se estima que para el año 2030 las aplicaciones ERP en la nube automatizarán de forma autónoma el 80% de las tareas financieras transaccionales rutinarias.",
+      "fullText": "Los CFOs tienen que prepararse para un futuro no muy lejano en el que las aplicaciones de planificación de recursos empresariales (ERP) hagan de forma autónoma la mayor parte de tareas financieras transaccionales rutinaria s, según las previsiones de la consultora Gartner .\n\nSus expertos prevén que para 2030, los ERP en la nube que tengan asistentes de IA integrados realizará el 80% de estas tareas, siempre dentro de los objetivos y controles establecidos por las empresas. Esto hace que sea cada vez más importante elegir la plataforma más adecuada para las necesidades empresariales específicas de cada empresa.\n\nPor eso es recomendable que los CFOs, antes de buscar tecnologías que implantar, tengan claros qué objetivos desean cumplir. La IA está cambiando cómo funcionan los ERP en la nube, que ya no serán sistemas pasivos de registro, sino que se convertirán a corto plazo en plataformas de ejecución y análisis, con distintas herramientas con las que las empresas podrán cubrir distintas necesidades sin tener que personalizar un sistema central. Según Gartner, habrá cuatro casos de uso comunes para los ERP en la nube a implementar en función de cada empresa:\n\n1 – Empresas en expansión : las compañías que crezcan con rapidez necesitarán ERP en la nube que sean capaces de absorber grandes volúmenes de transacciones, dar soporte a nuevas unidades de negocio y ampliar procesos financieros sin aumentar al mismo ritmo la plantilla de sus departamentos financieros. La elección adecuada de un ERP en la nube para ellas depende de hacia dónde se dirigen en el futuro, así como de valorar qué exigencias operativas son las más importantes en la actualidad, en qué aspectos se puede transigir y qué capacidades serán fundamentales a medida que el negocio cambie.\n\n2 – Empresas complejas : este tipo de compañías, que gestionan diversos modelos de negocio, unidades oeprativas, sistemas heredados o integraciones tecnológicas exigentes, necesitan un ERP en la nube que lo conecte todo sin ocultar el rendimiento financierto. Para ello es necesaria una integración inteligente, así como capacidades analíticas y de generación de informes sólidas, que se ofrece a través de una arquitectura modular que pueda gestionar distintos procesos y sistemas en toda la empresa. Los CFOs tendrán que decidir qué nivel de complejidad conserva la nueva plataforma de ERP en la nube, porque lo ideal es que el paso hacia él simplifique y estandarice las finanzas, y que conserve la flexibilidad necesaria para abarcar las diferencias de la empresa.\n\n3 – Empresas globales : las multinacionales necesitan un ERP en la nube que pueda gestionar los procesos financieros con coherencia, mientras da soporte a distintas entidades jurídicas, divisas, normas contables y regímenes normativos. Los factores diferenciadores clave de este tipo de herramientas serán la facilidad de configuración y la capacidad para afrontar la volatilidad normativa. En este caso, los CFO deben buscar soluciones con controles normativso y de cumplimiento sólidos, con capacidades de cierre financiero para múltiples entidades. También tendrán que determinar los aspectos en los que deben estandarizarse los procesos a nivel global, y en cuáles es necesaria una variación por los requisitos locales.\n\n4 – Empresas con finanzas autónomas : las compañías que quieren ampliar su autonomía en procesos financieros necesitan un ERP en la nube con capacidades de IA reguladas sólidas que permitan procesos contables autónomos, pistas de auditoría claras y una gestión de excepciones sólida, con el fin de garantizar que se activa la supervisión humana cuando haya que emitir un juicio o tomar decisiones importantes de control. Los CFO, además, tendrán que establecer qué actividades financieras pueden ser autónomas de manera segura y en cuáles es necesaria la intervención humana para dedicarse a la gestión de excepciones, refuerzo de controles y apoyo a las decisiones de empresa.\n\nIrmina Melarkode, Analista Directora de la División de Finanzas de Gartner , ha recordado, eso sí, que «no hay un solo proveedor de ERP en la nube que se adapte a todas las funciones financieras. A medida que estos sistemas asumen más tareas financieras, la selección de la plataforma adecuada cobra mayor importancia, ya que los distintos casos de uso requerirán capacidades específicas del ERP en la nube» .",
+      "source": "MuyComputerPRO · Gemini",
+      "url": "https://www.muycomputerpro.com/2026/12/21/aplicaciones-erp-nube-automatizaran-tareas-financieras-transaccionales-2030",
+      "q": "¿Qué porcentaje de tareas financieras transaccionales automatizarán los ERP en la nube para 2030 según las previsiones?",
+      "opts": [
+        "80 %",
+        "50 %",
+        "95 %",
+        "30 %"
+      ],
+      "ans": 0,
+      "exp": "Las previsiones apuntan a que la inteligencia y automatización en la nube absorberán casi por completo las tareas rutinarias de finanzas en pocos años."
+    },
+    {
+      "id": "ai-1797885659436-rpste",
+      "cat": "IA",
+      "date": "2026-12-21T18:13:37.000Z",
+      "headline": "Dimisión en Google DeepMind por el ritmo de la IA",
+      "text": "El investigador Neel Nanda renunció a Google DeepMind pidiendo la intervención de los gobiernos para frenar el desarrollo de la IA fronteriza ante la obsolescencia de los mecanismos de seguridad.",
+      "fullText": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
+      "source": "TechCrunch AI · Gemini",
+      "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+      "q": "¿Qué cargo ocupaba Neel Nanda antes de renunciar a Google DeepMind por preocupaciones sobre el ritmo de la IA?",
+      "opts": [
+        "Investigador de interpretabilidad",
+        "Director ejecutivo",
+        "Ingeniero de hardware",
+        "Jefe de ciberseguridad"
+      ],
+      "ans": 0,
+      "exp": "Nanda dejó su puesto como investigador de interpretabilidad advirtiendo sobre los riesgos del avance descontrolado."
+    },
     {
       "id": "ai-1797847102013-dcv3j",
       "cat": "IA",
@@ -674,6 +731,20 @@
     "https://words.filippo.io/yubikey-agent-pqc",
     "https://www.espinof.com/directores-y-guionistas/peter-jackson-desvela-cual-su-pelicula-favorita-senor-anillos",
     "https://arxiv.org/abs/2611.34923",
-    "https://paperpile.com/blog/rise-and-fall-hallucinations"
+    "https://paperpile.com/blog/rise-and-fall-hallucinations",
+    "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines",
+    "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+    "https://www.espinof.com/estrenos/agujero-guion-vengadores-doomsday-que-esta-volviendo-locos-a-todos-fans-marvel",
+    "https://www.xatakaciencia.com/astronomia/eclipse-solar-largo-siglo-tierra-firme-sera-2027-donde-podra-verse-como-observarlo",
+    "https://www.muycomputerpro.com/2026/12/21/dgt-limita-parte-servicios-tras-ciberataque",
+    "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235",
+    "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills",
+    "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+    "https://www.espinof.com/estrenos/6-mayores-diferencias-dune-3-novela-frank-herbert-como-denis-villeneuve-ha-cambiado-mesias-dune-dejarla-irreconocible",
+    "https://www.xatakaciencia.com/tecnologia/jensen-huang-reconoce-que-algunos-chips-nvidia-fueron-desviados-a-china",
+    "https://www.muycomputerpro.com/2026/12/21/aplicaciones-erp-nube-automatizaran-tareas-financieras-transaccionales-2030",
+    "https://pi.dev/roam",
+    "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns"
   ]
 }
