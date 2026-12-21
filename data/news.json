@@ -1,8 +1,84 @@
 {
-  "updatedAt": "2026-12-20T19:11:51.392Z",
+  "updatedAt": "2026-12-21T00:05:08.617Z",
   "provider": "Gemini",
   "model": "gemini-3.5-flash-lite",
   "items": [
+    {
+      "id": "ai-1797811508617-e3thu",
+      "cat": "IA",
+      "date": "2026-12-20T19:52:05.000Z",
+      "headline": "Fallo de seguridad en Google Gemini expuso títulos de chats",
+      "text": "Un investigador logró obtener una transmisión en vivo con los títulos de los chats privados de los usuarios de Google Gemini debido a una vulnerabilidad en la plataforma.",
+      "fullText": "I got a live feed of everyone's Gemini chat titles",
+      "source": "Hacker News · Gemini",
+      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "q": "¿Qué datos de los usuarios de Google Gemini quedaron expuestos en un reciente fallo de seguridad?",
+      "opts": [
+        "Los títulos de sus chats",
+        "Las contraseñas de Google",
+        "Las tarjetas de crédito guardadas",
+        "La ubicación en tiempo real"
+      ],
+      "ans": 0,
+      "exp": "El fallo permitió acceder en directo a los títulos de las conversaciones que los usuarios mantenían con la IA."
+    },
+    {
+      "id": "ai-1797811508617-ohrr1",
+      "cat": "Cine & TV",
+      "date": "2026-12-20T21:48:42.000Z",
+      "headline": "Denis Villeneuve rechaza tajantemente la inteligencia artificial en el cine",
+      "text": "El aclamado director de 'Dune' ha declarado de forma contundente que en sus películas no hay IA, advirtiendo que si esta tecnología llega a reemplazar la creatividad humana, estaremos ante un grave problema.",
+      "fullText": "\"If it replaces human creativity, then there's a problem.\"",
+      "source": "TechCrunch AI · Gemini",
+      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+      "q": "¿Quién es el director de cine conocido por rechazar el uso de la IA en sus producciones por amenazar la creatividad humana?",
+      "opts": [
+        "Denis Villeneuve",
+        "Christopher Nolan",
+        "James Cameron",
+        "Ridley Scott"
+      ],
+      "ans": 0,
+      "exp": "Denis Villeneuve ha defendido firmemente que el cine debe mantenerse como un producto de la creatividad puramente humana."
+    },
+    {
+      "id": "ai-1797811508617-m6nuw",
+      "cat": "Ciberseguridad",
+      "date": "2026-12-20T21:01:10.000Z",
+      "headline": "Las vulnerabilidades informáticas se disparan a un ritmo sin precedentes",
+      "text": "El panorama de la ciberseguridad sufrió un cambio drástico cuando los hackeos y las vulnerabilidades registradas (CVEs) experimentaron un crecimiento exponencial, alcanzando un ritmo 32 veces mayor.",
+      "fullText": "A pesar de que tiene sus férreos defensores, escudados con fuerza tras argumentos como \"está hecha para fans\", \"se ha creado así para que parezca un cómic\" o \"no está hecha para ser Ciudadano Kane\" —doy fe de la veracidad de estos pretextos—, 'Vengadores: Doomsday' se postula con firmeza para convertirse en uno de los blockbusters multimillonarios más desastrosos de los últimos años .\n\nCuriosamente —o no tanto—, muchas de las personas que han salido decepcionadas de las proyecciones del último bombazo comercial del Universo Cinematográfico de Marvel no están dudando en subrayar que el descalabro creativo \"se veía venir de lejos\"; un pensamiento ligado, muy probablemente, a los secretos a voces sobre el modelo de producción de la Marvel Studios de Kevin Feige.\n\nCaldo de cultivo para el desastre\n\nDesde hace meses, tanto los hermanos Russo, padres de la criatura, como varios miembros del equipo artístico, han aireado que momentos determinantes para la narrativa se escribieron el día anterior a su rodaje, que se ha estado abrazando la improvisación como puntal del workflow al sumergirse en la filmación sin un guion finalizado e, incluso, que la cinta estará cambiando incluso una vez se haya estrenado.\n\nPues bien, a todas estas malas praxis , caldo de cultivo para el desastre, varias personas vinculadas a la producción han sumado aún más detalles. Su testimonio ha quedado recogido en un interesantísimo artículo de Vulture que retrata el proceso de producción de 'Vengadores: Doomsday' , y en el que figuras como el representante de uno de los intérpretes de la película han arrojado luz.\n\nTodas las películas del Universo Marvel ordenadas de peor a mejor\n\nSin ir más lejos, este agente ha explicado que la grabación fue sujeta a largas pausas , alterando drásticamente el plan de rodaje, para dar tiempo a los guionistas a ir uniendo los fragmentos de guion existentes y capturados en cámara como buenamente podían.\n\nMarvel rueda todas sus películas sin un guion terminado. Lo que hacen es coger las set pieces —las secuencias importantes que saben que quieren rodar— y rodar un montón de material en torno a ellas. Hacen estos esbozos. Luego van retocándolo, editándolo y montándolo todo. Y, mientras lo hacen, dicen: “Oh, necesitamos una escena aquí que una estos momentos.",
+      "source": "Espinof · Gemini",
+      "url": "https://www.espinof.com/divulgacion/vengadores-doomsday-caotica-como-su-modelo-produccion-marcado-improvisacion-parones-luchas-actores",
+      "q": "¿Aproximadamente cuántas veces más rápido avanzó el registro de vulnerabilidades (CVEs) según las estadísticas recientes?",
+      "opts": [
+        "32 veces",
+        "10 veces",
+        "50 veces",
+        "5 veces"
+      ],
+      "ans": 0,
+      "exp": "El reporte destacó que el ritmo de las vulnerabilidades se multiplicó por 32, evidenciando un aumento exponencial en los ataques."
+    },
+    {
+      "id": "ai-1797811508617-ms29m",
+      "cat": "Tech",
+      "date": "2026-12-17T14:00:17.000Z",
+      "headline": "El daño silencioso de los rayos cósmicos en las cámaras espaciales",
+      "text": "Las cámaras instaladas en el espacio exterior sufren daños y alteraciones constantes en sus sensores debido al impacto directo de los rayos cósmicos que viajan por el universo.",
+      "fullText": "The Load Choker: An Australian Invention That Makes Tie-Down Faster and Safer",
+      "source": "Hacker News · Gemini",
+      "url": "https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer",
+      "q": "¿Qué elemento del espacio exterior causa daños físicos y alteraciones en las cámaras de las naves espaciales?",
+      "opts": [
+        "Los rayos cósmicos",
+        "El viento solar térmico",
+        "Los asteroides microscópicos",
+        "La radiación ultravioleta de la Luna"
+      ],
+      "ans": 0,
+      "exp": "Los rayos cósmicos alteran los píxeles y deterioran gradualmente los sensores de imagen utilizados en misiones espaciales."
+    },
     {
       "id": "ai-1797793911392-09ri8",
       "cat": "Cine & TV",
@@ -497,6 +573,17 @@
     "https://luxir.org",
     "https://www.espinof.com/entretenimiento/esta-pelicula-nominada-al-oscar-marco-antes-despues-para-toda-generacion-25-anos-despues-su-magia-sigue-intacta",
     "https://www.uab.edu/medicine/cinl/images/kfriston_freeenergy_braintheory.pdf",
-    "https://www.makeuseof.com/the-next-version-of-bluetooth-will-stream-video"
+    "https://www.makeuseof.com/the-next-version-of-bluetooth-will-stream-video",
+    "https://paul.koeck.dev/writeups/gemini-chat-titles",
+    "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film",
+    "https://www.espinof.com/divulgacion/vengadores-doomsday-caotica-como-su-modelo-produccion-marcado-improvisacion-parones-luchas-actores",
+    "https://www.core77.com/posts/145995/the-load-choker-an-australian-invention-that-makes-tie-down-faster-and-safer",
+    "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls",
+    "https://www.espinof.com/actores-y-actrices/scarlett-johansson-confiesa-motivo-que-le-llevo-a-fichar-the-batman-parte-ii-llevaba-mucho-tiempo-intentandolo",
+    "https://github.com/wojfil/iskierka",
+    "https://www.petervijeh.com/projects/hacks-and-outages",
+    "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case",
+    "https://suvakov.github.io/vibes/coffeecupnavigation/index.html",
+    "https://petapixel.com/2026/12/15/this-is-what-cosmic-ray-damage-does-to-cameras-in-space"
   ]
 }
