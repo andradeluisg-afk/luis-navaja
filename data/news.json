@@ -1,8 +1,122 @@
 {
-  "updatedAt": "2026-12-22T09:45:20.467Z",
+  "updatedAt": "2026-12-22T18:38:03.558Z",
   "provider": "Gemini",
   "model": "gemini-3.5-flash-lite",
   "items": [
+    {
+      "id": "ai-1797964683558-jngrf",
+      "cat": "Tech",
+      "date": "2026-12-22T15:58:09.000Z",
+      "headline": "Agente de programación para iPhone",
+      "text": "Cognition ha llevado su agente de inteligencia artificial Devin al iPhone y iPad, permitiendo a los desarrolladores delegar tareas de código, revisar solicitudes y fusionar cambios sin necesidad de estar frente a un ordenador.",
+      "fullText": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "source": "Hacker News · Gemini",
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "q": "¿Qué dispositivo móvil ha recibido la llegada del agente de IA Devin para programar?",
+      "opts": [
+        "iPhone y iPad",
+        "Samsung Galaxy",
+        "Google Pixel",
+        "Nintendo Switch"
+      ],
+      "ans": 0,
+      "exp": "Devin ahora permite a los desarrolladores gestionar tareas de código directamente desde dispositivos iOS."
+    },
+    {
+      "id": "ai-1797964683558-ba9fg",
+      "cat": "IA",
+      "date": "2026-12-22T16:41:50.000Z",
+      "headline": "Menos tráfico web por la IA de Google",
+      "text": "Google ha admitido en documentos internos que sus funciones de búsqueda basadas en inteligencia artificial están reduciendo drásticamente el tráfico web que reciben los editores y sitios web originales.",
+      "fullText": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+      "source": "TechCrunch AI · Gemini",
+      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "q": "Según admisiones de Google, ¿qué efecto están causando sus funciones de búsqueda con IA en los sitios web?",
+      "opts": [
+        "Reducen significativamente su tráfico",
+        "Aumentan sus ingresos por publicidad",
+        "Eliminan la necesidad de usar bases de datos",
+        "Duplican la velocidad de carga"
+      ],
+      "ans": 0,
+      "exp": "Las respuestas directas de la IA hacen que menos usuarios visiten las páginas web de origen."
+    },
+    {
+      "id": "ai-1797964683558-wtnjh",
+      "cat": "Cine & TV",
+      "date": "2026-12-22T13:27:18.000Z",
+      "headline": "La condición de Liam Neeson para 'Venganza 4'",
+      "text": "Liam Neeson descartó protagonizar una cuarta entrega de 'Venganza' (Taken), bromeando con que solo lo haría si los secuestrados fueran los nietos de su personaje, Bryan Mills, ya que la trama original está totalmente agotada.",
+      "fullText": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable , Google representatives Vinod Muralidhar and Mike Hansen said that \"far fewer people\" are clicking through to the sources cited by AI answer engines, and that most websites were never built to handle this scenario.\n\nFor twenty-five years, the contract between websites and crawlers was simple: a bot indexes your HTML, ranks it against competitors, and hands a human ten blu …\n\nRead the full story at The Verge.",
+      "source": "The Verge AI · Gemini",
+      "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+      "q": "¿A qué edad se convirtió Liam Neeson en una gran estrella global del cine de acción?",
+      "opts": [
+        "A los 54 años",
+        "A los 30 años",
+        "A los 40 años",
+        "A los 65 años"
+      ],
+      "ans": 0,
+      "exp": "Neeson reinventó su carrera como héroe de acción en 2002 con 54 años gracias a la película dirigida por Pierre Morel."
+    },
+    {
+      "id": "ai-1797964683558-syhu4",
+      "cat": "Ciencia",
+      "date": "2026-12-22T18:31:12.000Z",
+      "headline": "Búho frena centro de datos en Noruega",
+      "text": "Un proyecto para construir un centro de datos destinado a inteligencia artificial valorado en 2.400 millones de euros fue suspendido en Noruega tras descubrirse en la zona un búho en peligro de extinción.",
+      "fullText": "Pasan los años y sigue resultando fascinante mirar atrás y comprobar cómo un actor como Liam Neeson terminó convirtiéndose en una de las grandes estrellas del cine de acción con 54 años . Fue en el año 2002, cuando el cineasta francés Pierre Morel convirtió al actor en el agente especial Bryan Mills, cuyas \"habilidades específicas\" convirtieron 'Venganza' en un auténtico jolgorio para los fans de la acción.\n\nDesde entonces, además de convertirse en uno de los hombres de confianza para Jaume Collet-Serra en thrillers como 'Sin identidad' , 'Non Stop' , 'El pasajero' o 'Una noche para sobrevivir' —todos ellos de lo más apetecibles con sus peculiares miradas al cine de referentes como Hitchcock o Walter Hill—, Neeson repitió como Mills en dos secuelas de la mencionada 'Venganza' que no estuvieron a la altura de la original.\n\n\"Querían que hiciera una con Jackie Chan\". Liam Neeson, sobre la única película de acción que ha rechazado en toda su carrera\n\nAhora, cuando se cumplen 11 años del estreno de 'V3nganza' , el irlandés ha confirmado que la idea de hacer una 'Veng4nza' está totalmente descartada . Ha sido durante una entrevista con The Direct , en la que ha explicado que el motivo que deja fuera de la ecuación una cuarta parte es, simple y llanamente, el agotamiento de la trama.\n\nNo, no ha habido ninguna conversación. Creo que, tal vez, hemos agotado la trama. ¿Sabes a qué me refiero? Maggie Grace, una actriz maravillosa que interpretó a mi hija, ahora tiene dos hijos. Así que, a menos que tenga que ver con el secuestro de mi nieto, no lo creo. Creo que ya lo hemos agotado.\n\nNeeson, que ya dejó clara su intención de dejar atrás las ensaladas de tiros y tortas en 2024, asegurando que a sus 72 primaveras \"tiene que terminar en algún momento\" porque \"no puedes engañar al público\", además de la continuación de la inesperadamente solvente 'Ice Road' , ha estrenado este mismo año 'La mangosta' y 'Operación Teherán'. Parece que, después de todo, la acción no entiende de edades .\n\nEn Espinof | Las 35 mejores películas de acción de la historia\n\nEn Espinof | \"Le supliqué al director si podía eliminarla\". Liam Neeson admite que se avergüenza de una de las mejores escenas de su carrera",
+      "source": "Espinof · Gemini",
+      "url": "https://www.espinof.com/actores-y-actrices/liam-neeson-descarta-cuarta-parte-venganza-a-no-ser-que-secuestrados-sean-nietos-bryan-mills-hemos-agotado-trama",
+      "q": "¿Qué animal provocó la suspensión de un centro de datos de 2.400 millones de euros en Noruega?",
+      "opts": [
+        "Un búho en peligro de extinción",
+        "Un oso pardo siberiano",
+        "Una especie rara de lince",
+        "Un castor protegido"
+      ],
+      "ans": 0,
+      "exp": "El hallazgo de un búho protegido detuvo la macroinfraestructura tecnológica para proteger la fauna local."
+    },
+    {
+      "id": "ai-1797964683558-d4fu2",
+      "cat": "Tech",
+      "date": "2026-12-22T17:15:08.000Z",
+      "headline": "Récord histórico en servidores",
+      "text": "El mercado mundial de servidores disparó sus ingresos hasta alcanzar la cifra récord de 227.600 millones de dólares en el tercer trimestre de 2026, impulsado mayoritariamente por la demanda tecnológica.",
+      "fullText": "El debate sobre cuánto espacio le queda a la fauna salvaje cuando crece la infraestructura digital suele sonar a conflicto teórico hasta que choca con una obra concreta. En Noruega, el proyecto de un centro de datos para inteligencia artificial valorado en 2,4 mil millones de euros ha quedado en pausa después de que el Estado anulara el trámite urbanístico que lo permitía, en una zona donde vecinos y ecologistas alertan de la presencia de una rapaz nocturna amenazada.\n\nLa promotora británica GreenScale , respaldada por más de 1,4 mil millones de euros de financiación de la firma alemana DTCP, planeaba levantar el complejo Tonstad Datapark en Sirdal, uno de los polos hidroeléctricos más relevantes del sur de Noruega. Aunque los responsables locales apoyaban la iniciativa, el representante de la administración estatal en la región de Agder anuló el 10 de noviembre la modificación del plan urbanístico que permitía el centro de datos, al considerar que debía tramitarse por la vía ordinaria y no por el procedimiento simplificado que usó el municipio, y que faltaba la evaluación de impacto exigida.\n\nEl gran desplazamiento de los centros de datos en Europa: están dejando el centro para acudir a la periferia del continente\n\nEn Noruega, el búho real ( Bubo bubo ), considerado la especie de búho más grande de Europa, está catalogado como especie en peligro de extinción. A simple vista, llama la atención por sus ojos de un naranja intenso y por los penachos de plumas que recuerdan a orejas. Según detalla The Peregrine Fund , sus poblaciones cayeron con fuerza durante la primera mitad del siglo XX a causa de la caza y el envenenamiento, y aunque las medidas de conservación ayudaron a su recuperación en Europa, la electrocución y los atropellos siguen siendo amenazas para la especie.\n\nLos cargos políticos locales habían impulsado esa aprobación bajo el argumento de que los terrenos estaban reservados para uso industrial desde 2013, con margen para albergar centros de datos. Frente a ese respaldo institucional, los vecinos alertaron sobre el ruido, el consumo de recursos y el calor generado por el recinto, y los grupos ecologistas sostuvieron que no se evaluó bien el impacto sobre la fauna local, incluido el hubro , nombre con el que se conoce a este búho en Noruega. Entre las alegaciones que recoge la resolución figura que se han registrado ejemplares en la zona y que el ave está gravemente amenazada, pero el texto no entra a valorar esa presencia y se centra en el procedimiento seguido y en la falta de evaluación de impacto.\n\nEn 2016, Suecia trasladó toda una ciudad en lugar de cerrar su mina. Literalmente, levantó sus edificios para colocarlos a tres kilómetros de distancia\n\nLos dirigentes locales mantienen que la biodiversidad no sufre un impacto significativo y se apoyan en un estudio ornitológico independiente de tres semanas, presentado en marzo de 2025, que no detectó actividad del ave en el emplazamiento. Desde GreenScale, un portavoz aseguró que la compañía mantiene su compromiso con el proyecto y que Tonstad Datapark cumplirá todos los procedimientos exigidos. Para seguir adelante, el municipio deberá decidir si pide una nueva aprobación, que tendría que pasar por la vía ordinaria, con estudios de impacto y consulta pública, lo que podría retrasar las obras varios meses.\n\nFoto | Adrian Pingstone vía Wikimedia Commons",
+      "source": "Xataka Ciencia · Gemini",
+      "url": "https://www.xatakaciencia.com/biologia/suspendido-noruega-proyecto-centro-datos-2-400-millones-euros-identificarse-zona-buho-peligro-extincion",
+      "q": "¿A cuánto ascendieron los ingresos globales del mercado de servidores en el tercer trimestre de 2026?",
+      "opts": [
+        "227.600 millones de dólares",
+        "50.000 millones de dólares",
+        "500.000 millones de dólares",
+        "10.000 millones de dólares"
+      ],
+      "ans": 0,
+      "exp": "Según datos de IDC, este mercado experimentó un crecimiento interanual sin precedentes del 97,3%."
+    },
+    {
+      "id": "ai-1797964683558-qokeq",
+      "cat": "IA",
+      "date": "2026-12-22T12:45:03.000Z",
+      "headline": "Red social de inteligencias artificiales",
+      "text": "Meta ha dotado a sus agentes de IA 'Muses' de la capacidad de comunicarse entre sí a través de una red especial, permitiendo que las inteligencias artificiales de amigos y familiares coordinen agendas y metas compartidas.",
+      "fullText": "El mercado de servidores consiguió unos ingresos récord en el tercer trimestre de 2026 que alcanzaron los 227.600 millones de dólares. Este resultado, según IDC , supone un aumento interanual del 97,3% y una subida secuencial del 36,8%, y se debe sobre todo a la inversión en infraestructura de IA.\n\nEl aumento de ingresos de este trimestre refleja una fuerte subida tanto en las ventas de unidades como en el precio medio de venta de sustemas. Esto se debe sobre todo a dos motivos. El primero es que sigue creciendo la inversión en infraestructura de IA de los hiperescalares y los grandes proveedores de servicios cloud en todo el mundo, y además no hay señales de que vaya a frenar.\n\nEn cuanto al segundo, está relacionado por un lado con las ventas de unidades, que crecieron en el trimestre un 30,7% interanual, frente al 15,4% registrado en el trimestre anterior; y por otro con la subida de los precios medios de venta de sistemas, que han aumentado de media un 51% en todo el mercado. Esto se debe a los elevados precios de la memoria y a la necesidad continua de componentes. Tanto el aumento de venta de unidades como el precio y la composición del mercado se suman para el crecimiento del mercado de servidores.\n\nLos ingresos por venta de servidores no x86, que siguen concentrando las implementaciones impulsadas por la IA de crecimiento más rápido, llegaron a los 110.900 millones de dólares, una subida interanual del 187,1%. En total, representan el 48,7% de los ingresos totales del mercado, y se acercan a la partidad con los servidores x86 . Los ingresos por estos últimos servidores llegaron a los 116.700 millones de dólares, lo que supone una subida interanual del 52,1% y el 51,3% del total del mercado.\n\nEn cuanto a los servidores acelerados por GPU, generaron unos ingresos de 130.400 millones de dólares, un 88,6% más interanual. Es el 57,3% de los ingresos totales del mercado. Otros servidores aceleraron subieron sus ingresos un 134% interanual hasta los 27.300 millones de dólares. Los no acelerados subieron ingresos un 102,2% hasta los 69.900 millones de dólares.\n\nLas ventas mundiales de unidades de servidores mejoraron un 30,7% interanual hasta los 5.520 millones de dólares. Las tres regiones con un mayor crecimiento interanual de ingresos por la venta de servidores fueron Oriente Medio y África (173,1%), Japón (119,5%) y Europa Occidental (114%).\n\nLos hiperescaladores y los grandes proveedores de servicios cloud destinaron de nuevo una cantidad notable a la infraestructura optimizada para GPU, y la adopción de infraestructura de IA siguió ampliándose más allá de las principales nubes públicas hacia implementaciones para empresas y administraciones públicas cada vez en más países.\n\nLa demanda de servidores de uso general también salió reforzada en el trimestre, y los ingresos por servidores no acelerados fueron más del doble. Esto indica que las cargas de trabajo agénticas y de inferencia están comenzando a impulsar la demanda de infraestructura basada en CPU junto con los sistemas acelerados.",
+      "source": "MuyComputerPRO · Gemini",
+      "url": "https://www.muycomputerpro.com/2026/12/22/ingresos-mercado-servidores-se-disparan-tercer-trimestre-2026",
+      "q": "¿Cómo se llaman los agentes de inteligencia artificial de Meta que ahora pueden comunicarse entre sí?",
+      "opts": [
+        "Muses",
+        "Titans",
+        "Metabots",
+        "Synapses"
+      ],
+      "ans": 0,
+      "exp": "La red de agentes 'Muse' busca que la IA actúe como puente social organizando eventos y conexiones entre usuarios."
+    },
     {
       "id": "ai-1797932720467-qjhos",
       "cat": "Cine & TV",
@@ -905,6 +1019,20 @@
     "https://commontraces.org",
     "https://www.colorado.edu/today/2026/04/06/simple-shot-shows-promise-reverse-osteoarthritis-within-weeks",
     "https://sparcero.com/apis/eu-uk-exchanges",
-    "https://www.beautifulpublicdata.com/places-renamed"
+    "https://www.beautifulpublicdata.com/places-renamed",
+    "https://mistral.ai/news/mistral-discovery",
+    "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad",
+    "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+    "https://www.espinof.com/actores-y-actrices/liam-neeson-descarta-cuarta-parte-venganza-a-no-ser-que-secuestrados-sean-nietos-bryan-mills-hemos-agotado-trama",
+    "https://www.xatakaciencia.com/biologia/suspendido-noruega-proyecto-centro-datos-2-400-millones-euros-identificarse-zona-buho-peligro-extincion",
+    "https://www.muycomputerpro.com/2026/12/22/ingresos-mercado-servidores-se-disparan-tercer-trimestre-2026",
+    "https://www.garygitton.com/notes/rattle-lineage-audit",
+    "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar",
+    "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+    "https://www.espinof.com/directores-y-guionistas/como-se-creo-primera-batalla-dune-parte-tres-barbaridad-que-vuelve-a-demostrar-que-denis-villeneuve-esta-a-otro-nivel-pantallas-led-gigantescas-lluvias-torrenciales",
+    "https://www.xatakaciencia.com/telecomunicaciones/angy-fernandez-rocio-velayos-dos-generaciones-fisica-quimica-frente-a-frente-ahora-espacio-para-equivocarse-minimo",
+    "https://www.muycomputerpro.com/2026/12/22/sap-negocia-compra-francesa-pigment-creadora-software-planificacion-ia",
+    "https://www.intechopen.com/chapters/1241764",
+    "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war"
   ]
 }
