@@ -1,8 +1,84 @@
 {
-  "updatedAt": "2026-12-21T20:40:59.436Z",
+  "updatedAt": "2026-12-22T02:31:23.437Z",
   "provider": "Gemini",
   "model": "gemini-3.5-flash-lite",
   "items": [
+    {
+      "id": "ai-1797906683437-38mau",
+      "cat": "Tech",
+      "date": "2026-12-21T23:34:20.000Z",
+      "headline": "El director ejecutivo de Microsoft critica a los laboratorios de IA",
+      "text": "Satya Nadella criticó duramente a los laboratorios de IA por crear una crisis de ciberseguridad con sus modelos y luego lucrarse vendiendo soluciones para resolver el mismo problema que provocaron.",
+      "fullText": "Opus 5.6 can't write a tokenizer",
+      "source": "Hacker News · Gemini",
+      "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+      "q": "¿Qué aspecto de la industria de la IA criticó Satya Nadella en su blog?",
+      "opts": [
+        "Crear crisis de ciberseguridad y luego lucrarse vendiéndole soluciones a las empresas",
+        "Gastar demasiada energía en entrenar modelos lingüísticos masivos",
+        "Monopolizar el mercado de los microchips de alta gama en Estados Unidos",
+        "Negarse a compartir sus avances científicos con la comunidad de código abierto"
+      ],
+      "ans": 0,
+      "exp": "Nadella señaló la paradoja de que los propios creadores de IA se benefician económicamente de los problemas de seguridad que sus herramientas generan."
+    },
+    {
+      "id": "ai-1797906683437-0viey",
+      "cat": "IA",
+      "date": "2026-12-21T21:55:48.000Z",
+      "headline": "Primer agente de IA con acceso oficial a Amazon",
+      "text": "El asistente 'Instinct' se ha convertido en el primer agente de inteligencia artificial de terceros en obtener una integración oficial aprobada por Amazon para incluir sus productos en recomendaciones de compra.",
+      "fullText": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+      "source": "TechCrunch AI · Gemini",
+      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+      "q": "¿Qué hito comercial logró el asistente de inteligencia artificial llamado 'Instinct'?",
+      "opts": [
+        "Ser el primer agente externo con integración oficial de compras en Amazon",
+        "Superar las ventas de la propia plataforma de comercio electrónico de Amazon",
+        "Comprar el 100% de las acciones de Amazon de forma autónoma",
+        "Diseñar y fabricar todos los servidores logísticos de Amazon"
+      ],
+      "ans": 0,
+      "exp": "Instinct logró una alianza pionera al permitir que su IA recomiende e integre listados directamente desde el catálogo de Amazon de forma aprobada."
+    },
+    {
+      "id": "ai-1797906683437-vsulg",
+      "cat": "Ciencia",
+      "date": "2026-12-21T23:05:26.000Z",
+      "headline": "Nuevos tubos de lava gigantescos descubiertos en la Luna",
+      "text": "Científicos hallaron pruebas de enormes tubos de lava lunares enterrados a unos 100 metros de profundidad y con más de un kilómetro de ancho, formados por flujos de roca fundida hace miles de millones de años.",
+      "fullText": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year.\n\nThe House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip Security Act to the president. It followed the Senate's passage of the legislation by unanimous consent, despite failing to pass a broader annual defense spending package the bills were initially attached to.\n\nCollectively, the bills would give Congress stronger oversight of chip exports, increase restrictions on manufacturing equipment to mak …\n\nRead the full story at The Verge.",
+      "source": "The Verge AI · Gemini",
+      "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+      "q": "¿Qué dimensiones aproximadas tienen los tubos de lava lunares recientemente descubiertos?",
+      "opts": [
+        "Más de un kilómetro de ancho y a 100 metros de profundidad",
+        "Exactamente 10 kilómetros de ancho y 5 kilómetros de profundidad",
+        "Menos de 10 metros de ancho y superficie completamente expuesta",
+        "Cien kilómetros de ancho bajo la corteza del polo norte lunar"
+      ],
+      "ans": 0,
+      "exp": "Los científicos detectaron estas gigantescas estructuras subterráneas formadas por antiguos ríos de lava que se enfriaron por la parte superior."
+    },
+    {
+      "id": "ai-1797906683437-r7hsd",
+      "cat": "Ciencia",
+      "date": "2026-12-21T22:56:36.000Z",
+      "headline": "Primer nuevo mamífero terrestre en EE. UU. en décadas",
+      "text": "Investigadores descubrieron en las montañas de Colorado una nueva especie de mamífero terrestre, marcando el primer hallazgo de este tipo en los Estados Unidos en ochenta años.",
+      "fullText": "Quién nos iba a decir que después del tremendo patinazo que fue la terrible 'El exorcista: Creyente' , la franquicia nacida en un ya lejano 1973 con la que, a día de hoy, sigue siendo la mejor película de terror de la historia, tendría un futuro tan rematadamente brillante. La cosa, después de todo, tiene lógica, sobre todo si tenemos en cuenta que tras su nueva entrega está nada menos que un experto consagrado de la talla de Mike Flanagan .\n\nCon 'El exorcista: Mártires' , el cineasta aspira a reivindicarse nuevamente como uno de los grandes masters of horror contemporáneos y con un experto en secuelas después de la sorprendente 'Ouija: El origen del mal' y 'Doctor Sueño' , esta vez con un thriller con ecos a 'Seven' y 'El silencio de los corderos' ambientado en el universo de William Peter Blatty cuyo nuevo tráiler apunta a uno de los grandes títulos del próximo 2027.\n\nEl plano imposible de 'El exorcista': así logró este clásico del terror ejecutar un brillante movimiento de cámara años antes de inventarse la steadicam\n\nLa sinopsis de 'Mártires' nos da una idea de por dónde van a ir los tiros, tanto a nivel argumental como en lo que respecta a las conexiones con anteriores largometrajes de la IP.\n\nHace trece años, la detective de Nueva York Julie Miller puso fin al reinado de terror del asesino en serie satánico Father Sunday. El caso la convirtió en una heroína y, desde entonces, se ha volcado por completo en su trabajo. Ahora, un nuevo asesino garabatea su nombre con la sangre de un monaguillo en las paredes de la cripta de una iglesia, arrastrándola de nuevo a la oscuridad que creía haber enterrado junto a él.\n\nCon la ayuda del padre William, un antiguo capellán de prisión que escuchó la última confesión del Padre Sunday, y de la perspicaz detective novata Gina Restrepo, la detective Miller descubrirá un hilo conductor que une a una estirpe de asesinos en serie, desde H. H. Holmes hasta el Zodíaco, y que podría corromper todo —y a todos— lo que ama con un mal que va mucho más allá de lo mortal.\n\nSi algo llama poderosamente la atención del proyecto y del avance es cómo parece huir del Rituale Romanum para centrarse en un thriller criminal con tintes sobrenaturales y asesinos en serie que parece encajar directamente como continuación de la infravalorada 'El Exorcista III', dirigida por el propio Blatty. De hecho, no son pocas las voces que se continúan alzando señalando a Miller, la protagonista interpretada por Scarlett Johansson, como hija del icónico Kinderman de George C. Scott.\n\nSea como fuere, 'El exorcista: Mártires', cuyo reparto completan nombres como los de John Leguizamo, Sasha Calle, Chiwetel Ejiofor o Jacobi Jupe se estrenará en nuestras salas de cine el 12 de marzo del próximo curso cinematográfico .",
+      "source": "Espinof · Gemini",
+      "url": "https://www.espinof.com/trailers/mejor-pelicula-terror-historia-al-fin-tendra-secuela-a-altura-fantastico-trailer-exorcista-martires-asi-sugiere",
+      "q": "¿En qué estado estadounidense se descubrió el primer nuevo mamífero terrestre en ochenta años?",
+      "opts": [
+        "Colorado",
+        "California",
+        "Alaska",
+        "Texas"
+      ],
+      "ans": 0,
+      "exp": "El inusual hallazgo en las montañas de Colorado sorprendió a los científicos, ya que los mamíferos terrestres en EE. UU. son un grupo sumamente estudiado."
+    },
     {
       "id": "ai-1797885659436-ef3hc",
       "cat": "Ciencia",
@@ -745,6 +821,20 @@
     "https://www.xatakaciencia.com/tecnologia/jensen-huang-reconoce-que-algunos-chips-nvidia-fueron-desviados-a-china",
     "https://www.muycomputerpro.com/2026/12/21/aplicaciones-erp-nube-automatizaran-tareas-financieras-transaccionales-2030",
     "https://pi.dev/roam",
-    "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns"
+    "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns",
+    "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+    "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it",
+    "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+    "https://www.espinof.com/trailers/mejor-pelicula-terror-historia-al-fin-tendra-secuela-a-altura-fantastico-trailer-exorcista-martires-asi-sugiere",
+    "https://www.xatakaciencia.com/astronomia/enterrados-a-100-metros-profundidad-1-kilometro-ancho-cientificos-hallan-nuevas-pruebas-tubos-lava-lunares",
+    "https://www.muycomputerpro.com/2026/12/21/tecno-amplia-gama-portatiles-serie-t-espana-megabook-t15-360",
+    "https://www.kimi.ai/blog/kimi-k3-2-flash",
+    "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros",
+    "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+    "https://www.espinof.com/actores-y-actrices/maria-garralon-desvela-precio-que-pago-exito-verano-azul-me-quitaban-repartos",
+    "https://www.xatakaciencia.com/paleontologia/descubren-montanas-colorado-primer-nuevo-mamifero-terrestre-ee-uu-ocho-decadas",
+    "https://www.muycomputerpro.com/2026/12/21/tendencias-infraestructura-redes-ia-cios-deben-tener-cuenta-2027",
+    "https://www.jonat.li/writing/share-your-traces",
+    "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know"
   ]
 }
