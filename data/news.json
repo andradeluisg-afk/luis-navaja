@@ -1,8 +1,65 @@
 {
-  "updatedAt": "2026-12-22T02:31:23.437Z",
+  "updatedAt": "2026-12-22T09:45:20.467Z",
   "provider": "Gemini",
   "model": "gemini-3.5-flash-lite",
   "items": [
+    {
+      "id": "ai-1797932720467-qjhos",
+      "cat": "Cine & TV",
+      "date": "2026-12-22T06:05:14.000Z",
+      "headline": "El regreso de Steven Spielberg a las películas de alienígenas con 'Disclosure Day'",
+      "text": "Steven Spielberg regresó al cine de alienígenas con 'Disclosure Day', una obra donde combina la ciencia ficción con reflexiones que recuerdan a sus dramas más aclamados bajo la premisa de que si lo crees es un hecho científico y si no, ciencia ficción.",
+      "fullText": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+      "source": "Hacker News · Gemini",
+      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+      "q": "¿Cómo se titula la película con la que Steven Spielberg volvió a explorar la temática de alienígenas?",
+      "opts": [
+        "Disclosure Day",
+        "Encuentros en la tercera fase",
+        "La guerra de los mundos",
+        "Ready Player One"
+      ],
+      "ans": 0,
+      "exp": "Steven Spielberg regresó al cine de alienígenas con 'Disclosure Day' ('El día de la revelación')."
+    },
+    {
+      "id": "ai-1797932720468-4b6mh",
+      "cat": "Cine & TV",
+      "date": "2026-12-22T09:03:15.000Z",
+      "headline": "La esperada secuela televisiva de 'El tiempo entre costuras' titulada 'Sira'",
+      "text": "Tras varios cambios de fecha en el calendario de estrenos de Atresmedia, la esperada continuación de las aventuras de Sira Quiroga en televisión titulada 'Sira' fijó su llegada para principios de 2027.",
+      "fullText": "“ Si lo crees, es un hecho científico; si no lo crees, es ciencia ficción ”. Así contempló Steven Spielberg su regreso a la ciencia ficción de alienígenas con ‘ El día de la revelación ’ (’ Disclosure Day ’). Hablando con Sight and Sound , el aclamado director se declaró agnóstico entre las dos creencias posibles alrededor de los ovnis, por lo que su siguiente exploración iba a caer más en la “especulación científica”.\n\nLa revelación en 2017 de un artículo del New York Times sobre un programa del Pentágono en relación a objetos no identificados inspiró a Spielberg a explorar indagar más allá de la creencia y buscar la realidad . “Quería hacer una película sobre ‘¿Cuál es la verdad y cómo sale a la luz?’” dijo el guionista David Koepp al Smithsonian , por lo que la película final tenía que estar sostenida en lo real.\n\nEsa fue la directriz dada al increíble grupo de colaboradores con los que suele rodearse para dar rienda suelta a su magia cinematográfica. La revelación, aunque fantástica por mostrar seres extraterrestres, tenía que tener conexión con la realidad que vivimos . “Nos aseguramos de que todo lo que creáramos diera la sensación de que se pudiera fotografiar” cuenta el encargado de efectos especiales Matt Butler : “Steven quería que la tecnología extraterrestre fuera una tecnología que no entendiéramos, pero que no fuera magia”.\n\nMetraje documental extraterrestre\n\nEs así como la parte final de la película, orientada en torno a un plató de noticias que está compartiendo material visual clasificado, intenta enfocarse más que en lo extraordinario del material en cómo la gente recibe y reacciona a estas imágenes. La colaboración entre el director de fotografía Janusz Kaminski y la editora Sarah Broshar fue esencial, persiguiendo entre ambos un estilo más realista que fantasioso .\n\nKaminski da crédito a la editora por colocar esas imágenes grandiosas de alienígenas en teléfonos, ordenadores o pantallas. “Al hacerlo, esos acontecimientos se convierten en algo que podemos aceptar como si realmente hubieran ocurrido”. Mientras tanto, Broshar da crédito al genial director de foto por rodar “casi al estilo documental, con las cámaras moviéndose entre el caos y captando a la gente” y dándole pie a montar todo como si fuera auténtico .\n\nSteven Spielberg explica el final de 'El día de la revelación' y por qué la última frase es tan ambigua: \"Tenía un mensaje\"\n\nEl resultado queda especialmente patente en ese metraje clasificado, donde los extraterrestres son mostrados sufriendo siendo capturados o tras un accidente mortal. Spielberg persiguió algo que lleva atormentándole toda su vida y que trató de cristalizar en ‘ La lista de Schindler ’ (’ Schindler’s List ’): las imágenes del Holocausto. Aproximando este material alienígena a la masacre de la Alemania nazi, el director no sólo hace estos momentos mucho más potentes emocionalmente, sino que hace aún más contundente su lucha por perseguir la verdad.",
+      "source": "Espinof · Gemini",
+      "url": "https://www.espinof.com/directores-y-guionistas/steven-spielberg-ha-vuelto-a-hacer-pelicula-aliens-su-final-recuerda-a-uno-sus-dramas-queridos-no-magia",
+      "q": "¿Cómo se llama la serie secuela de 'El tiempo entre costuras' basada en el universo de Sira Quiroga?",
+      "opts": [
+        "Sira",
+        "El tiempo vuela",
+        "La modista",
+        "Tetuán"
+      ],
+      "ans": 0,
+      "exp": "Atresmedia fijó el estreno de 'Sira', la secuela de 'El tiempo entre costuras', para principios de 2027."
+    },
+    {
+      "id": "ai-1797932720468-yew2e",
+      "cat": "Cine & TV",
+      "date": "2026-12-22T09:01:09.000Z",
+      "headline": "Llegada a Netflix de la aclamada película 'Richard Jewell' dirigida por Clint Eastwood",
+      "text": "La aclamada película biográfica dirigida por Clint Eastwood que narra la historia del vigilante injustamente acusado tras los atentados de los Juegos Olímpicos de Atlanta llegó temporalmente al catálogo de Netflix.",
+      "fullText": "Hay molestias, como las de la espalda o la boca del estómago , que cuesta relacionar con el corazón aunque estén avisando de un infarto. El cardiólogo José Abellán recuerda una guardia de fin de semana en la que su equipo atendió nueve infartos. \"Cinco eran mujeres que llevaban al menos tres días con dolor\", relata.\n\nQuien le hizo reparar en la demora fue una auxiliar de enfermería de aquel equipo, que advirtió cuánto tiempo llevaban varias de las pacientes aguantando molestias. Una de ellas sumaba ya una semana de dolor al ser atendida en el hospital. Abellán recupera la escena en una conversación del pódcast Roca Project, mientras compara la manera en que el infarto da la cara en uno y otro sexo.\n\nEl síntoma principal, explica el médico, es el dolor en el pecho. La Fundación Española del Corazón (FEC) incluye entre las manifestaciones clásicas del infarto , comunes a ambos sexos, un dolor opresivo en mitad del tórax o en la zona del estómago, con posible extensión hacia brazos, cuello, mandíbula y espalda. Pueden sumarse sudor, náuseas o dificultad respiratoria. En las mujeres, advierte la misma fundación, el dolor del pecho puede ser menos específico, y ellas refieren con más frecuencia náuseas, vómitos, indigestión y dolor en la mandíbula o en el centro de la espalda.\n\nAbellán añade el factor de las expectativas. Una mujer convencida de que un ataque al corazón tiene que doler mucho en el pecho puede leer en otra clave un malestar localizado en la espalda o a la altura del estómago, sin sospechar su origen cardiaco. La FEC apunta además que las mujeres se demoran más que los hombres en pedir auxilio médico ante un infarto.\n\nLa mayor parte de las pacientes de aquella guardia todavía no había consultado por su dolor, hasta donde recuerda el cardiólogo. No sabría decir si alguna lo había hecho antes y recibió por respuesta que aquello carecía de importancia. Como posibles frenos plantea que algunas quitaran peso al dolor, confiadas en que remitiría solo, o que temieran presentarse en el hospital para oír que no tenían nada.\n\nA menos de una hora de Madrid y todavía es un secreto para muchos: el bonito pueblo de la sierra que cumplió un papel fundamental en la llegada a la luna\n\nFrente a ese temor, su argumento es que sale mucho más a cuenta pasar el mal trago de una crisis de ansiedad en urgencias que sufrir un infarto en casa. Cuando hay síntomas que apuntan a un infarto, los cardiólogos de la FEC piden llamar al 112 sin demora, y un dolor opresivo en el pecho de más de diez minutos ya obliga a avisar a emergencias.\n\nOtra historia que cuenta tiene como protagonista a una venezolana afincada en España. La noticia de un terremoto en su país la llevó a intentar contactar con los suyos, que por fortuna se encontraban bien. Pasadas unas horas aparecieron las molestias y, al hacer repaso, ella no las asoció de entrada con el sobresalto de la víspera. La pista, añade el especialista, surgió al preguntar por el día anterior: salieron entonces el seísmo y la preocupación.",
+      "source": "Xataka Ciencia · Gemini",
+      "url": "https://www.xatakaciencia.com/salud/jose-abellan-cardiologo-guardia-atendimos-nueve-infartos-cinco-eran-mujeres-que-llevaban-al-tres-dias-dolor",
+      "q": "¿Qué director firmó la película 'Richard Jewell' incorporada al catálogo de Netflix?",
+      "opts": [
+        "Clint Eastwood",
+        "Steven Spielberg",
+        "Martin Scorsese",
+        "Christopher Nolan"
+      ],
+      "ans": 0,
+      "exp": "'Richard Jewell' es una aclamada película dirigida por Clint Eastwood que retrata el caso del guardia de seguridad tras el atentado de Atlanta."
+    },
     {
       "id": "ai-1797906683437-38mau",
       "cat": "Tech",
@@ -835,6 +892,19 @@
     "https://www.xatakaciencia.com/paleontologia/descubren-montanas-colorado-primer-nuevo-mamifero-terrestre-ee-uu-ocho-decadas",
     "https://www.muycomputerpro.com/2026/12/21/tendencias-infraestructura-redes-ia-cios-deben-tener-cuenta-2027",
     "https://www.jonat.li/writing/share-your-traces",
-    "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know"
+    "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+    "https://www.comentr.com/aiml/01mae52zvhw781p059b8jc3b27",
+    "https://www.espinof.com/directores-y-guionistas/steven-spielberg-ha-vuelto-a-hacer-pelicula-aliens-su-final-recuerda-a-uno-sus-dramas-queridos-no-magia",
+    "https://www.xatakaciencia.com/salud/jose-abellan-cardiologo-guardia-atendimos-nueve-infartos-cinco-eran-mujeres-que-llevaban-al-tres-dias-dolor",
+    "https://mutable.cc/blog/deepseek-is-crushing-anthropic",
+    "https://www.espinof.com/series-de-ficcion/parecia-que-no-llegaba-nunca-fin-hay-fecha-estreno-para-esperadisima-secuela-tiempo-costuras",
+    "https://simonwillison.net/2026/dec/21/claude-5-6",
+    "https://www.espinof.com/netflix/acaba-llegar-a-netflix-mejores-peliculas-clint-eastwood-ultimos-anos-pocos-han-visto-sencillamente-imprescindible",
+    "https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act",
+    "https://www.espinof.com/listas/3-peliculas-3-comics-superheroes-que-explorar-multiverso-vengadores-doomsday-te-ha-dejado-ganas",
+    "https://commontraces.org",
+    "https://www.colorado.edu/today/2026/04/06/simple-shot-shows-promise-reverse-osteoarthritis-within-weeks",
+    "https://sparcero.com/apis/eu-uk-exchanges",
+    "https://www.beautifulpublicdata.com/places-renamed"
   ]
 }
