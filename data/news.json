@@ -1,8 +1,65 @@
 {
-  "updatedAt": "2026-12-23T00:56:51.086Z",
+  "updatedAt": "2026-12-23T09:28:07.016Z",
   "provider": "Gemini",
   "model": "gemini-3.5-flash-lite",
   "items": [
+    {
+      "id": "ai-1798018087016-lrnmx",
+      "cat": "Cine & TV",
+      "date": "2026-12-23T06:27:34.000Z",
+      "headline": "Adiós a una leyenda del cine",
+      "text": "El legendario actor y director Clint Eastwood dejó un legado imborrable en la historia del cine con obras maestras como 'Sin perdón', ganando múltiples premios Óscar antes de su fallecimiento a los 96 años.",
+      "fullText": "Moonshot Kimi 3.2 Flash",
+      "source": "Hacker News · Gemini",
+      "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+      "q": "¿Cuántos premios Óscar ganó Clint Eastwood a lo largo de su legendaria carrera cinematográfica?",
+      "opts": [
+        "2 Óscar",
+        "4 Óscar",
+        "6 Óscar",
+        "Ninguno"
+      ],
+      "ans": 1,
+      "exp": "Clint Eastwood ganó 4 premios Óscar a lo largo de su carrera, destacando sus galardones por dirección y película con 'Sin perdón' y 'Million Dollar Baby'."
+    },
+    {
+      "id": "ai-1798018087016-qbqg0",
+      "cat": "Cine & TV",
+      "date": "2026-12-23T08:31:09.000Z",
+      "headline": "El icónico martillo y el futuro de Thor",
+      "text": "Chris Hemsworth ha señalado que interpretar al dios del trueno Thor en el Universo Cinematográfico de Marvel ha sido el mayor hito de su carrera, dejando en el aire su continuidad tras 'Vengadores: Doomsday'.",
+      "fullText": "Todos sabíamos que iba a pasar tarde o temprano, pero eso no hace que la muerte de Clint Eastwood a los 96 años nos haya dolido menos. Era uno de los iconos más grandes de la historia del cine , pieza indispensable de obras maestras como 'Sin perdón' , 'El bueno, el feo y el malo' , 'Los puentes de Madison' , 'Gran Torino' o 'Million Dollar Baby' , entre muchísimas otras. Ahora se ha ido, y solo queda que los cinéfilos y los miembros de la industria le lloremos en condiciones.\n\nSteven Spielberg, de icono a icono, ha dicho \"Clint ha sido mi colega desde que nos conocimos en 1971. Como director, sus decisiones parecían surgir con naturalidad porque se guiaba por su instinto. Tras una toma, la mayoría de los directores dicen 'Corten'. Clint solía decir: 'Ya basta'. Trabajaba a su manera, pero tenía una química especial con sus actores y su equipo, y rodó algunas de las mejores películas de los últimos 55 años . Me encantaba pasar el rato con él hablando de trabajo. Con el paso del tiempo, le echaré cada vez más de menos\" .\n\nArnold Schwarzenegger, amigo íntimo del director, ha compartido su historia con él. Es larga, pero merece la pena: \"Antes de pisar América, ya conocía a Clint Eastwood. Era un adolescente en Austria, levantando pesas y soñando, y estaba en la pantalla en todos esos westerns. El poncho. El puro. Esa mirada entrecerrada. Apenas decía una palabra, y no podías mirar a nadie más… Cuando di el salto al cine, la gente me preguntaba qué quería ser. Les decía que quería ser otro Clint Eastwood . Por supuesto, pensaban que estaba loco. Ese acento austriaco nunca funcionaría. No había ningún otro Clint Eastwood. Se equivocaban con lo del acento, pero tenían razón en eso\" .\n\nLas 15 mejores películas de Clint Eastwood\n\nEntonces ocurrió algo increíble. El hombre de la pantalla se convirtió en mi amigo. En mi maestro. Podía preguntarle cualquier cosa y él nunca se cortaba. Me daba los mejores consejos del mundo. Sé lo afortunado que soy. De pequeños, todos soñamos con conocer a nuestros ídolos. De alguna manera, conseguí que el mío se convirtiera en mi amigo. Esquiamos juntos en Sun Valley durante años, hasta que cumplió los 90. Siempre encontraba una nueva forma de inspirarme. Cada vez que subíamos en ese telesilla o cenábamos juntos, lo miraba y volvía a ser aquel niño de Austria. Dicen que nunca hay que conocer a los héroes. Es que nunca conocieron a Clint.\n\nHilary Swank, que ganó el Óscar gracias a 'Million Dollar Baby', también se ha querido despedir de él: \"Clint, eres sencillamente mágico. En todos los sentidos. Lo más evidente es tu talento artístico. Tuve el privilegio y el honor no solo de que tu arte me marcara, sino también de que tú, como persona, lo hicieras, lo cual fue igual de mágico. Tu amabilidad, humildad, delicadeza, presencia profunda, elegancia discreta y sentido del humor tan divertido han dejado una huella imborrable en mí . Gracias por creer en mí. Gracias por tus consejos, tu cariño y tu sabiduría. Siempre serás uno de mis recuerdos favoritos\" .\n\nViola Davis ha recordado su carrera : \" El nombre de Clint Eastwood es sinónimo de cine . Las escenas extraordinarias e inolvidables que creaste como actor, director y productor… Grabaste tu alma en tu obra. Seguiremos pronunciando tu nombre… siempre. Te has ganado tu descanso\" .\n\nMorgan Freeman, por su parte, le ha despedido junto a la productora Lori McCreary afirmando \"No era solo un cineasta legendario, sino mi amigo. Tuvimos el privilegio de trabajar juntos y experimentar de primera mano su enorme talento, su tranquila sabiduría y su generosidad de espíritu . Hacer 'Invictus' juntos siempre será una de nuestras experiencias más queridas. Clint deja tras de sí un extraordinario legado, no solo en las películas que hizo, sino en las vidas de aquellos lo suficientemente afortunados de haberle conocido. Le echaremos de menos. Nuestros corazones están con su familia y amigos\" .",
+      "source": "Espinof · Gemini",
+      "url": "https://www.espinof.com/divulgacion/dicen-que-nunca-hay-que-conocer-a-heroes-no-conocieron-a-clint-steven-spielberg-arnold-schwarzenegger-hilary-swank-se-despiden-clint-eastwood",
+      "q": "¿Qué actor da vida al superhéroe Thor en el Universo Cinematográfico de Marvel?",
+      "opts": [
+        "Tom Hiddleston",
+        "Chris Hemsworth",
+        "Chris Evans",
+        "Henry Cavill"
+      ],
+      "ans": 1,
+      "exp": "Chris Hemsworth interpreta al icónico Thor desde el inicio de la saga en solitario del personaje en 2011."
+    },
+    {
+      "id": "ai-1798018087016-p28fx",
+      "cat": "Tech",
+      "date": "2026-12-23T08:01:12.000Z",
+      "headline": "Mapas masivos con IA y satélites",
+      "text": "Microsoft ha desarrollado un impresionante registro cartográfico que cataloga y mapea nada menos que 1.400 millones de edificios en todo el mundo utilizando tecnología geoespacial avanzada.",
+      "fullText": "Los robots que hace unos años sorprendían en demostraciones controladas ya trabajan fuera de los laboratorios, recorren instalaciones industriales, alcanzan zonas de difícil acceso y mueven cargas sobre terrenos irregulares. Los fabricantes chinos han ganado un peso notable en este segmento con máquinas que también venden fuera de sus fronteras, y precisamente las capacidades que las hacen útiles en tareas civiles pueden interesar en escenarios muy distintos.\n\nEl Gobierno chino someterá a controles de exportación determinados robots con patas, junto con componentes, programas informáticos y tecnologías ligados a su desarrollo. La medida fue anunciada el 30 de noviembre por el Ministerio de Comercio y la Administración General de Aduanas mediante el anuncio 2026/63 y entra en vigor el 29 de diciembre de 2026. A partir de esa fecha, las empresas que exporten los artículos y tecnologías incluidos deberán tramitar una licencia previa, sin que ello suponga una prohibición general de vender en el exterior.\n\nMicrosoft pide prohibir por ley los usos más peligrosos de la IA y alerta del riesgo de esperar a una crisis\n\nPara acotar qué máquinas entran en el control, las autoridades dividen los equipos en dos grupos: robots que se mueven solo con patas y modelos que combinan patas y ruedas. Los criterios técnicos abarcan el peso, la velocidad, la autonomía, la capacidad para superar obstáculos, las comunicaciones por radio o satélite y la resistencia a temperaturas extremas, entre otros parámetros. Cumplir uno solo de los umbrales aplicables basta para quedar sujeto a licencia. Quedan fuera los robots de una o dos patas, entre ellos los humanoides bípedos, que no puedan integrarse o combinarse para formar equipos comprendidos en la norma.\n\nEl ejemplo del Unitree B2 , un cuadrúpedo orientado a entornos industriales que en 2025 ya se veía en China como robot bombero , ilustra cómo operan esos límites técnicos. Según las especificaciones de su fabricante , este modelo puede superar los 21,6 km/h en configuraciones especiales, recorrer más de 20 kilómetros sin carga y subir o bajar escalones o desniveles de 40 centímetros, mientras que los umbrales fijados por Pekín se sitúan en 20 km/h, 15 kilómetros y 30 centímetros, respectivamente. Sobre el papel, las prestaciones declaradas del Unitree B2 encajan en varios de los supuestos previstos por la regulación.\n\nDos amigos buceaban en una cala de Alicante cuando encontraron algo que parecía calderilla. Eran monedas romanas de oro\n\nEl alcance de la normativa va más allá de las máquinas completas y comprende ciertas articulaciones integradas de altas prestaciones diseñadas específicamente para los robots controlados. En cuanto al software y a las tecnologías, las restricciones alcanzan a soluciones concebidas para todo tipo de robots con patas, desde sistemas operativos y herramientas de entrenamiento de modelos hasta tecnologías de diseño de manos robóticas, navegación y coordinación entre varias máquinas. La propia disposición reserva una excepción para las tecnologías de control de movimientos y ejecución de tareas destinadas a la investigación básica.\n\nPekín justifica estos controles en la protección de la seguridad y los intereses nacionales, así como en sus obligaciones internacionales de no proliferación, bajo la lógica del doble uso civil y militar. Una máquina capaz de avanzar por terrenos accidentados sirve para tareas de búsqueda y rescate o inspecciones industriales, pero también para labores de reconocimiento o retirada de explosivos en un contexto militar.",
+      "source": "Xataka Ciencia · Gemini",
+      "url": "https://www.xatakaciencia.com/robotica/china-ha-decidido-restringir-exportaciones-algunos-sus-robots-avanzados",
+      "q": "¿Cuántos edificios aproximadamente logró catalogar el proyecto de mapeo global de Microsoft?",
+      "opts": [
+        "140 millones",
+        "1.400 millones",
+        "14.000 millones",
+        "1.400 mil"
+      ],
+      "ans": 1,
+      "exp": "El proyecto de Microsoft procesó imágenes satelitales masivas para identificar y registrar 1.400 millones de edificios a escala global."
+    },
     {
       "id": "ai-1797987411086-o7cl1",
       "cat": "Tech",
@@ -1156,6 +1213,20 @@
     "https://www.espinof.com/corazon/britney-spears-sale-defensa-justin-timberlake-pide-que-dejen-paz-que-dejen-odiarle",
     "https://mistral.ai/pricing",
     "https://www.espinof.com/criticas/ink-analiza-a-perfeccion-donde-se-torcio-periodismo-actual-danny-boyle-nunca-deja-pisar-acelerador-pelicula-carismatica-como-coja",
-    "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web"
+    "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
+    "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+    "https://www.espinof.com/divulgacion/dicen-que-nunca-hay-que-conocer-a-heroes-no-conocieron-a-clint-steven-spielberg-arnold-schwarzenegger-hilary-swank-se-despiden-clint-eastwood",
+    "https://www.xatakaciencia.com/robotica/china-ha-decidido-restringir-exportaciones-algunos-sus-robots-avanzados",
+    "https://www.muycomputerpro.com/2026/12/22/nos-tenemos-que-enfocar-en-cuanto-es-el-coste-por-tarea-completada",
+    "https://github.com/utmapp/utm/releases/tag/v5.0.8",
+    "https://www.espinof.com/actores-y-actrices/chris-hemsworth-se-despide-thor-emotivo-mensaje-dejando-aire-su-futuro-marvel-mayor-hito-mi-carrera",
+    "https://www.muycomputerpro.com/2026/12/22/dan-timko-dirigira-division-cloud-service-providers-veeam",
+    "https://tech.marksblogg.com/ms-buildings-2026-11.html",
+    "https://www.espinof.com/estrenos/estrenos-23-diciembre-series-peliculas-documentales-netflix-prime-video-hbo-max-disney-plus-movistar-plus-filmin",
+    "https://www.filfre.net/2026/12/baldurs-gate-ii",
+    "https://www.espinof.com/actores-y-actrices/muere-clint-eastwood-a-96-anos-legendario-actor-director-perdon-ganador-4-oscar-que-revoluciono-cine-oeste",
+    "https://metr.org/blog/2026-12-22-anthropic-control-assessment",
+    "https://bitblueten.de/posts/2026-01-24-github-ipv6",
+    "https://www.doubleai.com/research/compression-and-mechanistic-intervention"
   ]
 }
