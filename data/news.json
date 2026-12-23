@@ -1,8 +1,117 @@
 {
-  "updatedAt": "2026-12-22T18:38:03.558Z",
+  "updatedAt": "2026-12-23T00:56:51.086Z",
   "provider": "Gemini",
   "model": "gemini-3.5-flash-lite",
   "items": [
+    {
+      "id": "ai-1797987411086-o7cl1",
+      "cat": "Tech",
+      "date": "2026-12-22T19:46:26.000Z",
+      "headline": "El inigualable sistema de captura de Starship",
+      "text": "La imponente nave Starship de SpaceX cuenta con un sistema de captura de alta precisión en torre que parece sacado de una película de ciencia ficción.",
+      "fullText": "Starship Caught",
+      "source": "Hacker News · Gemini",
+      "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+      "q": "¿Cuál es el propósito principal del sistema de captura de la nave Starship de SpaceX?",
+      "opts": [
+        "Atrapar la nave en pleno vuelo al regresar",
+        "Desplegar satélites en órbita baja",
+        "Recargar combustible en el espacio",
+        "Absorber la radiación solar en la atmósfera"
+      ],
+      "ans": 0,
+      "exp": "El sistema está diseñado para atrapar el propulsor o la nave con los brazos mecánicos de la torre al reingresar, optimizando su reutilización."
+    },
+    {
+      "id": "ai-1797987411086-kfawi",
+      "cat": "IA",
+      "date": "2026-12-22T21:13:30.000Z",
+      "headline": "El costoso precio de un asistente de IA personal",
+      "text": "Algunos colgantes y dispositivos de inteligencia artificial personales han lanzado modelos de suscripción prémium que alcanzan hasta los 999 dólares al mes para tareas avanzadas.",
+      "fullText": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+      "source": "TechCrunch AI · Gemini",
+      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+      "q": "¿Cuánto llega a costar mensualmente la suscripción prémium de algunos collares y dispositivos de IA enfocados en recados?",
+      "opts": [
+        "$999 dólares",
+        "$99 dólares",
+        "$499 dólares",
+        "$1,999 dólares"
+      ],
+      "ans": 0,
+      "exp": "Los modelos de negocio de ciertos asistentes portátiles de IA se están moviendo hacia gamas de ultra-lujo que rozan los 1,000 dólares mensuales."
+    },
+    {
+      "id": "ai-1797987411086-g4t51",
+      "cat": "IA",
+      "date": "2026-12-22T22:54:35.000Z",
+      "headline": "Demanda millonaria a Grammarly por IA fantasma",
+      "text": "La empresa detrás de Grammarly acordó pagar entre 3 y 3.5 millones de dólares tras una demanda por utilizar nombres de periodistas y expertos sin permiso en su función de revisión experta por IA.",
+      "fullText": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit earlier this year, alleging Superhuman violated the privacy and publicity rights of the experts who appeared in the feature and broke likeness protection laws in New York and California. Grammarly disabled Expert Review in March, following The Verge 's reporting.\n\nSuperhuman CEO Shishir Mehrotra acknowledged the settlement in a statement to The Verge , saying:\n\nRead the full story at The Verge.",
+      "source": "The Verge AI · Gemini",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+      "q": "¿A cuánto ascendió aproximadamente el acuerdo económico para resolver la demanda contra la función de IA de Grammarly?",
+      "opts": [
+        "Entre 3 y 3.5 millones de dólares",
+        "500 mil dólares",
+        "10 millones de dólares",
+        "100 mil dólares"
+      ],
+      "ans": 0,
+      "exp": "La demanda colectiva fue interpuesta por autores y periodistas cuyos nombres se usaron indebidamente en su herramienta de IA."
+    },
+    {
+      "id": "ai-1797987411086-r7x7l",
+      "cat": "Cine & TV",
+      "date": "2026-12-23T00:10:30.000Z",
+      "headline": "La ambiciosa ciencia ficción de Brad Bird en Netflix",
+      "text": "La película de animación y ciencia ficción 'Ray Gunn', dirigida por el aclamado Brad Bird, llegó a Netflix como una de las propuestas más ambiciosas y complejas del año.",
+      "fullText": "Netflix ha reservado algunos de sus lanzamientos cinematográficos más potentes del año para este mes de diciembre, pero siempre queda la duda de cómo reaccionará el público. En el caso de 'Ray Gunn' , la ambiciosa película de ciencia ficción que Brad Bird ha tenido que esperar más de 30 años hasta poder hacerla realidad, ha sido ignorarla, lo cual ha llevado a que sea un fracaso rotundo.\n\n'Ray Gunn' nos sitúa a un futuro en el que su protagonista es el último detective humano en activo (voz de Sam Rockwell ) en un futuro en el que máquinas y seres humanos cohabitan. Las cosas no es que le vayan demasiado bien, pero todo se complica aún más cuando su camino se cruza con el de Venus Nova (voz de Scarlett Johansson ), una estrella de la música que ya se ha casado cuatro veces sin dar con el hombre de su vida.\n\nRealizada con un abultado presupuesto de más de 150 millones de dólares , 'Ray Gunn' habría sido todo un acontecimiento hace unos años, pues Bird estuvo en su momento detrás de títulos tan emblemáticos como 'El gigante de hierro' , 'Los increíbles' o 'Ratatouille' . Se ve que el público ha perdido interés en su cine o que Netflix no ha sabido promocionar su lanzamiento, pues 'Ray Gunn' ni tan siquiera ha alcanzado el número 1 de Netflix en algún país. Si es que tampoco ha llegado al segundo puesto en territorio alguno.\n\nDe hecho, la propia Netflix ha anunciado ya sus datos de espectadores de la semana del 14 al 20 de diciembre de 2026, donde 'Ray Gunn' apenas alcanza la quinta posición entre las películas de habla inglesa al conformarse con unos escasos 4,9 millones de visualizaciones. Es cierto que se estrenó el día 18, pero siguen siendo datos bastante catastróficos para una producción de esta envergadura .\n\nLas 35 mejores películas de animación de la historia\n\nAdemás, las particularidades de 'Ray Gunn' no invitan a pensar que vaya a mantenerse bien , pues es una película de animación orientada al público adulto que combina elementos de cine negro y ciencia ficción para crear una historia de detectives. Y es muy vistosa, especialmente en momentos concretos, pero aquí en ningún caso veo que pueda convertirse en una obsesión entre los más pequeños de la casa.\n\nLo que sí ha conseguido 'Ray Gunn' es un apoyo casi unánime de la crítica , pues tiene un 90% de valoraciones positivas en Rotten Tomatoes . Yo me sumo a ese apoyo, pero sin el mismo entusiasmo que me gustaría tener hacia ella, pues es una de esas películas que te gusta mucho que exista, pero que lo que luego ofrece realmente acaba sabiendo a poco.\n\nEn Espinof | Las mejores películas de Netflix en 2026",
+      "source": "Espinof · Gemini",
+      "url": "https://www.espinof.com/netflix/netflix-acaba-estrenar-peliculas-ciencia-ficcion-ambiciosas-ano-nadie-le-esta-haciendo-caso",
+      "q": "¿Quién es el director de la ambiciosa película de ciencia ficción 'Ray Gunn' estrenada en Netflix?",
+      "opts": [
+        "Brad Bird",
+        "Christopher Nolan",
+        "Guillermo del Toro",
+        "Denis Villeneuve"
+      ],
+      "ans": 0,
+      "exp": "Brad Bird, reconocido por su trabajo en Pixar y misiones cinematográficas previas, firmó este ambicioso proyecto de ciencia ficción."
+    },
+    {
+      "id": "ai-1797987411086-m3zyd",
+      "cat": "Ciencia",
+      "date": "2026-12-22T11:19:14.000Z",
+      "headline": "Túneles lunares a 100 metros de profundidad",
+      "text": "Científicos descubrieron un sistema de túneles y cuevas naturales en la Luna ubicados a 100 metros bajo la superficie, ideales para proteger a futuros astronautas de la radiación y temperaturas extremas.",
+      "fullText": "Imagina intentar pasar una noche en la superficie lunar sin un refugio sólido por encima: el termómetro oscila entre los 173 grados bajo cero de la noche y los 127 grados al sol, mientras la radiación espacial y los impactos de micrometeoritos castigan el suelo sin respiro. En ese escenario extremo, dos investigadores de la Universidad de Illinois en Chicago, Juan Manuel Losarcos y Andrew Dombard, han analizado datos orbitales y han identificado cuatro posibles estructuras subterráneas parecidas a túneles a unos 100 metros bajo la superficie de la Luna.\n\nEl trabajo, publicado en la revista científica Icarus , revisa observaciones de la sonda Lunar Reconnaissance Orbiter (LRO) y de la misión GRAIL de la NASA, estas últimas con un modelo de gravedad de alta resolución. Las dos sondas gemelas de GRAIL , llamadas Ebb y Flow, operaron entre 2011 y 2012 midiendo variaciones diminutas en el campo gravitatorio lunar. Como un hueco pesa menos que la roca que lo rodea, deja una merma mínima de gravedad, y esa señal es la que los investigadores localizaron en cuatro formaciones prometedoras en el entorno de Vallis Schröteri, Rima Mairan y Wollaston.\n\nA Europa se le ha ocurrido tirar tres robots a un tubo de lava volcánica y ahora colonizar la Luna o Marte está más cerca\n\nLas cavidades propuestas corresponden a antiguos tubos de lava formados hace miles de millones de años por actividad volcánica. En un proceso similar al de los conductos volcánicos terrestres, una colada de lava fluida enfría su capa externa y forma una costra rígida mientras el magma sigue circulando por el interior; cuando el aporte de lava cesa y el material fundido drena, queda un hueco protegido bajo la roca solidificada.\n\nLos modelos asociados a estas señales sitúan las estructuras a unos 100 metros de profundidad, con anchos de hasta dos kilómetros. Ese tamaño resulta más contenido que el de hipótesis previas basadas en modelos de gravedad más antiguos, que llegaron a plantear tubos de entre 3,5 y nueve kilómetros de ancho. A esa escala la mecánica de rocas ponía pegas: un tubo de unos cuatro kilómetros solo se sostendría con un techo de más de 600 metros de espesor, mucho más que los 100 metros de estos candidatos.\n\nCómo construir paso a paso un bancal elevado para tu huerto urbano usando palets y otros materiales reciclados\n\nEl interés práctico llega mientras la NASA y la agencia espacial china preparan misiones tripuladas a la Luna antes de 2030. Unos 100 metros de roca podrían amortiguar las variaciones térmicas y el impacto de fragmentos, además de una radiación que en superficie va de 200 a 1.000 veces la que recibimos en la Tierra, según las mediciones de la sonda china Chang'e 4.\n\nCon todo, los autores del estudio mantienen la cautela y subrayan que estos cuatro hallazgos son candidatos a túneles de lava, no una confirmación definitiva: una zona fracturada o una bolsa de roca poco densa podrían dejar una señal de gravedad parecida. La NASA ya ha seleccionado, el 30 de septiembre de 2026, una misión llamada GIMLI que estudiará sobre el terreno si un pozo de Marius Hills, en otra región de la Luna, esconde un tubo de lava.",
+      "source": "Xataka Ciencia · Gemini",
+      "url": "https://www.xatakaciencia.com/astronomia/cientificos-encuentran-sistema-tuneles-luna-a-100-metros-superficie",
+      "q": "¿A qué profundidad bajo la superficie lunar se encontró el sistema de túneles naturales?",
+      "opts": [
+        "A 100 metros",
+        "A 10 metros",
+        "A 1 kilómetro",
+        "A 500 metros"
+      ],
+      "ans": 0,
+      "exp": "Estos refugios naturales son clave porque la superficie lunar oscila entre -173 °C y 127 °C, además de recibir constante radiación espacial."
+    },
+    {
+      "id": "ai-1797987411086-ly5ej",
+      "cat": "Cine & TV",
+      "date": "2026-12-22T20:33:31.000Z",
+      "headline": "El documental de 1973 que destruyó a una familia",
+      "text": "El primer reality show de la historia, emitido en 1973 por la cadena PBS para retratar el día a día de una familia estadounidense promedio, terminó fracturando y destruyendo la convivencia familiar.",
+      "fullText": "OpenRouter Introduces \"Verified ZDR\"",
+      "source": "Hacker News · Gemini",
+      "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+      "q": "¿En qué año se emitió el considerado primer reality show de la historia en la televisión de EE.UU.?,En 1973,En 1985,En 1960,En 1992",
+      "opts": [],
+      "ans": 0,
+      "exp": "El programa 'An American Family' expuso la intimidad de los Loud de forma cruda, un experimento social que terminó con el divorcio de los padres y tensiones insostenibles."
+    },
     {
       "id": "ai-1797964683558-jngrf",
       "cat": "Tech",
@@ -1033,6 +1142,20 @@
     "https://www.xatakaciencia.com/telecomunicaciones/angy-fernandez-rocio-velayos-dos-generaciones-fisica-quimica-frente-a-frente-ahora-espacio-para-equivocarse-minimo",
     "https://www.muycomputerpro.com/2026/12/22/sap-negocia-compra-francesa-pigment-creadora-software-planificacion-ia",
     "https://www.intechopen.com/chapters/1241764",
-    "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war"
+    "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war",
+    "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+    "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month",
+    "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+    "https://www.espinof.com/netflix/netflix-acaba-estrenar-peliculas-ciencia-ficcion-ambiciosas-ano-nadie-le-esta-haciendo-caso",
+    "https://www.xatakaciencia.com/astronomia/cientificos-encuentran-sistema-tuneles-luna-a-100-metros-superficie",
+    "https://openrouter.ai/blog/announcements/verified-zdr",
+    "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness",
+    "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+    "https://www.espinof.com/reality/1973-primer-reality-historia-queria-retratar-dia-a-dia-familia-clase-media-eeuu-acabo-destruyendola",
+    "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs",
+    "https://www.espinof.com/corazon/britney-spears-sale-defensa-justin-timberlake-pide-que-dejen-paz-que-dejen-odiarle",
+    "https://mistral.ai/pricing",
+    "https://www.espinof.com/criticas/ink-analiza-a-perfeccion-donde-se-torcio-periodismo-actual-danny-boyle-nunca-deja-pisar-acelerador-pelicula-carismatica-como-coja",
+    "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web"
   ]
 }
