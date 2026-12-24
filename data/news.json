@@ -1,8 +1,141 @@
 {
-  "updatedAt": "2026-12-24T01:03:54.367Z",
+  "updatedAt": "2026-12-24T09:44:41.312Z",
   "provider": "Gemini",
   "model": "gemini-3.5-flash-lite",
   "items": [
+    {
+      "id": "ai-1798105481312-svpl6",
+      "cat": "Tech",
+      "date": "2026-12-24T06:01:58.000Z",
+      "headline": "Modelo de razonamiento de 26 mil millones de parámetros en solo 4.8 GB",
+      "text": "El sistema Neutrino-2 demuestra que es posible empaquetar un modelo de razonamiento avanzado de 26 mil millones de parámetros en un archivo increíblemente compacto de solo 4.8 GB, optimizando el rendimiento para hardware limitado.",
+      "fullText": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+      "source": "Hacker News · Gemini",
+      "url": "https://www.fermionresearch.com/research/neutrino-2/",
+      "q": "¿Cuántos parámetros tiene el modelo de razonamiento Neutrino-2 que cabe en 4.8 GB?",
+      "opts": [
+        "26 mil millones",
+        "10 mil millones",
+        "50 mil millones",
+        "5 mil millones"
+      ],
+      "ans": 0,
+      "exp": "Neutrino-2 logra comprimir 26 mil millones de parámetros en tan solo 4.8 GB de espacio."
+    },
+    {
+      "id": "ai-1798105481312-d2qa8",
+      "cat": "Ciberseguridad",
+      "date": "2026-12-23T18:12:10.000Z",
+      "headline": "Palo Alto Networks adquiere Terra Security para frenar ciberataques impulsados por IA",
+      "text": "Palo Alto Networks ha decidido adquirir Terra Security con el fin de ayudar a las organizaciones a parchear vulnerabilidades críticas antes de que los ciberatacantes puedan explotarlas utilizando inteligencia artificial.",
+      "fullText": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+      "source": "TechCrunch AI · Gemini",
+      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+      "q": "¿Qué empresa adquirió Palo Alto Networks para combatir amenazas de seguridad potenciadas por IA?",
+      "opts": [
+        "Terra Security",
+        "Cloudflare",
+        "CrowdStrike",
+        "FireEye"
+      ],
+      "ans": 0,
+      "exp": "La compra de Terra Security busca blindar a las empresas frente a ataques automatizados por IA."
+    },
+    {
+      "id": "ai-1798105481312-8kz3d",
+      "cat": "Cine & TV",
+      "date": "2026-12-24T09:00:27.000Z",
+      "headline": "El eterno influjo de 'Die Hard' en el cine de acción moderno",
+      "text": "La sombra de 'Jungla de Cristal' ('Die Hard') sigue siendo tan alargada en Hollywood que casi todos los intentos contemporáneos de cine de acción buscan emular su icónica fórmula, aunque los expertos recomiendan aspiraciones más modestas al estilo de 'Alerta Máxima'.",
+      "fullText": "La sombra de ‘ Jungla de Cristal ’ (’ Die Hard ’) es tan alargada que casi todos los intentos de cine de acción o fabricar estrellas del género quieren pasar por ahí. En ocasiones deberían tener aspiraciones más modestas , más en la línea de ‘ Alerta Máxima ’ (’ Under Siege ’), como acaba accidentalmente una película como ‘ El motín ’ (’ Mutiny ’).\n\nSu negativo impacto durante su estreno en salas de cine, donde recaudó menos de 40 millones de dólares que costó hacerla, no cambia el hecho de que es una de las mejores y más entretenidas películas de Jason Statham de los últimos años . Que suena a decir poco, pero cada uno puede comprobarlo en streaming a través de Movistar Plus .\n\nUn multimillonario propietario de un importante entramado industrial es asesinado, y su más fiel guardaespaldas lo contempla. Aunque acaba con los atacantes, Cole Reed es acusado por el crimen, por lo que debe huir y mantenerse a recaudo. Se esconde en un barco que está lleno de asesinos ante lo que terminará enfrentándose de manera implacable .\n\nA pesar de los intentos de hacernos pensar que Statham estaba al fin ante su ‘Jungla’, realmente las ambiciones del director Jean-François Richet son menos inmensas. Sí que tiene ese intento de mantener todo más o menos a pie de tierra , tras años de ver a Statham matando a gente creativamente con garfios o palas.\n\n\"Es una cagada gigantesca\". La nueva película de Jason Statham se filtró accidentalmente en Prime Video antes de su estreno en cines: los distribuidores están que trinan\n\nHay énfasis en las peleas, lo que unido a la localización marítima hace más fácil la conexión con ‘Alerta máxima’. La película nos lleva a una serie de intrigas y contiendas físicas que son suficientemente convincentes, sacando el provecho posible a la entrega física de su estrella en esta clase de contactos físicos.\n\nSabe hasta qué punto enloquecer, o entregarse al disparate de lo que cuenta, y sabe realizar todo con una profesionalidad eficiente. No es material precisamente de película extraordinaria o inolvidable, pero ya es más nivel que el que nos ha ofrecido Statham en los últimos tres o cuatro proyectos que parecían el mismo .\n\nEn Espinof | Las mejores películas de 2026",
+      "source": "Espinof · Gemini",
+      "url": "https://www.espinof.com/en-digital/meses-despues-su-fracaso-cines-se-estrena-streaming-mejores-peliculas-accion-jason-statham-ultimos-anos",
+      "q": "¿Cuál es el título en inglés de la emblemática película de acción 'Jungla de Cristal'?",
+      "opts": [
+        "Die Hard",
+        "Terminator",
+        "Predator",
+        "Speed"
+      ],
+      "ans": 0,
+      "exp": "'Die Hard' (Jungla de Cristal) es considerada una de las obras cumbres y más imitadas del cine de acción."
+    },
+    {
+      "id": "ai-1798105481312-y3uha",
+      "cat": "Cine & TV",
+      "date": "2026-12-24T08:00:28.000Z",
+      "headline": "Clint Eastwood y sus hitos en la historia de Hollywood",
+      "text": "A lo largo de su legendaria trayectoria, Clint Eastwood participó en numerosas producciones inolvidables como 'El sargento de hierro', consolidándose como uno de los cineastas y actores más respetados de la industria.",
+      "fullText": "La triste noticia del fallecimiento de Clint Eastwood a los 96 años nos ha dejado sin una de las mayores leyendas de la historia de Hollywood. A lo largo de los años participó en multitud de películas que marcaron a infinidad de espectadores, siendo 'El sargento de hierro' uno de los más recordados por el público.\n\nPuede que el propio Eastwood la dejase fuera de la lista de las seis películas dirigidas por él mismo que consideraba como las mejores de su filmografía, pero eso no quita que estuviera orgulloso de ella. Eso sí, en parte se debe a que sirvió durante la Guerra de Corea, aunque no llegó a combatir en el frente , ya que permaneció en todo momento en territorio norteamericano.\n\nLa debilidad de Eastwood por los marines\n\nEastwood rodó parte de 'El sargento de hierro' en la Base Aérea del Cuerpo de Marines Camp Pendleton , lugar que volvió a visitar en 2019 con motivo de una presentación especial de su película 'Richard Jewell' . El autor de 'Sin perdón' destacó entonces que el sitio \" ha cambiado muchísimo. La base se ha vuelto enorme. Antes estaba bien, y ahora también \".\n\n\" Veo esto y me enorgullece haber tenido la oportunidad de interpretar a un marine, aunque no esté cualificado para serlo \", aseguraba entonces Eastwood, quien tampoco tuvo problemas en señalar por qué siempre había sentido debilidad por el cuerpo de marines y querido interpretar a uno -aunque técnicamente Harry Callahan era un marine que luego se convirtió en policía-:\n\nHa fallecido Clint Eastwood, pero siempre lo recordaremos por estos 5 clásicos inmortales de la historia del cine\n\nSiempre han sido de mis favoritos. Recuerdo que me crie con la Segunda Guerra Mundial y cada vez que se estrenaban películas basadas en la Infantería de Marina, yo estaba allí. Siempre me emocionaba.\n\nEstrenada hace justo 40 años, 'El sargento de hierro' cuenta la historia de Thomas Highway , un veterano de guerra que regresa a Estados Unidos con la misión de instruir a un grupo de novatos indisciplinados y poco motivados para convertirlos en auténticos marines.",
+      "source": "Espinof · Gemini",
+      "url": "https://www.espinof.com/actores-y-actrices/me-enorgullece-clint-eastwood-pelicula-que-hizo-realidad-sueno-que-ahora-celebra-su-40-aniversario",
+      "q": "¿Cómo se titula una de las películas más recordadas de Clint Eastwood mencionada en su filmografía histórica?",
+      "opts": [
+        "El sargento de hierro",
+        "Impacto súbito",
+        "Gran Torino",
+        "Sin perdón"
+      ],
+      "ans": 0,
+      "exp": "'El sargento de hierro' ('Heartbreak Ridge') es uno de los filmes más emblemáticos protagonizados y dirigidos por Eastwood."
+    },
+    {
+      "id": "ai-1798105481312-ziib9",
+      "cat": "Tech",
+      "date": "2026-12-22T17:40:08.000Z",
+      "headline": "El PalmPilot: un paraíso de software sin necesidad de tiendas de aplicaciones",
+      "text": "Mucho antes de la existencia del iPhone y de las modernas tiendas de aplicaciones, el legendario dispositivo PalmPilot ya funcionaba como un auténtico paraíso de software autogestionado donde los usuarios instalaban programas libremente.",
+      "fullText": "The PalmPilot was a software wonderland–no app store required",
+      "source": "Hacker News · Gemini",
+      "url": "https://www.fastcompany.com/91648185/palmpilot-apps",
+      "q": "¿Qué dispositivo histórico destacaba por ser un entorno de software libre sin requerir una tienda de aplicaciones?",
+      "opts": [
+        "PalmPilot",
+        "Game Boy",
+        "Walkman",
+        "iPod"
+      ],
+      "ans": 0,
+      "exp": "El PalmPilot revolucionó la informática de bolsillo antes de la llegada de las App Stores centralizadas."
+    },
+    {
+      "id": "ai-1798105481312-w8esl",
+      "cat": "Cine & TV",
+      "date": "2026-12-24T07:00:29.000Z",
+      "headline": "El regreso de Nanni Moretti con 'Sucederá esta noche'",
+      "text": "El aclamado director Nanni Moretti regresa a la gran pantalla con 'Sucederá esta noche', una comedia romántica que recupera su característico tono donde conviven el humor, la melancolía y una mirada profundamente humana.",
+      "fullText": "Nanni Moretti regresa con ' Sucederá esta noche ' a ese territorio tan reconocible de su filmografía en el que conviven el humor, la melancolía, las pequeñas contradicciones de la vida y una mirada especialmente cariñosa hacia sus personajes.\n\nLa película adapta varios relatos del escritor israelí Eshkol Nevo para construir una historia de amor que se prolonga durante más de una década. Sus protagonistas, Matteo y Greta, interpretados por Louis Garrel y Jasmine Trinca , parecen destinados a encontrarse una y otra vez, aunque las circunstancias siempre se empeñen en separarlos. Se estrena en cines el 25 de diciembre .\n\nEl azar y las oportunidades perdidas\n\nEl punto de partida de 'Sucederá esta noche' tiene algo de comedia romántica clásica , aunque Moretti pronto demuestra que sus intereses van mucho más allá de los encuentros y desencuentros de una pareja. Matteo y Greta se conocen de una manera inesperada cuando ella, vestida de novia, irrumpe en una pista de tenis y le propone jugar.\n\nEl encuentro es breve, pero suficiente para dejar una huella en ambos. A partir de ahí, sus vidas avanzan por separado y el destino parece empeñado en cruzarlos de nuevo cuando menos lo esperan. Matrimonios, hijos, problemas familiares y circunstancias personales se convierten en obstáculos que aplazan constantemente la posibilidad de que estén juntos.\n\nUna película italiana tiene un récord imposible de lograr, y aunque es un éxito en todo el mundo, Hollywood la ha ignorado por completo\n\nLa película cuenta con un guion escrito junto a sus colaboradoras habituales Federica Pontremoli y Valia Santella, y Louis Garrel y Jasmine Trinca sostienen buena parte de la película gracias a una química que va ganando peso conforme la historia se concentra en ellos. Garrel, además, parece recoger el testigo de ese tipo de personaje atolondrado, vulnerable y ligeramente fuera de lugar que el propio Moretti ha interpretado tantas veces en su filmografía.\n\nPorque, aunque el romance ocupa el centro del relato, 'Sucederá esta noche' también encuentra espacio para hablar de las relaciones entre padres e hijos , la vejez, la enfermedad y los sacrificios que acompañan a la paternidad. Moretti introduce estos asuntos sin perder de vista los pequeños placeres cotidianos: desde un concierto de Bruce Springsteen en San Sebastián hasta un número musical al ritmo de los Rolling Stones.",
+      "source": "Espinof · Gemini",
+      "url": "https://www.espinof.com/criticas/vuelve-nanni-moretti-sucedera-esta-noche-comedia-romantica-que-recupera-su-mirada-lucida-nos-recuerda-que-nos-gusta-su-cine",
+      "q": "¿Qué género cinematográfico define la nueva obra de Nanni Moretti titulada 'Sucederá esta noche'?",
+      "opts": [
+        "Comedia romántica",
+        "Ciencia ficción",
+        "Terror psicológico",
+        "Documental histórico"
+      ],
+      "ans": 0,
+      "exp": "La película mezcla con maestría el humor, la melancolía y las contradicciones humanas propias de la comedia romántica autoral."
+    },
+    {
+      "id": "ai-1798105481312-t81zz",
+      "cat": "Ciberseguridad",
+      "date": "2026-12-23T04:22:38.000Z",
+      "headline": "El misterioso caso del 'Fantasma de Heilbronn'",
+      "text": "El 'Fantasma de Heilbronn' se convirtió en uno de los errores policiales y forenses más famosos de la historia criminal europea, cuando se rastreó durante años el supuesto ADN de una misteriosa mujer en múltiples escenas del crimen que resultó ser un defecto de fabricación en los hisopos de algodón.",
+      "fullText": "Phantom of Heilbronn",
+      "source": "Hacker News · Gemini",
+      "url": "https://en.wikipedia.org/wiki/Phantom_of_Heilbronn",
+      "q": "¿A qué se debía realmente el misterioso ADN del 'Fantasma de Heilbronn' hallado en numerosos crímenes?",
+      "opts": [
+        "A contaminación en la fábrica de los hisopos de algodón",
+        "A un error informático en la base de datos policial",
+        "A una red internacional de espionaje cibernético",
+        "A una muestra sintética creada en laboratorio"
+      ],
+      "ans": 0,
+      "exp": "Los hisopos utilizados para recolectar ADN ya venían contaminados de fábrica con el ADN de una trabajadora de la empresa."
+    },
     {
       "id": "ai-1798074234367-gufxx",
       "cat": "Cine & TV",
@@ -1426,6 +1559,20 @@
     "https://www.espinof.com/cine-clasico/ir-a-corleone-padrino-acabar-500-euros-alcalde-ciudad-siciliana-esta-gorro-turistas-cinefilos",
     "https://lithowar.com/stand-with-asml",
     "https://devin.ai/blog/neon-vs-opus",
-    "https://jamanetwork.com/journals/jama/fullarticle/2858623"
+    "https://jamanetwork.com/journals/jama/fullarticle/2858623",
+    "https://www.fermionresearch.com/research/neutrino-2",
+    "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats",
+    "https://www.espinof.com/en-digital/meses-despues-su-fracaso-cines-se-estrena-streaming-mejores-peliculas-accion-jason-statham-ultimos-anos",
+    "https://www.xatakaciencia.com/psicologia/cesar-millan-57-anos-experto-mascotas-perros-animales-sociales-que-deben-comprender-su-lugar-dentro-grupo",
+    "https://www.lovethatforyou.blog/article/fabraix-playground-prize-not-paid",
+    "https://www.espinof.com/actores-y-actrices/me-enorgullece-clint-eastwood-pelicula-que-hizo-realidad-sueno-que-ahora-celebra-su-40-aniversario",
+    "https://www.fastcompany.com/91648185/palmpilot-apps",
+    "https://www.espinof.com/criticas/vuelve-nanni-moretti-sucedera-esta-noche-comedia-romantica-que-recupera-su-mirada-lucida-nos-recuerda-que-nos-gusta-su-cine",
+    "https://thinkingmachines.ai/news/inkling-interaction",
+    "https://fedemagnani.github.io/llm/2026/12/07/ugly-but-fast-dot-product.html",
+    "https://gist.github.com/bluepnume/2be1e766a043093833e3caed026f569c",
+    "https://paulirish.github.io/chromatype",
+    "https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "https://en.wikipedia.org/wiki/phantom_of_heilbronn"
   ]
 }
