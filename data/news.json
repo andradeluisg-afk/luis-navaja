@@ -1,8 +1,65 @@
 {
-  "updatedAt": "2026-12-23T18:32:25.691Z",
+  "updatedAt": "2026-12-24T01:03:54.367Z",
   "provider": "Gemini",
   "model": "gemini-3.5-flash-lite",
   "items": [
+    {
+      "id": "ai-1798074234367-gufxx",
+      "cat": "Cine & TV",
+      "date": "2026-12-23T23:53:32.000Z",
+      "headline": "Denis Villeneuve rechaza tajantemente el uso de inteligencia artificial en sus películas",
+      "text": "El aclamado director Denis Villeneuve ha confirmado de manera rotunda que no utiliza inteligencia artificial en ninguna de las entregas de su saga cinematográfica de ciencia ficción 'Dune'.",
+      "fullText": "Opus 5.6 passes Opus 5.5 as most condescending model",
+      "source": "Hacker News · Gemini",
+      "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+      "q": "¿Qué director ha declarado públicamente que no hay inteligencia artificial en sus películas de 'Dune'?",
+      "opts": [
+        "Denis Villeneuve",
+        "Christopher Nolan",
+        "Denis Villeneuve",
+        "Ridley Scott"
+      ],
+      "ans": 0,
+      "exp": "Denis Villeneuve se ha mantenido firme en su postura de no emplear IA en las producciones de la saga 'Dune'."
+    },
+    {
+      "id": "ai-1798074234367-1632m",
+      "cat": "Ciencia",
+      "date": "2026-12-23T22:19:38.000Z",
+      "headline": "El intestino como sistema de alerta temprana para el alzhéimer",
+      "text": "Investigaciones recientes sobre el eje intestino-cerebro sugieren que el cuerpo humano podría emitir señales de alerta sobre el desarrollo del alzhéimer en el aparato digestivo mucho antes de que se manifieste en el cerebro.",
+      "fullText": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+      "source": "TechCrunch AI · Gemini",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "q": "¿Qué parte del cuerpo humano investigan los científicos como un posible sistema de alerta temprana para el alzhéimer?",
+      "opts": [
+        "El intestino",
+        "El corazón",
+        "La piel",
+        "El hígado"
+      ],
+      "ans": 0,
+      "exp": "Estudios recientes apuntan a que los cambios metabólicos y digestivos del eje intestino-cerebro anticipan problemas neurológicos."
+    },
+    {
+      "id": "ai-1798074234367-89ky1",
+      "cat": "Cine & TV",
+      "date": "2026-12-23T12:30:00.000Z",
+      "headline": "Corleone y el turismo cinematográfico por 'El Padrino'",
+      "text": "El alcalde de la emblemática ciudad siciliana de Corleone ha mostrado su hartazgo ante el turismo masivo de cinéfilos que buscan escenarios de 'El Padrino', llegando a imponer fuertes multas a los visitantes incautos.",
+      "fullText": "This probably isn’t what Meta meant by facial blurring.\n\nLast month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses - one that should've eased fears from privacy advocates and concerned consumers. He said the feature automatically hides faces and bystander audio before it's sent to the company's servers, significantly limiting the amount of personal data Meta can collect.\n\nThis was strange because I've been closely covering Meta's AI glasses for years, and I'd never once heard Meta mention this.\n\nIt was Google's new smart glasses that prompted Meta to reach out. In a recent An …\n\nRead the full story at The Verge.",
+      "source": "The Verge AI · Gemini",
+      "url": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
+      "q": "¿En qué país europeo se encuentra la ciudad de Corleone, famosa por la saga cinematográfica 'El Padrino'?",
+      "opts": [
+        "Italia",
+        "España",
+        "Grecia",
+        "Francia"
+      ],
+      "ans": 0,
+      "exp": "Corleone es una localidad siciliana en Italia que recibe a miles de turistas cinéfilos atraídos por la cultura de la mafia retratada en el cine."
+    },
     {
       "id": "ai-1798050745691-97g9j",
       "cat": "IA",
@@ -1355,6 +1412,20 @@
     "https://www.muycomputerpro.com/2026/12/23/mistral-anuncia-discovery-laboratorio-investigacion-ia-aplicada-ciencia",
     "https://github.com/erfanzar/inferrex",
     "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
-    "https://www.espinof.com/trailers/director-obsession-estrena-brutal-trailer-su-nueva-comedia-terror-podemos-estar-tranquilos-porque-no-decepciona"
+    "https://www.espinof.com/trailers/director-obsession-estrena-brutal-trailer-su-nueva-comedia-terror-podemos-estar-tranquilos-porque-no-decepciona",
+    "https://micjm.com/blog/opus-5.6-most-condescending",
+    "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government",
+    "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
+    "https://www.espinof.com/directores-y-guionistas/denis-villeneuve-marca-distancias-inteligencia-artificial-no-hay-ia-peliculas-dune",
+    "https://www.xatakaciencia.com/salud/cuerpo-avisa-alzheimer-mucho-cerebro-pista-esta-intestino",
+    "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+    "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up",
+    "https://www.theverge.com/features/1055139/no-human-in-the-loop",
+    "https://www.espinof.com/estrenos/marvel-acaba-convertir-uno-momentos-felices-endgame-origen-gran-tragedia-vengadores-doomsday-no-se-voy-a-perdonar",
+    "https://www.adriankrebs.ch/hn-lab-sentiment",
+    "https://www.espinof.com/cine-clasico/ir-a-corleone-padrino-acabar-500-euros-alcalde-ciudad-siciliana-esta-gorro-turistas-cinefilos",
+    "https://lithowar.com/stand-with-asml",
+    "https://devin.ai/blog/neon-vs-opus",
+    "https://jamanetwork.com/journals/jama/fullarticle/2858623"
   ]
 }
