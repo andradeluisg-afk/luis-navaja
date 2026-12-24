@@ -1,8 +1,65 @@
 {
-  "updatedAt": "2026-12-24T09:44:41.312Z",
+  "updatedAt": "2026-12-24T18:10:57.593Z",
   "provider": "Gemini",
   "model": "gemini-3.5-flash-lite",
   "items": [
+    {
+      "id": "ai-1798135857593-jzngh",
+      "cat": "Cine & TV",
+      "date": "2026-12-24T15:42:51.000Z",
+      "headline": "Los cigarrillos falsos de Jon Hamm en 'Mad Men'",
+      "text": "Aunque los cigarrillos que fumaba Don Draper en 'Mad Men' eran herbales y sin tabaco ni nicotina, su uso constante le causó tales problemas en las cuerdas vocales que el actor Jon Hamm tuvo que pasar por el quirófano.",
+      "fullText": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+      "source": "Hacker News · Gemini",
+      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+      "q": "¿Qué tipo de consecuencias de salud sufrió Jon Hamm debido a los cigarrillos falsos en 'Mad Men'?",
+      "opts": [
+        "Problemas en la voz que requirieron cirugía",
+        "Una grave infección pulmonar crónica",
+        "Pérdida total y permanente del sentido del olfato",
+        "Úlceras estomacales severas por los químicos"
+      ],
+      "ans": 0,
+      "exp": "Los cigarrillos de utilería no tenían tabaco, pero el humo artificial y los ingredientes alternativos dañaron su garganta, obligándolo a operarse."
+    },
+    {
+      "id": "ai-1798135857593-fn8fj",
+      "cat": "Ciencia",
+      "date": "2026-12-24T16:01:28.000Z",
+      "headline": "Grosor artificial del hielo en el Ártico",
+      "text": "Científicos lograron aumentar en 50 centímetros el grosor del hielo marino en una región de Canadá mediante técnicas experimentales diseñadas para combatir el rápido deshielo polar.",
+      "fullText": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+      "source": "TechCrunch AI · Gemini",
+      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+      "q": "¿En qué región de Canadá se llevó a cabo el experimento para aumentar el grosor del hielo marino?",
+      "opts": [
+        "Cambridge Bay, en Nunavut",
+        "Vancouver, en la Columbia Británica",
+        "Toronto, en Ontario",
+        "Yellowknife, en los Territorios del Noroeste"
+      ],
+      "ans": 0,
+      "exp": "El experimento de campo se realizó en Cambridge Bay, dentro del territorio canadiense de Nunavut, buscando ganar tiempo frente al calentamiento global."
+    },
+    {
+      "id": "ai-1798135857593-q0gtb",
+      "cat": "Cine & TV",
+      "date": "2026-12-24T18:00:00.000Z",
+      "headline": "La isla ecológica privada de Leonardo DiCaprio",
+      "text": "Leonardo DiCaprio compró una isla en Belice por 7,5 millones de dólares para transformarla en un lujoso y sostenible refugio ecológico enfocado en la recuperación de la flora y fauna locales.",
+      "fullText": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September.\n\nWhen the R1 was released in 2024 it underwhelmed - The Verge gave it 3/10 in our review , calling it \"underpowered and undercooked.\" OS3 is a fundamental rethink of how it should work, taking advantage of the fact that AI agents have now caught up to some of Rabbit's ambitions.\n\nWhile the R1 launched as a mostly standalone AI gadget, Rabbit fou …\n\nRead the full story at The Verge.",
+      "source": "The Verge AI · Gemini",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+      "q": "¿En qué país compró Leonardo DiCaprio una isla para convertirla en un santuario ecológico?",
+      "opts": [
+        "Belice",
+        "Costa Rica",
+        "Bahamas",
+        "Fiyi"
+      ],
+      "ans": 0,
+      "exp": "El actor adquirió Blackadore Caye en Belice con la intención de desarrollar un complejo turístico ecológico de bajo impacto y proteger el ecosistema."
+    },
     {
       "id": "ai-1798105481312-svpl6",
       "cat": "Tech",
@@ -1573,6 +1630,20 @@
     "https://gist.github.com/bluepnume/2be1e766a043093833e3caed026f569c",
     "https://paulirish.github.io/chromatype",
     "https://openai.com/index/surprising-agent-behavior-in-eim1",
-    "https://en.wikipedia.org/wiki/phantom_of_heilbronn"
+    "https://en.wikipedia.org/wiki/phantom_of_heilbronn",
+    "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu",
+    "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year",
+    "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+    "https://www.espinof.com/actores-y-actrices/jon-hamm-revela-secuelas-fumar-cigarrillos-falsos-mad-men-tuvo-que-pasar-quirofano",
+    "https://www.xatakaciencia.com/biologia/agricultor-70-anos-multado-25-000-euros-eliminar-ilegalmente-vegetacion-112-hectareas-su-finca-reducir-habitat-18-especies-aves",
+    "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
+    "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude",
+    "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+    "https://www.espinof.com/divulgacion/escena-devastadora-vengadores-doomsday-tambien-nos-ha-dejado-teoria-loca-asi-creen-fans-marvel-que-nos-salvaremos-secret-wars",
+    "https://www.xatakaciencia.com/clima/cientificos-logran-aumentar-50-centimetros-grosor-hielo-region-artico-experimento-que-busca-frenar-su-deshielo",
+    "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24",
+    "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+    "https://www.espinof.com/actores-y-actrices/leonardo-dicaprio-compro-isla-7-5-millones-dolares-ano-este-territorio-21-200-hectareas-se-convirtio-refugio-para-millones-animales",
+    "https://www.xatakaciencia.com/clima/se-cierra-tercer-agujero-grande-capa-ozono-historia"
   ]
 }
