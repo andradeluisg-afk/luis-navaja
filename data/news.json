@@ -1,8 +1,27 @@
 {
-  "updatedAt": "2026-12-25T01:00:33.241Z",
+  "updatedAt": "2026-12-25T09:46:13.619Z",
   "provider": "Gemini",
-  "model": "gemini-3.5-flash",
+  "model": "gemini-3.5-flash-lite",
   "items": [
+    {
+      "id": "ai-1798191973619-3g5hf",
+      "cat": "Ciencia",
+      "date": "2026-12-25T05:34:38.000Z",
+      "headline": "Estructura del Sáhara vista desde el espacio",
+      "text": "Desde la Estación Espacial Internacional, la astronauta Jessica Meir pudo observar una enigmática estructura geológica con forma de ojo de 40 kilómetros de diámetro en pleno desierto del Sáhara, un detalle que pasa desapercibido a ras de suelo.",
+      "fullText": "Opus had silently removed full protein sequences from our mutation SFT data",
+      "source": "Hacker News · Gemini",
+      "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
+      "q": "¿Qué formación geográfica con forma de ojo de 40 km de diámetro fue observada por una astronauta de la NASA en el Sáhara?",
+      "opts": [
+        "La Estructura de Richat",
+        "El cráter de Vredefort",
+        "La depresión de Qattara",
+        "El macizo de Ahaggar"
+      ],
+      "ans": 0,
+      "exp": "La Estructura de Richat, también conocida como el 'Ojo de África', es un enorme accidente geográfico simétrico visible desde el espacio."
+    },
     {
       "id": "ai-1798160433241-btvhw",
       "cat": "IA",
@@ -1715,6 +1734,16 @@
     "https://github.com/ombrine/ombrine",
     "https://adam.am/saysans",
     "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
-    "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html"
+    "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
+    "https://twitter.com/wufang40615703/status/2136311263143874671",
+    "https://www.espinof.com/estrenos/decimos-adios-a-2026-mejor-pelicula-ano-unas-cuantas-estampidas",
+    "https://www.xatakaciencia.com/psicologia/chatbots-ia-fomentan-trastornos-alimentarios-estudio",
+    "https://nithinbekal.com/posts/ruby-4-1",
+    "https://www.xatakaciencia.com/astronomia/astronauta-nasa-mira-al-sahara-espacio-encuentra-estructura-forma-ojo-40-km-diametro",
+    "https://regolith-desktop.com",
+    "https://status.zerotier.com/posts/details/peauztb",
+    "https://meetevenlab.vercel.app",
+    "https://www.ycombinator.com/companies/collectwise/jobs/ukvlgxs-senior-software-engineer-machine-learning-infrastructure",
+    "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now"
   ]
 }
