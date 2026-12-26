@@ -1,8 +1,84 @@
 {
-  "updatedAt": "2026-12-26T09:19:16.589Z",
+  "updatedAt": "2026-12-26T17:13:15.164Z",
   "provider": "Gemini",
   "model": "gemini-3.5-flash-lite",
   "items": [
+    {
+      "id": "ai-1798305195164-8ykw6",
+      "cat": "Ciencia",
+      "date": "2026-12-26T16:19:19.000Z",
+      "headline": "El Polo Norte Magnético se desplaza hacia Siberia",
+      "text": "El Polo Norte Magnético de la Tierra se ha desplazado unos 33 km hacia Siberia debido a la convección turbulenta de hierro y níquel líquidos en el núcleo externo de nuestro planeta.",
+      "fullText": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "source": "Hacker News · Gemini",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "q": "¿Hacia qué región se ha desplazado recientemente el Polo Norte Magnético según los datos geofísicos?",
+      "opts": [
+        "Siberia",
+        "Alaska",
+        "Canadá",
+        "Groenlandia"
+      ],
+      "ans": 0,
+      "exp": "Los cambios en el núcleo externo de la Tierra provocan una variación secular que obliga a actualizar constantemente la posición del polo magnético."
+    },
+    {
+      "id": "ai-1798305195164-y0t8h",
+      "cat": "Ciencia",
+      "date": "2026-12-26T17:00:29.000Z",
+      "headline": "Cáscaras de cítricos como refrigerantes industriales",
+      "text": "Investigadores andaluces han creado un líquido refrigerante a partir del D-limoneno presente en la piel de naranjas y limones, logrando superar la eficiencia de los refrigerantes industriales tradicionales.",
+      "fullText": "La llegada de un nuevo año es inminente, por lo que en Espinof ya iba tocando hacer nuestro habitual repaso a los 7 estrenos imprescindibles de Netflix en enero de 2027 . La plataforma quiere empezar el año por todo lo alto, así que mucho me extrañaría que no encontréis algún título de vuestro interés a continuación.\n\n'El problema de los tres cuerpos', temporada 2\n\n'Samurái de ojos azules', temporada 2\n\nLa divertidísima serie española protagonizada por Luis Zahera y Lucía Caraballo regresa con una segunda entrega que promete muchas risas, varias crisis veterinarias, una singular galería de personajes y una buena dosis de galleguismo para disfrute de los espectadores.\n\nEstreno en Netflix el 1 de enero de 2027\n\nMiniserie de suspense basada en una serie noruega que cuenta la historia de cómo se ve afectada la relación de una pareja cuando el hermano gemelo de él reaparece en sus vidas. Jamie Dornan y Mackenzie Davis encabezan el reparto.\n\nEstreno en Netflix el 1 de enero de 2027\n\nLas 21 mejores miniseries de Netflix",
+      "source": "Espinof · Gemini",
+      "url": "https://www.espinof.com/listas/7-estrenos-imprescindibles-netflix-enero-2027-regreso-carisima-serie-ciencia-ficcion-a-nueva-pelicula-robert-pattinson",
+      "q": "¿Qué compuesto químico obtenido de la piel de limones y naranjas se utiliza para este nuevo líquido refrigerante?",
+      "opts": [
+        "D-limoneno",
+        "Ácido cítrico",
+        "Limonada concentrada",
+        "Pectina pura"
+      ],
+      "ans": 0,
+      "exp": "El D-limoneno es el compuesto responsable del aroma de los cítricos y ha demostrado una gran capacidad para transportar y almacenar frío."
+    },
+    {
+      "id": "ai-1798305195164-by1wc",
+      "cat": "Cine & TV",
+      "date": "2026-12-26T17:00:28.000Z",
+      "headline": "El descomunal impacto laboral de Nollywood",
+      "text": "La industria cinematográfica de Nigeria, conocida como Nollywood, es tan prolífica que da empleo directo e indirecto a más de un millón de personas, situándose justo detrás de la agricultura en generación de puestos de trabajo en el país.",
+      "fullText": "Bajo nuestros pies, la convección turbulenta de hierro y níquel líquidos en el núcleo externo genera el campo magnético de la Tierra. Ese campo cambia poco a poco con los años, un fenómeno que los geofísicos llaman variación secular y que obliga a revisar las herramientas que lo traducen en coordenadas útiles para navegar. El balance de 2026 confirma que el polo norte magnético sigue en marcha hacia Siberia, a unos 33 kilómetros al año .\n\nEl informe geomagnético de 2026 , publicado en diciembre por la Administración Nacional Oceánica y Atmosférica de Estados Unidos (NOAA) y el Servicio Geológico Británico (BGS), compara el comportamiento real del campo con lo que predecían el Modelo Magnético Mundial (WMM) y su versión de alta resolución (WMMHR). Como son proyecciones, pierden precisión con el tiempo y se rehacen cada cinco años con observaciones nuevas. La edición en vigor cubre de 2025 a 2030.\n\nEl modelo lo desarrollan el BGS y el Servicio Nacional de Satélites Ambientales, Datos e Información (NESDIS) de la NOAA, y es un producto conjunto de la Agencia Nacional de Inteligencia Geoespacial (NGA) estadounidense y el Centro Geográfico de Defensa (DGC) británico. Sostiene la navegación y los instrumentos de vuelo del Pentágono, el Ministerio de Defensa del Reino Unido y la Alianza Atlántica (OTAN), con usos en submarinos, rutas aéreas, seguimiento de antenas y rescate polar. Fuera del ámbito militar, alimenta la brújula de gran parte de los miles de millones de móviles del planeta.\n\nEn 1962 un remoto pueblo de Tanzania sufrió una epidemia de risas. A día de hoy todavía no hemos logrado curarla\n\nTambién orienta a la Administración Federal de Aviación estadounidense (FAA) cuando toca renumerar pistas, porque cada cabecera se identifica con su rumbo magnético redondeado y dividido entre diez. En España, el aeropuerto de Barcelona renumeró sus pistas en 2022 .\n\nEl polo norte magnético es el punto hacia el que apunta la brújula en el hemisferio norte, y desde enero de 2025 se ha alejado de Norteamérica rumbo a Siberia a ese ritmo, frente a los nueve kilómetros anuales del polo sur, ambos muy cerca de lo previsto. Entre 1600 y 1990 se movió unos diez kilómetros al año, y cuando el británico James Clark Ross lo localizó en 1831 estaba en el norte de Canadá. En la primera década de este siglo llegó a rondar los 55 . Después vino una frenada nunca vista , hasta unos 35.\n\n¿A qué se debió aquel acelerón? La posición del polo depende sobre todo de un tira y afloja entre dos grandes manchas de campo magnético que están donde el núcleo toca el manto, bajo Canadá y Siberia. En 2020, un equipo encabezado por Phil Livermore, de la Universidad de Leeds, concluyó en un estudio de 'Nature Geoscience' que la mancha canadiense se estiró, probablemente por un cambio en el flujo del núcleo entre 1970 y 1999. Al perder peso en la superficie, dejó que el polo corriera hacia Siberia.\n\nEn 1966, un pozo de gas llevaba tres años ardiendo en Uzbekistán: la URSS lo apagó en 23 segundos con una bomba nuclear",
+      "source": "Xataka Ciencia · Gemini",
+      "url": "https://www.xatakaciencia.com/energia/estado-campo-geomagnetico-2026-muestra-que-polo-norte-magnetico-se-ha-desplazado-33-km-siberia",
+      "q": "¿Qué sector económico en Nigeria supera a Nollywood en generación de empleo?",
+      "opts": [
+        "Agricultura",
+        "Petróleo y gas",
+        "Tecnología",
+        "Turismo"
+      ],
+      "ans": 0,
+      "exp": "Nollywood es una de las industrias de cine más grandes del mundo en volumen de producción, empleando a más de un millón de personas."
+    },
+    {
+      "id": "ai-1798305195164-dn2zz",
+      "cat": "Ciencia",
+      "date": "2026-12-26T09:31:45.000Z",
+      "headline": "Un misterioso enfriamiento global en 1831",
+      "text": "En agosto de 1831, el Sol se llegó a ver de color azul, morado y verde en ambos lados del Atlántico debido a una gigantesca erupción volcánica en una isla remota de las islas Kuriles rusas que enfrió el hemisferio norte.",
+      "fullText": "Cuando un agente de inteligencia artificial tramita un pedido recibido por correo electrónico, ¿qué importa más: que lo haga sin ayuda o que el pedido llegue bien al cliente? Xavi Ramírez , director de tecnología de Fluidra (Group CIO) , presta más atención a los errores que llegan al cliente que a la tasa de automatización. Es una forma concreta de abordar el mismo problema que planteaba Sergio Sánchez Gallego en Telefónica : decidir qué puede hacer el sistema por su cuenta y cuándo hace falta que intervenga una persona.\n\nEn Fluidra, uno de los principales fabricantes de equipos y soluciones para piscinas a nivel mundial , ese trabajo tiene un paso previo: ordenar el dato maestro, es decir, los registros básicos que usan sistemas distintos para identificar lo mismo. Ramírez explica por qué lo han hecho antes de implantar el sistema de gestión empresarial en todas las sociedades del grupo y qué hace falta para conectar los equipos de una piscina con los sistemas de garantía, pedidos y servicio posventa.\n\n[MCPRO] ¿Qué te encontraste al llegar a Fluidra, qué fue lo primero que decidiste cambiar en la forma de trabajar de TI y qué te trajiste de tu etapa en la industria química?\n\n[Xavi Ramírez] Me encontré una compañía con una posición de negocio y de marca muy fuerte, que había crecido muy rápido y en buena parte a base de adquisiciones, algo que en los sistemas se traducía en muchas plataformas locales y en procesos similares resueltos de forma distinta en cada sociedad. Algo natural fruto de la evolución de una compañía en constante crecimiento. Las palancas que dan fuerza y resiliencia a una empresa que factura decenas o centenares de millones de euros no son las mismas que permiten generar ventajas competitivas cuando se facturan 2.000 millones, con presencia global y con la mayor parte de la facturación fuera de Europa. En cada nueva etapa hay que ajustar los procesos y la forma de trabajar, y la tecnología tiene que acompañar ese crecimiento para que sea sostenible y escalable a largo plazo.\n\nComo en cualquier nuevo reto, dediqué las primeras semanas a aprender sobre el negocio y sus procesos, y a entender qué funcionaba bien y dónde había margen de mejora. Se trata de abordarlo con mucha curiosidad y la mente abierta , para absorber el máximo posible sin estereotipos ni filtros del pasado. Con esa visión, puse el foco en priorizar las iniciativas con mayor impacto en el negocio, de forma transparente y alineada con el comité ejecutivo. Para ello ampliamos y estandarizamos la medición de los procesos en toda la organización, y no solo en IT.\n\nDe la industria química traje la disciplina propia de una industria de proceso, donde la continuidad de la operación es sagrada, el dato maestro se trata como un activo y cada proyecto tecnológico tiene que justificarse con un caso económico.\n\n[MCPRO] ¿Cómo se plantea una migración global a SAP S/4HANA, el sistema de gestión empresarial (ERP), en un grupo que ha crecido por adquisiciones? ¿Qué se simplifica primero y qué señales indican que el programa va por buen camino?\n\n[Xavi Ramírez] En una realidad compleja, con diferentes sociedades y muy distintas entre sí, lo primero que hicimos fue clusterizarlas para entender qué tipologías teníamos. Fluidra está integrada verticalmente, así que hay empresas de fabricación, de distribución y comerciales, además de algunas híbridas que combinan varios de estos modelos. Definimos los modelos puros, mapeamos cada empresa contra ellos y, a partir de ahí, construimos un template en el que los procesos comunes, como el dato maestro, las finanzas o las compras, son iguales para todas, mientras que cada tipología incorpora los suyos propios.",
+      "source": "MuyComputerPRO · Gemini",
+      "url": "https://www.muycomputerpro.com/2026/12/26/el-indicador-al-que-mas-atencion-prestamos-es-el-de-los-errores-que-llegan-al-cliente",
+      "q": "¿Qué fenómeno óptico inusual experimentó el Sol en 1831 en algunas partes del mundo?",
+      "opts": [
+        "Se veía azul, morado y verde",
+        "Se multiplicó por tres",
+        "Desapareció por completo durante una semana",
+        "Se vio de color rojo sangre brillante"
+      ],
+      "ans": 0,
+      "exp": "Las partículas liberadas por el volcán en las islas Kuriles alteraron la atmósfera, provocando cielos extraños y un enfriamiento temporal."
+    },
     {
       "id": "ai-1798276756589-ip73h",
       "cat": "Cine & TV",
@@ -1988,6 +2064,20 @@
     "https://www.highcaffeinecontent.com/blog/20261224-end-of-an-era",
     "https://github.com/resarytrew/bookworm",
     "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips",
-    "https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide"
+    "https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide",
+    "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+    "https://www.espinof.com/listas/7-estrenos-imprescindibles-netflix-enero-2027-regreso-carisima-serie-ciencia-ficcion-a-nueva-pelicula-robert-pattinson",
+    "https://www.xatakaciencia.com/energia/estado-campo-geomagnetico-2026-muestra-que-polo-norte-magnetico-se-ha-desplazado-33-km-siberia",
+    "https://www.muycomputerpro.com/2026/12/26/el-indicador-al-que-mas-atencion-prestamos-es-el-de-los-errores-que-llegan-al-cliente",
+    "https://status.blackboard.com/incidents/c35ypdd8l8zq",
+    "https://www.espinof.com/divulgacion/creo-que-no-hay-nada-igual-al-cine-accion-uganda-nigeria-efectos-especiales-paint-espectaculo-encima-todo",
+    "https://www.xatakaciencia.com/materiales/investigadores-andaluces-crean-liquido-a-partir-piel-limones-naranjas-que-supera-eficiencia-refrigerantes-industriales",
+    "https://status.gem.com",
+    "https://www.espinof.com/criticas/he-visto-vengadores-doomsday-realidad-me-he-pasado-pipa-cine-solo-te-hace-falta-ir-cero-expectativas-bolsa-chucherias",
+    "https://www.xatakaciencia.com/astronomia/1831-sol-se-veia-azul-verde-algunos-lugares-hemisferio-norte-se-enfrio-casi-200-anos-despues-cientificos-atribuyeron-enfriamiento-a-volcan-isla-remota-kuriles-rusas",
+    "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your",
+    "https://www.espinof.com/listas/4-mejores-peliculas-nuevas-amazon-prime-video-diciembre-2026-alucinante-aventura-ciencia-ficcion-ultima-gran-pelicula-clint-eastwood",
+    "https://namios.dev",
+    "https://github.com/maxgramser/homeassistant_espscreen"
   ]
 }
