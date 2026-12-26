@@ -1,8 +1,46 @@
 {
-  "updatedAt": "2026-12-26T00:49:07.525Z",
+  "updatedAt": "2026-12-26T09:19:16.589Z",
   "provider": "Gemini",
   "model": "gemini-3.5-flash-lite",
   "items": [
+    {
+      "id": "ai-1798276756589-ip73h",
+      "cat": "Cine & TV",
+      "date": "2026-12-26T06:21:09.000Z",
+      "headline": "La escena favorita de Peter Jackson en 'El señor de los anillos'",
+      "text": "Aunque dirigió toda la trilogía épica ganadora de 17 premios Óscar, Peter Jackson reveló que su escena favorita es en realidad una que no filmó él mismo: la agonía y muerte de Boromir en 'La Comunidad del Anillo', dirigida por el equipo de segunda unidad porque él no tenía tiempo.",
+      "fullText": "Abandonment of safe medical advice by LLMs under patient resistance",
+      "source": "Hacker News · Gemini",
+      "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+      "q": "¿Quién dirigió la emotiva escena de la muerte de Boromir en 'La Comunidad del Anillo', elegida por Peter Jackson como su favorita?",
+      "opts": [
+        "El equipo de segunda unidad",
+        "Guillermo del Toro",
+        "Andy Serkis",
+        "Francis Ford Coppola"
+      ],
+      "ans": 0,
+      "exp": "Peter Jackson confesó que no pudo rodarla por falta de tiempo, por lo que estuvo a cargo de la segunda unidad."
+    },
+    {
+      "id": "ai-1798276756589-8viys",
+      "cat": "Tech",
+      "date": "2026-12-26T09:00:27.000Z",
+      "headline": "Alambres ultrafinos de NbP superan al cobre en chips",
+      "text": "Investigadores han demostrado que los cables ultrafinos de fosfuro de niobio (NbP) pueden superar al tradicional cobre en los microchips, ofreciendo una solución clave para evitar los cuellos de botella en la Ley de Moore a medida que los transistores se vuelven microscópicos.",
+      "fullText": "Convertida en un fenómeno de público ganadora de 17 Oscars , la trilogía de ' El señor de los anillos ' es un espectáculo épico repleto de grandes escenas, por lo que elegir cuál es la mejor de todas depende sobremanera del criterio de cada uno. Evidentemente, la opinión de Peter Jackson tiene especial importancia ya que él fue el director y principal responsable de esas tres películas, sin embargo, el neozelandés ha reconocido que no escribió ni dirigió su escena favorita de la trilogía .\n\n\"Tú la escribiste, deberías rodarla\"\n\nJackson realizó esa confesión en una entrevista para el Late Show de Stephen Colbert, destacando que es un momento clave de ' Las dos torres ' que no sabían muy bien cómo transmitir al público y encima se estaban quedando sin tiempo. Ahí fue cuando llegó al rescate Fran Walsh , esposa en la vida real del director y coautora del guion de la película.\n\n\" Estábamos rodando Las Dos Torres y había que presentar a Gollum\", recordó Jackson. \"Un aspecto clave con Gollum es que la mayoría de la gente sabe que es Sméagol y Gollum, como una división, pero no teníamos una escena en la que realmente entendieses: 'Oh, el tipo son dos personas'. Sabíamos que la necesitábamos, pero no teníamos tiempo para rodarla .\"\n\nPeter Jackson, director, sobre la mejor película de la saga 'El señor de los anillos': \"No puedo ver mis propias películas\"\n\n\"Fran escribió una escena en la que Sam y Frodo están dormidos, así que ellos no son más que bultos en la cama, ni siquiera necesitábamos a Elijah Wood o Sean Astin\", recuerda Jackson. \"No teníamos a nadie para dirigirla, así que le dije a Fran: 'Tú la escribiste, deberías rodarla' . Así que fue por un día, escribió y dirigió una escena que ha acabado siendo muy famosa. Fue algo de última hora porque nos dimos cuenta de que hacía falta para venderle al público la idea de quién es Gollum.\"\n\nLa verdad es que cuesta imaginarse la película de 'Las Dos Torres', o incluso la trilogía, sin esa escena que comenta Peter Jackson ya que resulta esencial para comprender del todo la psicología de Gollum, encarnado por Andy Serkis .\n\nEl actor hizo un gran trabajo dando vida al personaje, con su lucha de personalidades, y la escena encaja muy bien dentro de la película además de funcionar perfectamente de forma aislada. No solo resolvió un gran problema de la producción sino que Fran Walsh realizó un excelente trabajo como guionista y directora , y nunca está de más que tanto Peter Jackson como nosotros le reconozcamos el mérito.",
+      "source": "Espinof · Gemini",
+      "url": "https://www.espinof.com/directores-y-guionistas/preguntaron-a-peter-jackson-cual-su-escena-favorita-trilogia-senor-anillos-eligio-que-no-dirigio-no-teniamos-tiempo-para-rodarla",
+      "q": "¿Qué material alternativo a los cables de cobre ha demostrado un rendimiento superior en hilos ultrafinos para chips de computadoras?",
+      "opts": [
+        "Fosfuro de niobio (NbP)",
+        "Oro puro",
+        "Aluminio reciclado",
+        "Platino líquido"
+      ],
+      "ans": 0,
+      "exp": "El NbP (fosfuro de niobio) destaca por sus propiedades de conductividad a nanoescala, superando al cobre convencional."
+    },
     {
       "id": "ai-1798246147525-8xhmz",
       "cat": "Tech",
@@ -1941,6 +1979,15 @@
     "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1",
     "https://teletext.mb21.co.uk",
     "https://austinhenley.com/blog/challengingprojects.html",
-    "https://thelibre.news/a-proposal-for-a-new-kde-styling-system"
+    "https://thelibre.news/a-proposal-for-a-new-kde-styling-system",
+    "https://www.science.org/doi/10.1126/science.ael6556",
+    "https://www.espinof.com/directores-y-guionistas/preguntaron-a-peter-jackson-cual-su-escena-favorita-trilogia-senor-anillos-eligio-que-no-dirigio-no-teniamos-tiempo-para-rodarla",
+    "https://www.xatakaciencia.com/salud/investigadores-identifican-via-inflamatoria-que-impulsa-progresion-temprana-cancer-pulmon",
+    "https://www.muycomputerpro.com/2026/12/26/inversion-id-empresas-europeas-crece-china-alcanza",
+    "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
+    "https://www.highcaffeinecontent.com/blog/20261224-end-of-an-era",
+    "https://github.com/resarytrew/bookworm",
+    "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips",
+    "https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide"
   ]
 }
