@@ -1,8 +1,84 @@
 {
-  "updatedAt": "2026-12-25T18:12:07.538Z",
+  "updatedAt": "2026-12-26T00:49:07.525Z",
   "provider": "Gemini",
   "model": "gemini-3.5-flash-lite",
   "items": [
+    {
+      "id": "ai-1798246147525-8xhmz",
+      "cat": "Tech",
+      "date": "2026-12-25T18:01:56.000Z",
+      "headline": "150 años de historia del teléfono",
+      "text": "Se conmemora el sesquicentenario de uno de los inventos más revolucionarios de la historia moderna: el teléfono, patentado originalmente en 1876 y que transformó para siempre la comunicación humana.",
+      "fullText": "Freenet 1.0",
+      "source": "Hacker News · Gemini",
+      "url": "https://freenet.org/about/news/freenet-1-0/",
+      "q": "¿En qué año se patentó oficialmente el teléfono por primera vez?",
+      "opts": [
+        "1876",
+        "1850",
+        "1892",
+        "1901"
+      ],
+      "ans": 0,
+      "exp": "Alexander Graham Bell patentó el teléfono en marzo de 1876, marcando el inicio de las telecomunicaciones modernas."
+    },
+    {
+      "id": "ai-1798246147525-4fier",
+      "cat": "Ciencia",
+      "date": "2026-12-25T23:25:29.000Z",
+      "headline": "El giro histórico de la cúpula del telescopio más grande del mundo",
+      "text": "La gigantesca cúpula del telescopio más grande del planeta completó con éxito su primer semigiro, un hito monumental de ingeniería rumbo a su puesta en marcha definitiva.",
+      "fullText": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "source": "TechCrunch AI · Gemini",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "q": "¿Qué hito técnico reciente logró la estructura del telescopio más grande del mundo?",
+      "opts": [
+        "Su primer medio giro de la cúpula",
+        "Soportar un terremoto de magnitud 8",
+        "Instalación del espejo principal de oro",
+        "Transmisión de datos por láser cuántico"
+      ],
+      "ans": 0,
+      "exp": "La enorme estructura de la cúpula realizó con éxito su primer medio giro, demostrando la viabilidad de su movilidad mecánica."
+    },
+    {
+      "id": "ai-1798246147525-4rkt0",
+      "cat": "Cine & TV",
+      "date": "2026-12-25T20:00:26.000Z",
+      "headline": "Robert Downey Jr. y el nuevo concepto del 'rentismo cinematográfico' en Marvel",
+      "text": "El esperado regreso de Robert Downey Jr. al universo Marvel con 'Vengadores: Doomsday' ha sido calificado como un claro ejemplo de 'rentismo cinematográfico' para asegurar el interés del público en la taquilla.",
+      "fullText": "Robert Downey Jr. fue anunciado como gran golpe de impacto para mantener excitante y esperado el siguiente evento crossover de Marvel , que ha llegado finalmente a nuestras salas como ‘ Vengadores: Doomsday ’. Una maniobra que se ha vuelto resumen de la película en sí: agitar al público con la aparición más chocante , sin importar el descalabro lógico que pudiera suponer o que se pudiera ver como algo desesperado ante la falta de una narrativa mejor.\n\nEn los últimos días Downey ha hablado de cómo Kevin Feige le abordó directamente para ser el Doctor Muerte, uno de los grandes villanos históricos de los cómics , pero no es difícil imaginar que tomó la ocasión para reconducir un poco el barco a su favor. Anthony Russo y Joe Russo se incorporaron después, intentando recuperar la banda que logró todos los hits incuestionables, pero también porque su evidente falta de autoría les hacía artesanos apropiados para los planes de otro.\n\nEl retorno también de Chris Evans y de Chris Hemsworth (aunque este último nunca se fue del todo) denotaba una necesidad por recuperar el fervor del pasado ante la falta de convencer con nuevas ideas y personajes. Las incorporaciones al plantel del universo nunca llegaron a convencer, y es algo que termina mostrando el desequilibrio final de ‘Doomsday’, una película orientada hacia los rostros familiares con poco espacio de juego para las siguientes generaciones .\n\nEn 2008, el Universo Marvel arrancó con 'Iron Man'. Robert Downey Jr. odiaba el guion: \"Esto no va a ser una cosa cutre. Vamos a hacerla realmente buena\"\n\nEs un tanto paradójico dado cómo ‘Doomsday’ se construye tanto ante las obligaciones paternofiliares. Es tradición que los superhéroes tengan sus propios traumas con sus padres que deben superar o con los que deben enfrentarse para ser su versión óptima que luego combata por el bien común. Aquí todos los héroes que ya conocemos de las anteriores versiones de Vengadores son padres, y tratan de mantener a sus hijos fuera del peligro intentando ser protectores, aunque en el fondo haciendo de techo de modo que los veteranos tengan más ocasión de brillo .\n\nEsto refleja uno de los grandes problemas de esta película para ser un espectáculo superheroico, y que no pocos han señalado observando cómo no aparecen nunca civiles en riesgo para dar un poco más de perspectiva de lo que hay en juego. En contraste supremo con la primera ‘ Los Vengadores ’, los protagonistas se mueven sólo en escenarios amplios y casi yermos, cuando no directamente apocalípticos. El motivo es que estos ya no luchan por salvar realmente al mundo, lo hacen por salvar a los suyos .\n\nA partir de aquí spoilers de ‘Vengadores: Doomsday’\n\nEs un conservador movimiento que rompe por completo el concepto noble sobre el que se edifica un superhéroe , que hace sacrificios por el bien común. Siendo justos, la propia película reprocha a algunos personajes su incapacidad de hacer esos sacrificios. El único que parece dispuesto a hacerlo, además con el objetivo de poner cierto orden, es el Doctor Muerte. Uno que tiene la cara de Downey Jr. y que hace realmente los sacrificios para ponerse él en el centro del universo.",
+      "source": "Espinof · Gemini",
+      "url": "https://www.espinof.com/estrenos/robert-downey-jr-ha-conseguido-vengadores-doomsday-convertir-a-marvel-nuevo-concepto-rentismo-cinematografico",
+      "q": "¿Con qué película de Marvel regresa Robert Downey Jr., generando el concepto de rentismo cinematográfico?",
+      "opts": [
+        "Vengadores: Doomsday",
+        "Spider-Man: No Way Home",
+        "Deadpool y Wolverine",
+        "Doctor Strange en el multiverso de la locura"
+      ],
+      "ans": 0,
+      "exp": "El fichaje estelar de Robert Downey Jr. para 'Vengadores: Doomsday' busca capitalizar la nostalgia y el impacto taquillero previo."
+    },
+    {
+      "id": "ai-1798246147525-d9i3g",
+      "cat": "Tech",
+      "date": "2026-12-25T18:32:19.000Z",
+      "headline": "Caminata espacial de emergencia en Nochebuena",
+      "text": "Los astronautas a bordo de la Estación Espacial Internacional tuvieron que realizar una caminata espacial imprevista precisamente en plena Nochebuena para reparar daños críticos en la estación.",
+      "fullText": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+      "source": "Hacker News · Gemini",
+      "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+      "q": "¿En qué festividad específica los astronautas de la EEI tuvieron que realizar una caminata espacial de emergencia?",
+      "opts": [
+        "Nochebuena",
+        "Año Nuevo",
+        "Acción de Gracias",
+        "Día de la Independencia"
+      ],
+      "ans": 0,
+      "exp": "La inusual misión de reparación espacial tuvo lugar en plena Nochebuena debido a problemas técnicos imprevistos en la estación."
+    },
     {
       "id": "ai-1798222327538-stj48",
       "cat": "Cine & TV",
@@ -1853,6 +1929,18 @@
     "https://japan.kfc.co.jp/news_release/8208",
     "https://www.espinof.com/cine-clasico/vuelve-a-cines-mejores-peliculas-romanticas-historia-que-tambien-perfecta-para-navidad",
     "https://www.xatakaciencia.com/salud/john-cryan-neurobiologo-tenemos-evidencias-que-cafe-sea-cafeina-descafeinado-transforma-microbiota-mejora-salud-mental-cognitiva",
-    "https://github.com/erikhellman/kiri"
+    "https://github.com/erikhellman/kiri",
+    "https://freenet.org/about/news/freenet-1-0",
+    "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing",
+    "https://www.espinof.com/estrenos/robert-downey-jr-ha-conseguido-vengadores-doomsday-convertir-a-marvel-nuevo-concepto-rentismo-cinematografico",
+    "https://spectrum.ieee.org/ieee-150-years-telephone",
+    "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss",
+    "https://github.com/daedlock/hyperbox",
+    "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2",
+    "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
+    "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1",
+    "https://teletext.mb21.co.uk",
+    "https://austinhenley.com/blog/challengingprojects.html",
+    "https://thelibre.news/a-proposal-for-a-new-kde-styling-system"
   ]
 }
