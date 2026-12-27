@@ -1,8 +1,65 @@
 {
-  "updatedAt": "2026-12-26T21:17:26.393Z",
+  "updatedAt": "2026-12-27T03:50:10.022Z",
   "provider": "Gemini",
-  "model": "gemini-3.5-flash-lite",
+  "model": "gemini-3.5-flash",
   "items": [
+    {
+      "id": "ai-1798343410022-k4tls",
+      "cat": "Ciberseguridad",
+      "date": "2026-12-26T20:01:22.000Z",
+      "headline": "Hackers norcoreanos usan IA para ciberataques a criptomonedas",
+      "text": "Grupos de hackers norcoreanos están utilizando inteligencia artificial combinada con ingeniería social para engañar a empleados de grandes plataformas de criptomonedas, facilitando infiltraciones que han derivado en robos de miles de millones de dólares.",
+      "fullText": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+      "source": "Hacker News · Gemini",
+      "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+      "q": "¿Qué tecnología están utilizando los ciberdelincuentes norcoreanos para potenciar sus ataques de ingeniería social contra exchanges de criptomonedas?",
+      "opts": [
+        "Inteligencia Artificial",
+        "Cómputo cuántico",
+        "Redes satelitales privadas",
+        "Malware impulsado por blockchain"
+      ],
+      "ans": 0,
+      "exp": "Los informes indican que combinan herramientas de IA para personalizar ataques de ingeniería social contra empleados de plataformas como Binance."
+    },
+    {
+      "id": "ai-1798343410022-jp2y3",
+      "cat": "Ciencia",
+      "date": "2026-12-26T21:30:32.000Z",
+      "headline": "El arte y la ciencia del Holzhausen para secar madera",
+      "text": "El Holzhausen es un tradicional método alemán de apilado de leña con forma circular o de colmena. Su geometría crea un flujo de aire constante hacia el centro que seca la madera de manera óptima sin requerir cubiertas adicionales.",
+      "fullText": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+      "source": "TechCrunch AI · Gemini",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "q": "¿Cuál es la característica principal del método de apilamiento de madera conocido como 'Holzhausen'?",
+      "opts": [
+        "Apilar la leña en una estructura circular para optimizar su secado",
+        "Sumergir los troncos en agua salada antes de apilarlos",
+        "Quemar la capa exterior de la madera para protegerla de insectos",
+        "Apilar la leña en torre cilíndrica rodeada de láminas metálicas"
+      ],
+      "ans": 0,
+      "exp": "Su diseño circular concéntrico favorece la ventilación interna y repele el agua de lluvia por la disposición descendente de los troncos exteriores."
+    },
+    {
+      "id": "ai-1798343410022-hu220",
+      "cat": "Tech",
+      "date": "2026-12-26T21:18:28.000Z",
+      "headline": "La automatización pionera del sistema de transporte BART",
+      "text": "El sistema de metro BART del área de San Francisco fue un hito en los años 70 al ser uno de los primeros trenes urbanos de alta velocidad diseñados para ser operados de forma totalmente automatizada por computadora.",
+      "fullText": "Is buffer overflow detection already clean in Qwen3-32B?",
+      "source": "Hacker News · Gemini",
+      "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+      "q": "¿Por qué destacó tecnológicamente el sistema de metro BART desde su inauguración en la década de 1970?",
+      "opts": [
+        "Por ser un sistema pionero en la automatización por computadora del control de trenes",
+        "Por ser el primer metro del mundo en funcionar exclusivamente con energía solar",
+        "Por construir sus túneles completamente suspendidos bajo el agua",
+        "Por utilizar trenes de levitación magnética en vías urbanas"
+      ],
+      "ans": 0,
+      "exp": "BART se concibió desde su origen con un sistema informático centralizado que gestionaba de forma automática la velocidad, paradas y seguridad de las unidades."
+    },
     {
       "id": "ai-1798319846394-h0pnj",
       "cat": "IA",
@@ -2184,6 +2241,13 @@
     "https://roughlyhere.com",
     "https://arxiv.org/abs/1507.05724",
     "https://github.com/bazelbuild/bazel/issues/32824",
-    "https://moonotype.jross.dev"
+    "https://moonotype.jross.dev",
+    "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview",
+    "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
+    "https://www.lesswrong.com/posts/iq55dawx7m2eyp6sz/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+    "https://github.com/carsonboo/2026-schedule-c-csv-categorizer",
+    "https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html",
+    "https://gaissmai.github.io/bart",
+    "https://ratspace.io"
   ]
 }
