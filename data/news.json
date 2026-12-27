@@ -1,8 +1,160 @@
 {
-  "updatedAt": "2026-12-27T12:29:34.586Z",
+  "updatedAt": "2026-12-27T19:22:12.048Z",
   "provider": "Gemini",
   "model": "gemini-3.5-flash-lite",
   "items": [
+    {
+      "id": "ai-1798399332048-ot9jf",
+      "cat": "Tech",
+      "date": "2026-12-27T16:51:00.000Z",
+      "headline": "Algoritmos optimizados para GPUs",
+      "text": "Nació \"JSON Huang\", un algoritmo especializado y altamente optimizado para procesar y analizar archivos JSON directamente utilizando la potencia de cálculo masivo de las unidades de procesamiento gráfico (GPU).",
+      "fullText": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "source": "Hacker News · Gemini",
+      "url": "http://chunkofcoal.com/posts/gpu-json/",
+      "q": "¿Qué tipo de hardware aprovecha principalmente el algoritmo conocido como JSON Huang?",
+      "opts": [
+        "Tarjetas gráficas (GPU)",
+        "Discos de estado sólido (SSD NVMe)",
+        "Memorias RAM DDR5",
+        "Procesadores cuánticos"
+      ],
+      "ans": 0,
+      "exp": "JSON Huang está diseñado específicamente para realizar el análisis (parsing) de datos JSON en GPUs."
+    },
+    {
+      "id": "ai-1798399332048-sxst2",
+      "cat": "Ciberseguridad",
+      "date": "2026-12-27T17:00:00.000Z",
+      "headline": "Ataques cibernéticos asistidos por IA",
+      "text": "La región de Asia-Pacífico ha encendido las alarmas tras registrar un sofisticado ataque al sector de pagos en China impulsado y asistido por inteligencia artificial.",
+      "fullText": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+      "source": "TechCrunch AI · Gemini",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "q": "¿Qué tecnología emergente se detectó asistiendo el ataque al sector de pagos en China?",
+      "opts": [
+        "Inteligencia Artificial",
+        "Computación cuántica",
+        "Redes blockchain descentralizadas",
+        "Nanotecnología de transmisión"
+      ],
+      "ans": 0,
+      "exp": "El incidente destacó por el uso de IA para coordinar brechas de seguridad a gran escala en el sector financiero."
+    },
+    {
+      "id": "ai-1798399332048-grkw2",
+      "cat": "Cine & TV",
+      "date": "2026-12-27T14:50:07.000Z",
+      "headline": "El Voldemort original antes de Ralph Fiennes",
+      "text": "Aunque Ralph Fiennes dejó una huella imborrable como Lord Voldemort en la saga de Harry Potter, el temible mago oscuro fue interpretado inicialmente por otros actores antes de que el estudio decidiera apostar por un rostro de mayor fama internacional.",
+      "fullText": "Todo el mundo se acuerda de la inolvidable versión de Voldemort que ofreció Ralph Fiennes en las películas de Harry Potter, pero lo cierto es que hubo varios actores que interpretaron antes al poderoso mago creado por J.K. Rowling . Por ejemplo, Richard Coulson fue una versión joven del personaje en 'Harry Potter y la cámara secreta ' , pero la primera vez que vimos a Voldemort fue en 'Harry Potter y la piedra filosofal' .\n\nEl actor detrás de Voldemort en 'Harry Potter y la piedra filosofal' fue Richard Bremmer , un actor británico con una larga a carrera a sus espaldas, pero poco conocido por el público. Él fue quien interpretó al personaje durante el flashback donde va a casa de los padres de Harry Potter para acabar con ellos, aunque, siendo justos, ni siquiera se le veía la cara.\n\nTodo buen fan recordará que Voldemort vuelve a aparecer durante los minutos finales de 'Harry Potter y la piedra filosofal', cuando su rostro está oculto bajo el turbante del profesor Quirrell. Entonces se usaron prótesis y CGI para el diseño de Voldemort, optándose además por utilizar la voz de Ian Art , el actor que daba vida a Quirrell, en lugar de la de Bremmer.\n\nHasta el propio Bremmer era consciente de que haber conseguido el papel en 'Harry Potter y la piedra filosofal' no era para nada una garantía de que fuesen a seguir contando con él . De hecho, así mismo lo explica el propio intérprete británico: \" Llevo mucho tiempo en este negocio y, al ser una empresa de Hollywood, no me sorprendió que optaran por alguien más conocido \".\n\n'Harry Potter': todas las películas de la saga ordenadas de peor a mejor\n\nDe hecho, Bremmer no tuvo la más mínima queja sobre la elección de Fiennes: \" Los productores se esforzaron mucho para conseguirme, así que estoy muy orgulloso de haber sido el primero. Pero ahora el papel lo interpreta Ralph Fiennes, un viejo amigo. M e alegra poder cederle el testigo \".\n\nA esto seguro que ayudó que Bremmer sí llegó a rodar alguna que otra escena como Voldemort para 'Harry Potter y la piedra filosofal', pero fueron finalmente eliminadas del montaje final al considerarse demasiado aterradoras. Teniendo en cuenta el tono por el que apostó Chris Columbus para la primera película, resulta imposible echárselo en cara, la verdad.\n\nEn Espinof | He vuelto a ver 'Harry Potter y la piedra filosofal' y la serie de HBO lo tiene muy fácil para ser mejor que la película con Daniel Radcliffe en un aspecto clave",
+      "source": "Espinof · Gemini",
+      "url": "https://www.espinof.com/actores-y-actrices/actor-original-voldemort-peliculas-harry-potter-fue-despedido-sustituido-ralph-fiennes-no-me-sorprendio-que-optaran-alguien-conocido",
+      "q": "¿Qué actor interpretó al icónico villano Lord Voldemort en las películas de Harry Potter junto a Ralph Fiennes?",
+      "opts": [
+        "Richard Bremmer",
+        "Gary Oldman",
+        "Alan Rickman",
+        "Kenneth Branagh"
+      ],
+      "ans": 0,
+      "exp": "Richard Bremmer fue el actor original que interpretó al personaje en las primeras escenas retrospectivas antes de la llegada definitiva de Ralph Fiennes."
+    },
+    {
+      "id": "ai-1798399332048-pyd0l",
+      "cat": "Ciencia",
+      "date": "2026-12-27T17:02:30.000Z",
+      "headline": "El impacto real de caminar en la longevidad",
+      "text": "Según el divulgador de las Zonas Azules, Dan Buettner, caminar de forma constante aporta por sí solo cerca del 90% de toda la actividad física que el cuerpo humano necesita diariamente para envejecer con salud.",
+      "fullText": "Durante años, creíamos que el frenazo de las corrientes del Atlántico podía provocar un enfriamiento brusco en Europa. Un estudio publicado el 9 de diciembre alimenta ese temor con cifras: en la mayor parte del continente, el calentamiento global pesaría más que la pérdida del calor que trae el océano.\n\nLa publicación de la revista Nature , mide hasta dónde puede compensar ese calentamiento un frenazo de la circulación meridional de retorno del Atlántico (AMOC), el sistema de corrientes que lleva agua cálida desde los trópicos hacia el norte y ayuda a templar buena parte de Europa. Lo firman Eduardo Alastrué de Asenjo y Felix Schaumann, vinculados a la Universidad de Hamburgo, el Instituto Max Planck de Meteorología y la Escuela Politécnica Federal de Zúrich.\n\nLa corriente depende de la densidad del agua del mar, condicionada por la temperatura y la salinidad. En el Atlántico Norte, el agua cálida y salada se enfría, gana densidad y se hunde hacia capas profundas, tirando del resto de la circulación. Cuando el calentamiento acelera el deshielo de Groenlandia, entra más agua dulce, que resta salinidad y densidad, dificulta ese hundimiento y debilita la AMOC. Cómo avanza el agua cálida hacia esos glaciares es algo que ayudaron a medir, entre 2017 y 2019, unos narvales con sensores en el lomo .\n\nNunca olvidaré lo que hicisteis el último verano: España producirá 38.534 millones menos en 2030 solo por el verano de 2026\n\nLos autores utilizaron el modelo climático MPI-ESM1.2-LR del Instituto Max Planck para ejecutar 72 simulaciones entre 2015 y 2100. Combinaron tres trayectorias de emisiones, de bajas a altas, con distintos aportes de agua dulce en el entorno de Groenlandia. Ese aporte sirve como un regulador para representar distintos grados de frenazo, sin pretender predecir el deshielo real. Al comparar las simulaciones con y sin agua dulce adicional, el equipo aisló el efecto de la AMOC sobre las temperaturas europeas. Cada 10% adicional de debilitamiento resta alrededor de 0,23 °C a la temperatura media en tierra en Europa, un ritmo que se mantiene tanto si las emisiones son bajas como si son altas.\n\nEse frío no basta para llevar a la mayor parte de Europa por debajo de los niveles preindustriales, que el trabajo fija en el promedio de 1850-1899. En gran parte del continente, un enfriamiento neto , es decir, acabar con menos temperatura que entonces, solo se daría con emisiones bajas y un debilitamiento muy marcado de la circulación.\n\nLa exposición cambia mucho con la geografía. Irlanda, Gran Bretaña e Islandia , junto con las costas atlánticas de Europa occidental, son las zonas más sensibles por el peso directo del océano en su clima. Irlanda podría registrar ese enfriamiento neto con un frenazo moderado, de entre el 35% y el 50%. En Europa central y oriental, Alemania incluida, haría falta uno extremo, muy superior a lo que proyectan hoy los modelos climáticos. ¿Y cuánto cabe esperar que se frene? Otro trabajo, del pasado mes de abril, calculó que la corriente podría perder en torno a un 51% de fuerza antes de que acabe el siglo en un escenario intermedio de emisiones.\n\nEl Pentágono tiene un problema: depende tanto de SpaceX que sus rivales no dan abasto para lanzar sus satélites",
+      "source": "Xataka Ciencia · Gemini",
+      "url": "https://www.xatakaciencia.com/clima/que-corriente-debil-atlantico-no-alcanzaria-para-revertir-calentamiento-mayor-parte-europa",
+      "q": "Según Dan Buettner, experto en longevidad, ¿qué porcentaje de la actividad física diaria necesaria aporta simplemente caminar?",
+      "opts": [
+        "Aproximadamente el 90%",
+        "Cerca del 50%",
+        "Menos del 20%",
+        "Exactamente el 100%"
+      ],
+      "ans": 0,
+      "exp": "Buettner señala que no hace falta entrenamientos extremos, ya que caminar cubre la gran mayoría de las necesidades de movimiento."
+    },
+    {
+      "id": "ai-1798399332048-b6n82",
+      "cat": "Tech",
+      "date": "2026-12-27T15:02:38.000Z",
+      "headline": "El apetito voraz de Nvidia por la tecnología EUV",
+      "text": "Los chips de inteligencia artificial de Nvidia pasaron de consumir solo el 1% de la capacidad mundial de litografía ultravioleta extrema (EUV) en 2023 a acaparar entre un 6% y un 9% de la producción global.",
+      "fullText": "Pulling Up the Ladder, Locking Down the Future",
+      "source": "Hacker News · Gemini",
+      "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+      "q": "¿Qué porcentaje de la capacidad mundial de litografía EUV consumen actualmente los chips de IA de Nvidia?",
+      "opts": [
+        "Entre un 6% y un 9%",
+        "Menos del 1%",
+        "Exactamente el 25%",
+        "Más del 50%"
+      ],
+      "ans": 0,
+      "exp": "El rápido crecimiento de la demanda de IA ha elevado drásticamente el uso de maquinaria EUV por parte de Nvidia."
+    },
+    {
+      "id": "ai-1798399332048-lc563",
+      "cat": "Tech",
+      "date": "2026-12-27T14:00:28.000Z",
+      "headline": "Software nostálgico que cabe en un disquete",
+      "text": "Existen catálogos web como Tinyapps.org que recopilan celosamente aplicaciones funcionales y programas completos para Windows y Mac diseñados para ocupar menos de 1.44 MB, el tamaño clásico de un disquete.",
+      "fullText": "Dan Buettner, el divulgador estadounidense que popularizó las llamadas Zonas Azules , lleva años discutiendo que para envejecer bien haya que levantar hierro o correr triatlones. En 2023 lo resumió en una comparación muy citada: \"Caminar da cerca del 90% de la actividad física de entrenar para un maratón\". Las Zonas Azules son enclaves como Cerdeña (Italia), Okinawa (Japón) o Nicoya (Costa Rica) donde superar los cien años con autonomía resulta más habitual. Sus habitantes no acuden al gimnasio: amasan pan a mano, cultivan sus huertos, lavan la ropa sin máquinas y suben cuestas y escaleras de piedra. Ese movimiento constante y de baja intensidad se reparte durante toda la jornada.\n\nLa fiabilidad de las edades en esas regiones se ha discutido, con críticas que apuntan a errores en los registros y a fraudes. Steven Austad y Giovanni Pes, este último uno de los descubridores de la zona de Cerdeña, publicaron en diciembre de 2025 una defensa de esos datos . Dan por validadas las cuatro zonas originales, aunque admiten que la de Okinawa se ha ido perdiendo. Buettner también sostiene que, si eres sedentario y empiezas a andar 20 minutos al día, \"puedes añadir tres años a tu esperanza de vida\", sin coste ni receta. Importa además el paso, porque en las personas mayores la velocidad al caminar sirve como indicador de salud.\n\nLas Blue Zones bajo la lupa: ¿La alimentación vegetal es el secreto de la longevidad?\n\nUn seguimiento del Harvard Aging Brain Study , publicado en 'Nature Medicine' en 2025, observó durante una media de 9,3 años a 296 personas de 50 a 90 años sin problemas cognitivos al empezar. Entre quienes ya acumulaban amiloide, una de las proteínas del alzhéimer, andar entre 3.000 y 5.000 pasos diarios se asoció con un retraso medio de unos tres años en el deterioro. Con 5.000 a 7.500 pasos, rondó los siete. El vínculo pasaba sobre todo por una acumulación más lenta de tau, la otra proteína característica, y al tratarse de un estudio observacional no prueba que los pasos sean la causa.\n\nAun así, andar no lo resuelve todo. La Organización Mundial de la Salud (OMS) pide a los adultos al menos 150 minutos semanales de actividad moderada y recuerda que fortalecer los músculos beneficia a todos. Veinte minutos diarios a buen paso suman 140 a la semana, algo por debajo de esa marca, y la fuerza queda aparte. Para variar esa base, encajan actividades moderadas que combinan coordinación y trato social, como el ciclismo, el golf o deportes de raqueta como el tenis y el pickleball. En las Zonas Azules, el ejercicio va unido a los vínculos afectivos y al sentido de propósito, dos apoyos frente al aislamiento tras la jubilación. Buettner describe así a sus habitantes: \"Conocen a sus abuelos. Bailan en las fiestas del pueblo. Caminan por la naturaleza\".\n\nNi 10.000 pasos diarios ni matarse en el gimnasio: el \"punto dulce\" del ejercicio según la ciencia son los 30 minutos\n\nDonde el panorama se ha movido es en la genética. Buettner defiende que los genes deciden solo un 20% de la longevidad , una cifra basada en estudios con gemelos daneses. En enero de 2026, un trabajo del Instituto Weizmann publicado en 'Science' elevó ese peso a cerca del 50% al apartar las muertes por causas externas, como accidentes o infecciones. Los hábitos y el entorno siguen contando en la otra mitad, junto con el azar.\n\nFoto | Emma Simpson vía Unsplash",
+      "source": "Xataka Ciencia · Gemini",
+      "url": "https://www.xatakaciencia.com/salud/dan-buettner-experto-longevidad-caminar-te-da-90-actividad-fisica-que-necesitas-dia",
+      "q": "¿Cuál es el límite de tamaño clásico que define al software recopilado en colecciones como Tinyapps?",
+      "opts": [
+        "Menos de 1.44 MB",
+        "Menos de 700 MB",
+        "Exactamente 4.7 GB",
+        "Menos de 100 KB"
+      ],
+      "ans": 0,
+      "exp": "1.44 MB era la capacidad estándar de los icónicos disquetes de 3.5 pulgadas."
+    },
+    {
+      "id": "ai-1798399332048-bhj0r",
+      "cat": "Tech",
+      "date": "2026-12-27T13:29:24.000Z",
+      "headline": "Streaming de escritorio en un disquete",
+      "text": "Herramientas experimentales como Tailremote demuestran la ingeniería moderna al empaquetar un sistema completo de transmisión de escritorio remoto basado en WebRTC que cabe por completo dentro de un disquete tradicional.",
+      "fullText": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "source": "Hacker News · Gemini",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "q": "¿Qué tecnología web utiliza Tailremote para permitir la transmisión de escritorio en tiempo real?",
+      "opts": [
+        "WebRTC",
+        "Bluetooth 5.0",
+        "FTP pasivo",
+        "Telnet clásico"
+      ],
+      "ans": 0,
+      "exp": "WebRTC permite comunicaciones en tiempo real directamente desde el navegador de forma muy eficiente."
+    },
+    {
+      "id": "ai-1798399332048-auybr",
+      "cat": "Tech",
+      "date": "2026-12-27T13:45:12.000Z",
+      "headline": "La peculiar informática de Corea del Norte",
+      "text": "El ecosistema de software utilizado por los trabajadores informáticos norcoreanos, bautizado popularmente como 'Jucheware', revela soluciones cotidianas adaptadas y desarrolladas bajo estrictos contextos de aislamiento tecnológico.",
+      "fullText": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+      "source": "Hacker News · Gemini",
+      "url": "https://tinyapps.org/",
+      "q": "¿Cómo se le denomina coloquialmente al software cotidiano utilizado por los informáticos en Corea del Norte?",
+      "opts": [
+        "Jucheware",
+        "PyongyangOS",
+        "RedStar App",
+        "KoryoSoft"
+      ],
+      "ans": 0,
+      "exp": "El término combina la ideología oficial norcoreana (Juche) con el sufijo informático 'ware'."
+    },
     {
       "id": "ai-1798374574586-cyuvu",
       "cat": "IA",
@@ -2319,6 +2471,19 @@
     "https://www.nippon.com/en/articles/-/58275",
     "https://www.saasmag.com/you-cant-force-people-to-fix-things-colin-percival-tarsnap",
     "https://dither-lang.netlify.app",
-    "https://www.youtube.com/watch"
+    "https://www.youtube.com/watch",
+    "http://chunkofcoal.com/posts/gpu-json",
+    "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert",
+    "https://www.espinof.com/actores-y-actrices/actor-original-voldemort-peliculas-harry-potter-fue-despedido-sustituido-ralph-fiennes-no-me-sorprendio-que-optaran-alguien-conocido",
+    "https://www.xatakaciencia.com/clima/que-corriente-debil-atlantico-no-alcanzaria-para-revertir-calentamiento-mayor-parte-europa",
+    "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future",
+    "https://www.xatakaciencia.com/salud/dan-buettner-experto-longevidad-caminar-te-da-90-actividad-fisica-que-necesitas-dia",
+    "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+    "https://tinyapps.org",
+    "https://events.ccc.de/congress/2026/infos/startpage.html",
+    "https://hexrat.cc/pages/blog/2026_12_23",
+    "https://github.com/lewisorton/tailremote",
+    "https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country",
+    "https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers"
   ]
 }
