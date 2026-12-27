@@ -1,8 +1,65 @@
 {
-  "updatedAt": "2026-12-27T03:50:10.022Z",
+  "updatedAt": "2026-12-27T12:29:34.586Z",
   "provider": "Gemini",
-  "model": "gemini-3.5-flash",
+  "model": "gemini-3.5-flash-lite",
   "items": [
+    {
+      "id": "ai-1798374574586-cyuvu",
+      "cat": "IA",
+      "date": "2026-12-27T11:10:56.000Z",
+      "headline": "'Gyurareru', la palabra del año en Japón sobre la IA",
+      "text": "En Japón, la palabra del año seleccionada ha sido 'gyurareru', un término que describe la angustia o el fenómeno de perder el empleo debido al avance de la inteligencia artificial.",
+      "fullText": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
+      "source": "Hacker News · Gemini",
+      "url": "https://eprint.iacr.org/2026/3595",
+      "q": "¿Qué significa 'gyurareru', la palabra del año en Japón?",
+      "opts": [
+        "Perder el empleo debido a la IA",
+        "Un nuevo modelo de lenguaje",
+        "Un sistema operativo cuántico",
+        "Una técnica de ciberseguridad"
+      ],
+      "ans": 0,
+      "exp": "'Gyurareru' refleja la preocupación social ante la automatización laboral impulsada por la IA."
+    },
+    {
+      "id": "ai-1798374574586-5mp8m",
+      "cat": "Ciencia",
+      "date": "2026-12-27T10:00:26.000Z",
+      "headline": "Árboles de Navidad para frenar la erosión costera",
+      "text": "En Luisiana (EE. UU.), miles de árboles de Navidad naturales son arrojados al océano tras las fiestas desde hace 30 años para restaurar las marismas y proteger la costa del avance del mar.",
+      "fullText": "Jamie Dornan ha hablado abiertamente de una de las experiencias personales que más han marcado su vida adulta: la dismorfia corporal. El actor, conocido mundialmente por interpretar a Christian Grey en la saga ' Cincuenta sombras de Grey ', ha reconocido que pasó más de dos décadas manteniendo una relación complicada con su aspecto físico.\n\nUnas inseguridades que, según ha explicado, comenzaron durante su adolescencia y se intensificaron cuando empezó a trabajar como modelo, una profesión en la que la apariencia ocupa un lugar central.\n\nSin embargo, algo parece haber cambiado en los últimos meses. Durante una conversación en el podcast ' Happy Place ', presentado por Fearne Cotton, Dornan contó que ha conseguido distanciarse de algunas de esas preocupaciones y que, al cumplir los cuarenta, ha empezado a conceder mucha menos importancia a lo que los demás puedan pensar de él.\n\nEl actor situó el origen de sus inseguridades en sus años jugando al rugby . Aunque era un deporte que le apasionaba, sentía que estaba en desventaja física frente a muchos de sus compañeros, que eran más grandes y rápidos. Algunos de ellos llegaron incluso a representar a Irlanda, algo que alimentaba todavía más las comparaciones.\n\n\"Siempre he sido el más pequeño jugando al rugby y he tenido que luchar mucho por ello\".\n\nEl precioso gesto de Ian McKellen con Jamie Dornan en 'El señor de los anillos: La caza de Gollum': \"Uno de los mejores momentos que voy a vivir en mi carrera\"\n\nEl propio actor describió aquella combinación de factores como una \"tormenta perfecta\" . Unas sensaciones que no se quedaron atrás al terminar su adolescencia, sino que lo acompañaron durante buena parte de su vida adulta. A principios de sus veinte años comenzó a trabajar como modelo y se encontró en una industria en la que el físico estaba constantemente bajo escrutinio.\n\nEn retrospectiva, Dornan reconoció que algunas de aquellas experiencias fueron \"sumamente incómodas\" y que llegó a vivir situaciones que considera incorrectas.",
+      "source": "Espinof · Gemini",
+      "url": "https://www.espinof.com/actores-y-actrices/jamie-dornan-habla-abiertamente-su-lucha-dismorfia-corporal-ahora-me-doy-cuenta-que-no-importa",
+      "q": "¿Qué fin medioambiental se le da a los árboles de Navidad usados en Luisiana?",
+      "opts": [
+        "Recuperar y proteger la costa del avance del mar",
+        "Servir de abono para parques públicos",
+        "Generar energía eléctrica para la ciudad",
+        "Purificar el agua potable"
+      ],
+      "ans": 0,
+      "exp": "Los árboles actúan como barreras naturales que retienen la arena y mitigan la erosión costera."
+    },
+    {
+      "id": "ai-1798374574586-5pl3s",
+      "cat": "Ciberseguridad",
+      "date": "2026-12-27T11:00:32.000Z",
+      "headline": "Microsoft y la urgencia de la criptografía poscuántica",
+      "text": "Microsoft ha decidido adelantar a finales de 2027 su transición hacia la criptografía poscuántica para proteger sus sistemas críticos frente a la inminente llegada de los ordenadores cuánticos.",
+      "fullText": "Cuando terminan las fiestas navideñas, miles de árboles naturales salen de las casas de Nueva Orleans con un destino poco habitual: en lugar de acabar en un vertedero, viajan hasta las marismas de la costa de Luisiana, en Estados Unidos. ¿A qué se debe esto? Pues a que vecinos, autoridades ambientales y la Guardia Nacional colaboran para frenar la erosión y formar nuevos terrenos pantanosos .\n\nLa ciudad calculaba en diciembre de 2025 que estos árboles habían reconstruido una superficie de marisma equivalente a casi 200 campos de fútbol americano , unas 100 hectáreas. En marzo de ese año había dado una cifra mayor, de unos 330 campos, y ninguna de las dos mide toda la costa. En la campaña de la que informó aquel mes se recogieron cerca de 9.000 árboles , frente a los 8.000 de 2023.\n\nAlabama lleva 40 años enterrando árboles de Navidad sobre sus playas. El resultado ha sido un éxito: nuevas dunas contra los huracanes\n\nEl programa municipal suma más de 25 años, con la participación de la Federación Nacional de Vida Silvestre, el Servicio de Pesca y Vida Silvestre de Estados Unidos y la Guardia Nacional de Luisiana. Los árboles se agrupan en lotes y viajan en helicóptero hasta sectores elegidos del Refugio Nacional de Vida Silvestre Bayou Sauvage, donde equipos en embarcaciones los acomodan . Los lotes quedan dentro de la propia marisma, donde hacen de barrera.\n\nLa idea, eso sí, es más antigua. La Universidad Loyola de Nueva Orleans sitúa su origen en un proyecto del científico John Day, de la Universidad Estatal de Luisiana, inspirado en otro de los Países Bajos. A finales de los años ochenta se levantaron vallas con árboles usados en los humedales de La Branche, en la parroquia (el equivalente a un condado) de St. Charles. En las Navidades de 1988 ya se reunieron casi 7.000.\n\nRegalos por menos de 50 euros con los que sacar una sonrisa al cocinillas de la casa estas navidades\n\nLas ramas frenan localmente el agua y retienen partículas de suelo . Un estudio de 1997 publicado en 'Ecological Engineering', con Day entre sus autores, midió el efecto de vallas de este tipo en dos marismas de Luisiana. La energía del oleaje junto al fondo bajó un 50% y, al abrigo de los árboles, el terreno llegó a subir hasta 3,3 centímetros al año, en función de la profundidad inicial.\n\nCon la vegetación, el balance fue más desigual. A los tres años solo había rebrotado en parte de uno de los enclaves, con plantas sumergidas y emergentes, y otros puntos de medición seguían sin colonizar. Son resultados de aquellas vallas, y no una medición de lo que ocurre en Bayou Sauvage. El desenlace depende también de cuánto se hunda el terreno. En 2008, el Servicio Geológico de Estados Unidos (USGS) informó de que el hundimiento en la llanura del delta del Misisipi parecía haberse frenado considerablemente desde los años noventa, una buena noticia para que las marismas nuevas aguanten más tiempo sobre el agua.",
+      "source": "Xataka Ciencia · Gemini",
+      "url": "https://www.xatakaciencia.com/biologia/lanzaron-miles-arboles-navidad-oceano-30-anos-despues-consiguieron-recuperar-costa-avance-mar",
+      "q": "¿Para qué año ha adelantado Microsoft su paso a la criptografía poscuántica?",
+      "opts": [
+        "2027",
+        "2030",
+        "2025",
+        "2035"
+      ],
+      "ans": 0,
+      "exp": "La compañía busca anticiparse a la potencia de cálculo de los futuros ordenadores cuánticos para asegurar sus servicios."
+    },
     {
       "id": "ai-1798343410022-k4tls",
       "cat": "Ciberseguridad",
@@ -2248,6 +2305,20 @@
     "https://github.com/carsonboo/2026-schedule-c-csv-categorizer",
     "https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html",
     "https://gaissmai.github.io/bart",
-    "https://ratspace.io"
+    "https://ratspace.io",
+    "https://eprint.iacr.org/2026/3595",
+    "https://www.espinof.com/actores-y-actrices/jamie-dornan-habla-abiertamente-su-lucha-dismorfia-corporal-ahora-me-doy-cuenta-que-no-importa",
+    "https://www.xatakaciencia.com/biologia/lanzaron-miles-arboles-navidad-oceano-30-anos-despues-consiguieron-recuperar-costa-avance-mar",
+    "https://www.muycomputerpro.com/2026/12/27/microsoft-adelanta-finales-2027-paso-criptografia-poscuantica",
+    "https://asahilinux.org/2026/12/progress-report-7-4",
+    "https://www.espinof.com/estrenos/vengadores-doomsday-sacrilegio-que-le-hace-flaco-favor-a-mejores-series-marvel-creo-que-se-han-cargado-despedida-que-era-perfecta",
+    "https://www.xatakaciencia.com/clima/jose-antonio-maldonado-meteorologo-a-mitad-semana-que-viene-probable-que-cambie-situacion-estabilidad-que-tenemos-paso-a-mayor-inestabilidad-veremos-se-mantiene-cara-a-navidad",
+    "https://jbkempf.com/blog/2026/dav1d-1.6.0",
+    "https://sylvestre.dev/blog/human-mouse-movement",
+    "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
+    "https://www.nippon.com/en/articles/-/58275",
+    "https://www.saasmag.com/you-cant-force-people-to-fix-things-colin-percival-tarsnap",
+    "https://dither-lang.netlify.app",
+    "https://www.youtube.com/watch"
   ]
 }
