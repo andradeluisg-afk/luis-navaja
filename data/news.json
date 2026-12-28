@@ -1,8 +1,27 @@
 {
-  "updatedAt": "2026-12-27T19:22:12.048Z",
+  "updatedAt": "2026-12-28T00:29:19.070Z",
   "provider": "Gemini",
   "model": "gemini-3.5-flash-lite",
   "items": [
+    {
+      "id": "ai-1798417759070-rq77q",
+      "cat": "Ciencia",
+      "date": "2026-12-25T02:05:02.000Z",
+      "headline": "Prueba de heces de alta precisión",
+      "text": "Un nuevo análisis de heces no invasivo ha demostrado una efectividad del 90% en la detección temprana de casos de cáncer colorrectal, facilitando diagnósticos oportunos.",
+      "fullText": "Everything I know about arithmetic tensor geometry",
+      "source": "Hacker News · Gemini",
+      "url": "http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html",
+      "q": "¿Qué porcentaje de casos de cáncer colorrectal puede detectar una nueva prueba de heces avanzada?",
+      "opts": [
+        "90%",
+        "50%",
+        "75%",
+        "99%"
+      ],
+      "ans": 0,
+      "exp": "La nueva prueba ha demostrado una alta eficacia del 90% en la detección de esta enfermedad."
+    },
     {
       "id": "ai-1798399332048-ot9jf",
       "cat": "Tech",
@@ -2484,6 +2503,15 @@
     "https://hexrat.cc/pages/blog/2026_12_23",
     "https://github.com/lewisorton/tailremote",
     "https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country",
-    "https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers"
+    "https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers",
+    "http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html",
+    "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable",
+    "https://beyondtheveg.co.uk/mass",
+    "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
+    "https://hackerdude.tech/vault/anubis",
+    "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+    "https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4",
+    "https://blog.spencersalazar.com/archive/frequency-modulation-synthesis",
+    "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de"
   ]
 }
