@@ -1,8 +1,27 @@
 {
-  "updatedAt": "2026-12-28T10:44:00.446Z",
+  "updatedAt": "2026-12-28T21:53:38.742Z",
   "provider": "Gemini",
   "model": "gemini-3.5-flash-lite",
   "items": [
+    {
+      "id": "ai-1798494818742-nwer9",
+      "cat": "Cine & TV",
+      "date": "2026-12-28T20:36:07.000Z",
+      "headline": "Robert Pattinson y su papel extremo en Dune: Parte Tres",
+      "text": "Robert Pattinson se une al elenco de 'Dune: Parte Tres' para interpretar a Scytale, un personaje capaz de modificar totalmente su apariencia física imitando a otros individuos.",
+      "fullText": "Time to DeClaude",
+      "source": "Hacker News · Gemini",
+      "url": "https://de-claude.net/",
+      "q": "¿Qué personaje interpreta Robert Pattinson en 'Dune: Parte Tres'?",
+      "opts": [
+        "Scytale",
+        "Stilgar",
+        "Feyd-Rautha",
+        "Piter De Vries"
+      ],
+      "ans": 0,
+      "exp": "En la saga de Dune, Scytale pertenece a los Bene Tleilax y destaca por su habilidad de cambiar de forma."
+    },
     {
       "id": "ai-1798454640446-o5cqx",
       "cat": "Tech",
@@ -2583,6 +2602,20 @@
     "https://alexandershov.github.io/playing-chess-with-astra-and-fable",
     "https://www.espinof.com/directores-y-guionistas/alberto-conejero-guionista-bola-negra-javis-me-dijeron-tu-escribe-como-no-fuera-a-existir-rodaje",
     "https://www.muycomputerpro.com/2026/12/28/ciberseguridad-en-2027-la-ia-seguira-reescribiendo-las-reglas",
-    "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military"
+    "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
+    "https://de-claude.net",
+    "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots",
+    "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+    "https://www.espinof.com/actores-y-actrices/que-tiene-que-ver-robert-pattinson-cerdo-dune-3-secreto-sus-transformaciones",
+    "https://www.xatakaciencia.com/medio-ambiente/hace-35-anos-cientificos-recolectan-agua-canal-mancha-descubren-cambio-invisible",
+    "https://www.muycomputerpro.com/2026/12/28/el-computo-de-ia-en-la-nube-necesitara-licencia",
+    "https://lwn.net/ml/all/ay2sbs7ha4yy04_x@devuan",
+    "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027",
+    "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+    "https://www.espinof.com/actores-y-actrices/aaron-taylor-johnson-su-durisima-preparacion-fisica-mental-para-licantropo-queria-parecer-enfermo-sentirme-vacio-dentro",
+    "https://www.xatakaciencia.com/biologia/sirve-pelo-tu-perro-tu-gato-huerto-3-usos-para-plantas",
+    "https://www.muycomputerpro.com/2026/12/28/grupo-oesia-queda-proveedor-redes-alta-disponibilidad-soc-e",
+    "https://github.com/layoutxml/umber-finch-check",
+    "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026"
   ]
 }
