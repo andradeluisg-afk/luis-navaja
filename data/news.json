@@ -1,8 +1,65 @@
 {
-  "updatedAt": "2026-12-28T00:29:19.070Z",
+  "updatedAt": "2026-12-28T10:44:00.446Z",
   "provider": "Gemini",
   "model": "gemini-3.5-flash-lite",
   "items": [
+    {
+      "id": "ai-1798454640446-o5cqx",
+      "cat": "Tech",
+      "date": "2026-12-28T02:59:06.000Z",
+      "headline": "Chips M4 Max en Linux",
+      "text": "Algunas configuraciones con el chip M4 Max ejecutando Linux consiguen exprimir la eficiencia energética hasta alcanzar hasta 2,8 veces más de duración de batería frente a otras plataformas comparables.",
+      "fullText": "Writing Leads to Thinking",
+      "source": "Hacker News · Gemini",
+      "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
+      "q": "¿Qué mejora de eficiencia en la batería se ha registrado al ejecutar Linux en chips M4 Max?",
+      "opts": [
+        "Hasta 2,8 veces más",
+        "Hasta 5 veces más",
+        "Un 50% más",
+        "Exactamente el doble"
+      ],
+      "ans": 0,
+      "exp": "Los procesadores de Apple demuestran una gran optimización de energía incluso en entornos de código abierto como Linux."
+    },
+    {
+      "id": "ai-1798454640446-rm7k8",
+      "cat": "Ciberseguridad",
+      "date": "2026-12-28T10:10:29.000Z",
+      "headline": "Crecimiento extremo en ciberataques",
+      "text": "Cloudflare confirmó un vertiginoso aumento del 3.000% en las llamadas de emergencia a su equipo de respuesta ante ciberataques en un periodo inferior a un mes.",
+      "fullText": "La relación entre Kate Hudson y Kurt Russell va mucho más allá de la que mantienen dos actores que han compartido profesión durante décadas. Aunque no existe ningún vínculo biológico entre ellos, Russell ha sido una de las figuras fundamentales en la vida de la intérprete desde que comenzó su relación con Goldie Hawn, su madre, en los años ochenta.\n\nUna figura fundamental en su vida\n\nKate Hudson nació el 19 de abril de 1979, fruto de la relación entre la actriz ganadora del Óscar Goldie Hawn y el músico y actor Bill Hudson . Sus padres se separaron poco después de su nacimiento y se divorciaron oficialmente en 1982, por lo que Kate creció junto a su hermano mayor, Oliver, y su madre. Fue durante el rodaje de 'Swing Shift' cuando Hawn conoció a Kurt Russell, con quien comenzó una relación en 1983 que continúa hasta hoy.\n\n\"La gente puede llamarlo como quiera, pero no va a cambiarlo\". Kate Hudson cree que el nepotismo en Hollywood no es tan grave y lo compara con la industria del modelaje\n\nAunque nunca llegaron a casarse, forman una de las parejas más duraderas de Hollywood y han trabajado juntos en varias ocasiones, como en la comedia 'Un mar de líos' y las dos entregas de 'Crónicas de Navidad'.\n\nA pesar de que Russell llevaba décadas formando parte de su familia, Kate Hudson no compartió pantalla con él hasta ' Deepwater Horizon ', la película de catástrofes dirigida por Peter Ber g y estrenada en 2016. Durante la presentación del largometraje en el Festival Internacional de Cine de Toronto, la actriz habló con especial cariño de su padrastro y explicó hasta qué punto había influido en su vida.\n\nCuando se le preguntó por la importancia que Russell había tenido en su carrera como actriz, Hudson prefirió centrarse en el papel que había desempeñado en su historia personal. Según recogió Times of Malta , respondió:\n\n\"Creo que se trata más bien de lo importante que ha sido para mí. Él me crió. Soy quien soy gracias a él y, por supuesto, a mi madre. Hay ciertos aspectos de mí, sobre todo a medida que envejezco, que veo y pienso: Ese es mi padre. Así que es increíblemente importante\".",
+      "source": "Espinof · Gemini",
+      "url": "https://www.espinof.com/actores-y-actrices/kate-hudson-47-su-padrastro-kurt-russell-me-crio-soy-quien-soy-gracias-a-a-mi-madre",
+      "q": "¿Qué porcentaje de aumento experimentaron las llamadas a los equipos de respuesta a ciberataques de Cloudflare en menos de un mes?",
+      "opts": [
+        "Un 3.000%",
+        "Un 300%",
+        "Un 15.000%",
+        "Un 30%"
+      ],
+      "ans": 0,
+      "exp": "Este incremento masivo refleja la creciente agresividad y automatización de las amenazas en la red a finales de año."
+    },
+    {
+      "id": "ai-1798454640446-dfit7",
+      "cat": "Cine & TV",
+      "date": "2026-12-28T08:00:28.000Z",
+      "headline": "Opinión de J.K. Rowling sobre la nueva serie de HBO",
+      "text": "J.K. Rowling aseguró que su familia le otorgó una calificación perfecta de 10 a la próxima y ambiciosa adaptación en formato de serie de Harry Potter producida por HBO.",
+      "fullText": "Cuando un adolescente llega a consulta por un problema ligado a las pantallas, el cuadro clínico suele ser más amplio que una única conducta repetitiva: el móvil y la consola forman parte de la rutina de muchos jóvenes, y por eso es difícil darse cuenta de que algo va mal. Así lo muestra una investigación del Instituto de Psiquiatría y Salud Mental del Hospital General Universitario Gregorio Marañón, hecha con la Fundación de Patología Dual, según recoge la nota de la Comunidad de Madrid .\n\nEl equipo estudió a 305 pacientes de entre 12 y 17 años atendidos en el Centro de Adicciones Comportamentales (AdCom) del hospital, y casi la mitad presenta dos o más adicciones comportamentales, a menudo junto a otros trastornos de salud mental como el trastorno por déficit de atención e hiperactividad (TDAH) o la adicción a sustancias.\n\nEntre los pacientes analizados, los problemas más frecuentes corresponden a los videojuegos (66,23%) y las redes sociales (47,21%), por delante de las apuestas online (17,70%), mientras que no se registraron casos ligados a apuestas presenciales en la muestra. Las cifras suman más del 100% porque un mismo menor puede acumular varias.\n\nLa ciencia del \"doomscrolling\": cómo la tecnología hackeó a la psicología para que no podamos soltar el móvil\n\n\"Lo que vemos es que quienes acuden en busca de ayuda son pacientes complejos, en los que lo habitual no es un problema aislado, sino varias manifestaciones psicopatológicas coexistiendo\", explica Francisco Ferre, jefe del Servicio de Psiquiatría del hospital y miembro de la junta directiva de la Sociedad Española de Patología Dual (SEPD). La cifra de casi la mitad tiene un alcance limitado. Se refiere a menores que ya habían llegado a un centro especializado, de modo que no dice cuántos adolescentes españoles acumulan varias adicciones.\n\nEl trabajo, liderado por Francisco Ferre y el psiquiatra infantil Ignacio Civeira, distingue tres perfiles clínicos según el tipo de conducta digital desarrollada. Quienes presentan adicción a los videojuegos muestran mayor impulsividad y más rasgos asociados al TDAH; los adolescentes con adicción a las redes sociales reflejan mayor vulnerabilidad emocional y un mayor consumo de sustancias, y en quienes tienen problemas con las apuestas online predominan las dificultades conductuales y sociales.\n\nLas tres conductas no tienen el mismo respaldo en los manuales. La Clasificación Internacional de Enfermedades (CIE-11) de la Organización Mundial de la Salud (OMS) recoge como trastornos el juego de apuestas y el de videojuegos, este último definido por la falta de control. No tiene una categoría equivalente para las redes sociales, y el último informe oficial sobre adicciones habla en su caso de uso problemático.\n\n6 momentos de los Game Awards 2026 que definen el futuro inmediato de los videojuegos",
+      "source": "Xataka Ciencia · Gemini",
+      "url": "https://www.xatakaciencia.com/psicologia/estudio-hospital-publico-gregorio-maranon-revela-que-casi-mitad-adicciones-digitales-adolescentes-coexisten-dos-conductas-adictivas",
+      "q": "¿Qué calificación le dio la familia de J.K. Rowling a la nueva serie de Harry Potter de HBO según la autora?",
+      "opts": [
+        "Un 10",
+        "Un 5 estrellas",
+        "Un 8.5",
+        "Un aprobado ajustado"
+      ],
+      "ans": 0,
+      "exp": "La creadora de la saga literaria se mostró muy entusiasmada con el rumbo que ha tomado esta nueva versión televisiva."
+    },
     {
       "id": "ai-1798417759070-rq77q",
       "cat": "Ciencia",
@@ -2512,6 +2569,20 @@
     "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
     "https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4",
     "https://blog.spencersalazar.com/archive/frequency-modulation-synthesis",
-    "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de"
+    "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+    "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010",
+    "https://www.espinof.com/actores-y-actrices/kate-hudson-47-su-padrastro-kurt-russell-me-crio-soy-quien-soy-gracias-a-a-mi-madre",
+    "https://www.xatakaciencia.com/psicologia/estudio-hospital-publico-gregorio-maranon-revela-que-casi-mitad-adicciones-digitales-adolescentes-coexisten-dos-conductas-adictivas",
+    "https://www.muycomputerpro.com/2026/12/28/trump-alerta-de-las-consecuencias-del-bloqueo-de-exportacion-de-semiconductores-a-china",
+    "https://axxzywastaken.github.io/aurora-feed",
+    "https://www.espinof.com/directores-y-guionistas/j-k-rowling-afirma-que-su-familia-le-dio-a-nueva-serie-harry-potter-hbo-calificacion-10-esta-vez-hicimos-bien",
+    "https://www.muycomputerpro.com/2026/12/28/cloudflare-confirma-llamadas-respuesta-ciberataques-menos-un-mes",
+    "https://www.andyrdt.com/posts/joining-thinking-machines",
+    "https://www.espinof.com/la-2/esta-noche-television-oscarizada-conmovedora-adaptacion-novelas-destacadas-todos-tiempos",
+    "https://www.muycomputerpro.com/2026/12/28/palo-alto-networks-compra-empresa-ciberseguridad-agentica-terra-security",
+    "https://alexandershov.github.io/playing-chess-with-astra-and-fable",
+    "https://www.espinof.com/directores-y-guionistas/alberto-conejero-guionista-bola-negra-javis-me-dijeron-tu-escribe-como-no-fuera-a-existir-rodaje",
+    "https://www.muycomputerpro.com/2026/12/28/ciberseguridad-en-2027-la-ia-seguira-reescribiendo-las-reglas",
+    "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military"
   ]
 }
