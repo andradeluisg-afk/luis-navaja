@@ -1,8 +1,27 @@
 {
-  "updatedAt": "2026-12-29T05:33:22.246Z",
+  "updatedAt": "2026-12-29T14:23:20.811Z",
   "provider": "Gemini",
   "model": "gemini-3.5-flash-lite",
   "items": [
+    {
+      "id": "ai-1798554200811-jaomd",
+      "cat": "IA",
+      "date": "2026-12-29T11:37:46.000Z",
+      "headline": "Sony y las nuevas reglas de privacidad en PlayStation",
+      "text": "Sony actualizó su política de privacidad de PlayStation incluyendo reglas sobre IA que los usuarios no pueden rechazar, utilizando datos recopilados automáticamente para entrenar sus sistemas.",
+      "fullText": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+      "source": "Hacker News · Gemini",
+      "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+      "q": "¿Qué tipo de datos comenzó a utilizar Sony en sus sistemas de PlayStation sin opción de rechazo para los usuarios?",
+      "opts": [
+        "Datos de entrenamiento de IA",
+        "Grabaciones de voz privadas",
+        "Historial de navegación web",
+        "Fotografías de perfil"
+      ],
+      "ans": 0,
+      "exp": "Sony actualizó su política para integrar reglas de IA usando datos de los jugadores."
+    },
     {
       "id": "ai-1798522402246-mlj3w",
       "cat": "Cine & TV",
@@ -2258,25 +2277,6 @@
       ],
       "ans": 0,
       "exp": "El sonar detectó grandes objetos que parecían restos de un naufragio, pero resultaron ser carga perdida de un buque comercial."
-    },
-    {
-      "id": "ai-1797752556456-idid0",
-      "cat": "Cine & TV",
-      "date": "2026-12-19T09:50:47.000Z",
-      "headline": "El regreso a Hogwarts convence a la crítica",
-      "text": "Las primeras reacciones a la nueva serie de 'Harry Potter' de HBO han sido muy positivas, con críticos señalando que los fans del universo creado por J.K. Rowling estarán muy satisfechos con la adaptación.",
-      "fullText": "Un reciente informe del Instituto de Investigación de Capgemini, Frontier AI and cybersecurity: Building machine-speeddefense in theagentic era , pone de relieve el creciente desafío que supone responder con suficiente rapidez a un número cada vez mayor de ciberamenazas. La compañía encuestó a 1.050 directivos de organizaciones con ingresos anuales superiores a 1.000 millones de dólares, pertenecientes a 13 sectores y distribuidas en 14 países de Norteamérica, Sudamérica, Europa, Asia y Australia. El estudio se complementó con 12 entrevistas cualitativas a altos directivos de organizaciones líderes a nivel mundial y trabajo de investigación documental, para confirmar lo que ya sabemos: la IA ha cambiado la reglas de la ciberseguridad .\n\nLa IA de frontera está intensificando esta presión al permitir detectar vulnerabilidades con mayor rapidez, mientras que los últimos avances han puesto de manifiesto debilidades en los sistemas criptográficos . Las conclusiones del estudio destacan la importancia de priorizar y corregir las vulnerabilidades con mayor rapidez, gestionar los costes de la ciberdefensa impulsada por IA y mantener el control sobre sistemas cada vez más autónomos para reforzar la ciberresiliencia.\n\nLa IA de frontera está cambiando las reglas de la ciberseguridad\n\nEl estudio apunta a una posible brecha entre la detección y la corrección de vulnerabilidades a medida que avanzan las capacidades de la IA de frontera, y revela que el 85% de las organizaciones teme verse desbordado por la gestión y corrección de vulnerabilidades. Según el informe, a medida que se acelera su detección, las empresas deberán centrarse en aquellas debilidades que supongan un mayor riesgo y corregirlas con mayor rapidez.\n\nLos recientes avances en IA de frontera también demuestran su potencial para descubrir debilidades matemáticas en los diseños criptográficos. A medida que evolucionen estas capacidades, podrían acelerar la detección y explotación de vulnerabilidades en los sistemas existentes, especialmente en aquellos que dependen de implementaciones criptográficas débiles o protocolos de seguridad obsoletos. Junto con los avances en computación cuántica, estos desarrollos refuerzan la necesidad de que las organizaciones mejoren su agilidad criptográfica y adapten sus mecanismos de defensa a las amenazas emergentes.\n\n“La IA de frontera está cambiando las reglas de la ciberseguridad, desplazando el reto de detectar vulnerabilidades al de responder a ellas con suficiente rapidez”, explica Karine Brunet, Chief Operations and Delivery Officer de Capgemini y miembro del Comité Ejecutivo del Grupo. “La prioridad debe ser transformar un mayor conocimiento de las vulnerabilidades en actuaciones más rápidas y controladas, con sistemas automatizados que operen dentro de límites claramente definidos y en los que el criterio humano siga siendo esencial cuando las decisiones tengan consecuencias significativas. Esto significa que, a medida que avanzan la IA y la computación cuántica, la agilidad criptográfica se está convirtiendo cada vez más en un imperativo estratégico para la resiliencia, al permitir a las organizaciones adaptar sus mecanismos de defensa criptográfica a las amenazas emergentes”, señala.\n\nUna ciberdefensa más rápida plantea nuevas consideraciones económicas\n\nAunque la IA de frontera plantea nuevos desafíos en materia de ciberseguridad, las organizaciones también identifican un potencial significativo en estos modelos para reforzar la ciberdefensa . Entre aquellas que ya utilizan o están experimentando con modelos de frontera, una amplia mayoría de los encuestados afirma haber conseguido una detección más rápida de amenazas (76%) y brechas de seguridad (86%), así como una reducción de los tiempos de resolución de incidentes (81%).",
-      "source": "MuyComputerPRO · Gemini",
-      "url": "https://www.muycomputerpro.com/2026/12/19/la-ia-cambia-las-reglas-de-la-ciberseguridad-y-las-organizaciones-temen-no-poder-seguir-el-ritmo",
-      "q": "¿Qué plataforma de streaming está produciendo la nueva serie de Harry Potter?",
-      "opts": [
-        "HBO",
-        "Netflix",
-        "Disney+",
-        "Amazon Prime Video"
-      ],
-      "ans": 0,
-      "exp": "HBO presentó los primeros episodios en Londres, recibiendo elogios tempranos por su fidelidad y calidad de producción."
     }
   ],
   "seenUrls": [
@@ -2668,6 +2668,20 @@
     "https://github.com/fournarin/claymation",
     "https://publicdomainreview.org/features/entering-the-public-domain/2027",
     "https://yespress.io/netbsd",
-    "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer"
+    "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+    "https://www.notebookcheck.net/new-playstation-privacy-policy-lets-sony-train-ai-on-personal-data-with-no-opt-out.1488073.0.html",
+    "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+    "https://www.espinof.com/directores-y-guionistas/denis-villeneuve-revela-que-padrino-pelicula-que-ha-visto-su-vida-explica-su-homenaje-dune-parte-tres-como-biblia-cine",
+    "https://www.xatakaciencia.com/psicologia/psicologia-sugiere-que-personas-que-dan-gracias-a-coches-al-cruzar-calle-no-hacen-agradecimiento-sino-como-forma-reconocimiento-social",
+    "https://www.muycomputerpro.com/2026/12/29/ingresos-venta-semiconductores-llegaran-billones-2026",
+    "https://github.com/constantterm/gln/tree/main",
+    "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+    "https://www.espinof.com/series-de-ficcion/prime-video-cancela-serie-accion-cara-historia-thriller-directores-vengadores-doomsday-eclipsado-reacher",
+    "https://www.xatakaciencia.com/salud/natalia-da-silva-investigadora-nutricion-salmon-que-compramos-hoy-dia-esta-lleno-colorantes",
+    "https://www.muycomputerpro.com/2026/12/29/nvidia-ya-no-se-conforma-con-los-chips-quiere-competir-con-openai-y-anthropic",
+    "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment",
+    "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+    "https://www.espinof.com/directores-y-guionistas/silka-luisa-creadora-blade-runner-2099-final-serie-linea-divisoria-humanos-replicantes-muy-difusa",
+    "https://www.xatakaciencia.com/biologia/parcialmente-comestible-investigadores-descubren-pan-750-anos-antiguedad-amazonas"
   ]
 }
