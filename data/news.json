@@ -1,8 +1,46 @@
 {
-  "updatedAt": "2026-12-28T21:53:38.742Z",
+  "updatedAt": "2026-12-29T05:33:22.246Z",
   "provider": "Gemini",
   "model": "gemini-3.5-flash-lite",
   "items": [
+    {
+      "id": "ai-1798522402246-mlj3w",
+      "cat": "Cine & TV",
+      "date": "2026-12-29T04:13:21.000Z",
+      "headline": "Récord absoluto en HBO Max con Harry Potter",
+      "text": "La nueva adaptación en formato de serie de 'Harry Potter' logró el mejor estreno en la historia de HBO Max al alcanzar la impresionante cifra de 46,8 millones de reproducciones.",
+      "fullText": "Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue",
+      "source": "Hacker News · Gemini",
+      "url": "https://emeraldbook.org/news/dec-2526-2/",
+      "q": "¿Cuántas reproducciones sumó el estreno de la serie de 'Harry Potter' para convertirse en el mejor de la historia de HBO Max?",
+      "opts": [
+        "46,8 millones",
+        "15,2 millones",
+        "30,5 millones",
+        "60,1 millones"
+      ],
+      "ans": 0,
+      "exp": "La serie arrasó en audiencia desde su lanzamiento, pulverizando los récords previos de la plataforma."
+    },
+    {
+      "id": "ai-1798522402246-k726g",
+      "cat": "Tech",
+      "date": "2026-12-28T22:30:28.000Z",
+      "headline": "NetBSD y su eterna resistencia",
+      "text": "NetBSD se mantiene como uno de los sistemas operativos más longevos y versátiles del mundo informático, funcionando en prácticamente cualquier arquitectura de hardware imaginable.",
+      "fullText": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+      "source": "TechCrunch AI · Gemini",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "q": "¿Cuál es una de las características más célebres del sistema operativo NetBSD en la historia de la informática?",
+      "opts": [
+        "Su capacidad para ejecutarse en una enorme variedad de arquitecturas de hardware",
+        "Haber sido creado por una sola persona en una semana",
+        "Ser el primer sistema operativo comercializado",
+        "Haber desaparecido en los años 90"
+      ],
+      "ans": 0,
+      "exp": "NetBSD es famoso por su portabilidad extrema, resumida en su lema 'Of course it runs NetBSD'."
+    },
     {
       "id": "ai-1798494818742-nwer9",
       "cat": "Cine & TV",
@@ -2616,6 +2654,20 @@
     "https://www.xatakaciencia.com/biologia/sirve-pelo-tu-perro-tu-gato-huerto-3-usos-para-plantas",
     "https://www.muycomputerpro.com/2026/12/28/grupo-oesia-queda-proveedor-redes-alta-disponibilidad-soc-e",
     "https://github.com/layoutxml/umber-finch-check",
-    "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026"
+    "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+    "https://emeraldbook.org/news/dec-2526-2",
+    "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch",
+    "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+    "https://www.espinof.com/estrenos/oficial-harry-potter-supera-a-casa-dragon-consigue-mejor-estreno-historia-hbo-max-46-millones-visualizaciones",
+    "https://www.xatakaciencia.com/salud/identifican-rasgos-geneticos-que-reducen-riesgo-cancer-pancreas-mejoran-su-pronostico",
+    "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+    "https://www.espinof.com/actores-y-actrices/jason-statham-unico-superheroe-que-le-gustaria-interpretar-solo-teneis-que-darme-oportunidad",
+    "https://www.xatakaciencia.com/programacion/elon-musk-dice-que-hay-pocas-esperanzas-para-neoclouds-pausa-nscale-su-centro-datos-45-000-millones-dolares-para-anthropic",
+    "https://www.yanirnulman.com/humane",
+    "https://www.espinof.com/series-de-ficcion/j-k-rowling-baja-al-barro-para-defender-a-paapa-essiedu-su-snape-solo-dedique-17-anos-a-harry-potter-que-sabre-yo",
+    "https://github.com/fournarin/claymation",
+    "https://publicdomainreview.org/features/entering-the-public-domain/2027",
+    "https://yespress.io/netbsd",
+    "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer"
   ]
 }
