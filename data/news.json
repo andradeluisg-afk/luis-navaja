@@ -1,8 +1,103 @@
 {
-  "updatedAt": "2026-12-30T13:30:49.703Z",
+  "updatedAt": "2026-12-30T21:00:11.080Z",
   "provider": "Gemini",
   "model": "gemini-3.5-flash-lite",
   "items": [
+    {
+      "id": "ai-1798664411080-0ujx4",
+      "cat": "Cine & TV",
+      "date": "2026-12-30T19:00:47.000Z",
+      "headline": "El anacronismo consciente en una película de Tarantino",
+      "text": "Aunque David Fincher advirtió a Quentin Tarantino sobre un anacronismo histórico en un anuncio de televisión de 1977 que aparecía en 'Las nuevas desventuras de Cliff Booth', el director decidió no corregirlo.",
+      "fullText": "La aparición de Margot Robbie como Sharon Tate en 'Las nuevas desventuras de Cliff Booth' incluye un anacronismo muy concreto : un anuncio televisivo de cigarrillos en 1977. David Fincher detectó el problema, se lo señaló a Quentin Tarantino y, aun así, el guionista decidió mantener la escena.\n\nEn la secuela de 'Érase una vez en Hollywood' , estrenada en Netflix el 23 de diciembre, Brad Pitt vuelve a interpretar a Cliff Booth. En un momento de la historia, ambientada en 1977, el personaje ve 'Los casos de Rockford' junto a su padre. Entonces aparece Sharon Tate, encarnada de nuevo por Robbie, para promocionar Red Apple, la marca ficticia de cigarrillos del universo particular de Tarantino .\n\n'Las nuevas desventuras de Cliff Booth'\n\nEl detalle chirría por una razón histórica: en Estados Unidos, la publicidad de cigarrillos en televisión y radio estaba prohibida desde el 2 de enero de 1971 . La medida, firmada por el presidente Richard Nixon en 1970, llevaba seis años en vigor cuando transcurre la película. El Centro para el Control y la Prevención de Enfermedades (CDC) confirma la fecha de entrada en vigor.\n\nFincher ha explicado a British GQ que advirtió a Tarantino de la contradicción y le recordó la legislación impulsada durante la presidencia de Nixon. La respuesta del cineasta fue tajante: \" Me importa una mierda. Quiero verlo \". Fincher llamó entonces a Robbie para preguntarle si tenía cinco horas libres un domingo. La actriz aceptó y ambos improvisaron el anuncio.\n\nEl estreno de 'Las nuevas desventuras de Cliff Booth' en Netflix ha arreglado una de sus chapuzas de IA generativa más flagrantes\n\nLa cronología de 'Los casos de Rockford' tampoco encaja. El último día en que NBC podía emitir legalmente un anuncio de cigarrillos fue el 1 de enero de 1971, pero James Garner debutó como Jim Rockford el 27 de marzo de 1974 . Ni siquiera el episodio piloto habría podido incluir publicidad de tabaco.\n\nError histórico, pero muy cuidado",
+      "source": "Espinof · Gemini",
+      "url": "https://www.espinof.com/actores-y-actrices/error-historico-cameo-margot-robbie-nuevas-desventuras-cliff-booth-que-tarantino-no-quiso-corregir-no-me-importa",
+      "q": "¿Qué director fue quien advirtió a Quentin Tarantino sobre el error histórico en 'Las nuevas desventuras de Cliff Booth'?",
+      "opts": [
+        "David Fincher",
+        "Martin Scorsese",
+        "Christopher Nolan",
+        "Steven Spielberg"
+      ],
+      "ans": 0,
+      "exp": "David Fincher detectó el detalle del anuncio de cigarrillos, pero Tarantino optó por dejarlo tal cual."
+    },
+    {
+      "id": "ai-1798664411080-y8cx1",
+      "cat": "Tech",
+      "date": "2026-12-30T14:00:50.000Z",
+      "headline": "Casas en el desierto hechas con botellas de plástico",
+      "text": "Un ingeniero refugiado en Argelia construyó viviendas resistentes a tormentas y capaces de reducir temperaturas de más de 50 °C utilizando 6.000 botellas de plástico.",
+      "fullText": "Una lluvia fuerte y prolongada puede echar abajo una casa de adobe, y eso les pasó a miles de ellas en los campamentos de refugiados saharauis de Tinduf, en Argelia, con las tormentas de octubre de 2015. De aquel desastre salió la solución del ingeniero Tateh Lehbib Breica: usar como ladrillos botellas de plástico rellenas de arena en un lugar donde el verano llega a superar los 50 grados.\n\nBreica nació y creció en el campamento de Awserd, estudió en Argel con una beca de la Agencia de la ONU para los Refugiados (ACNUR) y cursó en España un máster en eficiencia energética. Las botellas le sobraron de otro plan, un tejado vegetal que se le complicó por su forma circular. \"Me pregunté a mí mismo: ¿Qué puedo hacer con esto?\", contó en 2017 para un reportaje de ACNUR . Entonces recordó un documental, levantó una vivienda para su abuela y se ganó el apodo de loco de las botellas.\n\nEste edificio francés no necesita calefacción ni aire acondicionado: su secreto está en unas paredes de 61 centímetros\n\nLa agencia financió después 25 viviendas para personas vulnerables repartidas por los cinco campamentos. El balance del proyecto cuenta 27 construcciones terminadas en abril de 2017, dos más de las previstas, que dieron techo a unas 50 personas, elegidas por su edad, sus escasos ingresos o sus necesidades especiales.\n\nCada casa pide unas 6.000 botellas , que se apilan tumbadas con arena en los huecos. Por dentro, el muro lleva una capa de tierra y paja y otra fina de cemento. Por fuera se sella y se pinta de blanco para rechazar parte del sol, una idea que en 2021 ya había llegado hasta una pintura que refleja el 98,1% . El techo es doble y las dos ventanas, a distinta altura, ayudan a ventilar.\n\nEres más ¿simple? que las \"ecuaciones diferenciales\" de un botijo\n\nLa planta redonda tiene su razón. Otis Moore, entonces responsable de albergues de ACNUR, explicó que se eligió porque es aerodinámica y aguanta mejor las tormentas. El exterior curvo evita además que la arena se amontone contra la pared, algo habitual en las casas cuadradas de adobe.\n\nEl interior queda unos cinco grados por debajo del de una vivienda de adobe, según la cifra que maneja el propio proyecto. Hay mediciones publicadas de un prototipo distinto, levantado en Querétaro (México) con botellas llenas de tierra. En un estudio de la revista 'Recycling' , de 2020, las termografías registraron 54,2 grados en las paredes exteriores y 25,5 en las interiores . Aquella construcción tenía otro tipo de techo, así que sus cifras no se pueden trasladar tal cual al Sáhara.",
+      "source": "Xataka Ciencia · Gemini",
+      "url": "https://www.xatakaciencia.com/materiales/ingeniero-refugiado-construye-casas-desierto-argelia-transformando-6-000-botellas-plastico-sus-estructuras-resisten-tormentas-reducen-temperaturas-50-c",
+      "q": "¿Cuántas botellas de plástico aproximadamente utilizó el ingeniero Tateh Lehbib para construir las estructuras en el desierto?",
+      "opts": [
+        "6.000 botellas",
+        "1.000 botellas",
+        "25.000 botellas",
+        "500 botellas"
+      ],
+      "ans": 0,
+      "exp": "El proyecto empleó unas 6.000 botellas para levantar viviendas duraderas frente al clima extremo del desierto."
+    },
+    {
+      "id": "ai-1798664411080-900jr",
+      "cat": "Ciencia",
+      "date": "2026-12-30T17:00:49.000Z",
+      "headline": "La verdadera razón de los frutos secos salados en los bares",
+      "text": "Los bares sirven frutos secos salados de manera recurrente no solo por cortesía, sino porque el consumo de alcohol altera los mecanismos corporales y estimula el apetito por este tipo de alimentos.",
+      "fullText": "Cuando entramos en un bar y pedimos una consumición, muchas veces llega acompañada de un cuenco con frutos secos salados que parece un simple detalle de cortesía. Sin embargo, el alcohol influye en lo que apetece comer después, y el propio escenario del local también pesa, aunque mucho menos. Un trabajo de la Universidad de Liverpool examinó cómo actúan juntos una dosis inicial de alcohol y el ambiente de bar sobre el apetito y las ganas de picar entre horas.\n\nEl estudio, publicado en la revista Appetite en 2015, reunió a 114 bebedores sociales. Unos tomaron 0,6 gramos de alcohol por kilo de peso y otros un refresco, en un laboratorio ambientado como un bar o en uno convencional. Puntuaron su apetito y sus ganas de picar antes y después de beber, y luego probaron a su antojo aperitivos dulces y salados, sanos y menos sanos. La dosis no era pequeña: para alguien de 70 kilos supone unos 42 gramos de alcohol, algo más de cinco cañas de 200 mililitros al 5%.\n\nDe las 10 estrellas que los científicos sospechaban que podían ser megaestructuras artificiales, solo quedan 2 cuyas señales aún no tienen explicación\n\nCon alcohol, el apetito y las ganas de picar subieron más que con el refresco y bajaron menos después de comer. También fueron mayores las calorías totales, pero ese recuento incluía la bebida: los participantes no la compensaron comiendo menos. El bar simulado tuvo un efecto marginal, una proporción algo mayor de comida poco saludable. La conclusión de los autores es que el alcohol quizá no haga comer más de forma directa, aunque sí puede desajustar las señales del apetito. No es el único indicio de que el alcohol altera las ganas de comer .\n\nLa sal añade otra pieza. Una revisión publicada en Current Biology en 2016 explica que el simple hecho de comer despierta la sed antes de que la sangre cambie , un mecanismo estudiado sobre todo en animales. Después, la sal absorbida sube la concentración de la sangre, probablemente la señal que más pesa a diario para ponernos a beber. Un cuenco salado, por tanto, bien puede animar a pedir otra ronda.\n\nCómo hacer almendras tostadas, el rey de los aperitivos levantinos y con menos grasa\n\nLa sal además apaga más el amargor que el dulzor , como mostraron en Nature, en 1997, dos investigadores del Monell Chemical Senses Center, y eso podría hacer más amable una bebida amarga. Lo que en Liverpool no midieron es cuántas rondas se piden después, y el resumen del estudio ni siquiera menciona los frutos secos.\n\nFuera de la barra, los frutos secos forman parte habitual de una dieta variada y equilibrada, como la mediterránea, gracias a sus grasas saludables , ácidos grasos esenciales, antioxidantes, vitaminas y minerales. Las almendras aportan vitamina E y magnesio, las nueces destacan por su omega 3 y los pistachos suman proteínas y fibra.",
+      "source": "Xataka Ciencia · Gemini",
+      "url": "https://www.xatakaciencia.com/salud/cientificos-revelan-que-se-sirven-frutos-secos-bares-no-cortesia-consumo-alcohol",
+      "q": "¿Qué tipo de sabor predomina generalmente en los frutos secos que los bares ofrecen con las consumiciones?",
+      "opts": [
+        "Salado",
+        "Dulce",
+        "Ácido",
+        "Amargo"
+      ],
+      "ans": 0,
+      "exp": "El contenido de sal incrementa la sed y complementa los efectos del alcohol en el consumo dentro de estos establecimientos."
+    },
+    {
+      "id": "ai-1798664411080-sg7k0",
+      "cat": "IA",
+      "date": "2026-12-30T08:53:28.000Z",
+      "headline": "Evolución de la memoria para servidores de IA",
+      "text": "SK hynix se encuentra desarrollando la tecnología DRAM 3D, conocida como sHBM, para suceder a la memoria de alto ancho de banda (HBM) clave en las infraestructuras de inteligencia artificial.",
+      "fullText": "SK hynix está desarrollando una tecnología DRAM 3D como sucesora para la memoria de alto ancho de banda (HBM), la más usada en las aceleradoras para servidores y clave para las infraestructuras de IA .\n\nLa nueva tecnología, denominada sHBM , consiste en una memoria DRAM 3D apilada verticalmente , colocada directamente sobre chips de procesamiento tradicionales, como las GPUs. La memoria está interconectada mediante miles de pines para maximizar el ancho de banda.\n\nLa startup estadounidense DensityAI ha colaborado con SK hynix para colocar estos módulos de memoria 3D directamente sobre los chips de procesamiento, utilizando aproximadamente 70.000 pines por módulo. Esto representa aproximadamente 34 veces los 2048 pines de la memoria HBM4 tradicional, lo que permite un aumento significativo en el ancho de banda de la memoria. La startup también planea utilizar más de 10 de estos chips sHBM, lo que resultará en más de 700.000 pines conectados directamente al chip de procesamiento.\n\nSK hynix no es la única empresa que impulsa la integración de la memoria en los chips de procesamiento. Samsung también está explorando formas de integrar la memoria DRAM directamente en los chips de procesamiento con su tecnología zHBM, mientras que Micron cuenta con su propia versión para el mismo propósito, conocida como vHBM.\n\nTodas estas técnicas abordan el mayor desafío al que se enfrentan los aceleradores modernos: el movimiento de datos. Al ubicar la memoria más cerca de los elementos de procesamiento, los datos no tienen que recorrer tanta distancia, lo que reduce la latencia , mientras que el mayor ancho de banda garantiza que los motores de procesamiento de datos se mantengan bien abastecidos.\n\nLa idea no es nueva. Agregar memoria directamente sobre los chips de procesamiento no es una idea novedosa. AMD, por ejemplo, lleva tiempo agregando memoria SRAM de gran capacidad sobre sus CPUs. Anteriormente, la compañía integraba la caché L3 sobre el CCD de la CPU mediante miles de pequeños TSV y conexiones híbridas para conectar directamente las conexiones de cobre entre la memoria y el procesamiento.\n\nSin embargo, esto tradicionalmente implicaba memoria SRAM de menor tamaño vertical, mientras que la DRAM 3D que los fabricantes de memoria planean agregar es mucho más alta, ya que apila múltiples capas y ofrece una capacidad mucho mayor. A nadie escapa que esta tecnología novedosa está siendo diseñada para alimentar los centros de datos para IA .\n\nLa entrada SK hynix explora la tecnología DRAM 3D como sucesora de HBM aparece primero en MuyComputerPRO .",
+      "source": "MuyComputerPRO · Gemini",
+      "url": "https://www.muycomputerpro.com/2026/12/30/sk-hynix-explora-la-tecnologia-dram-3d-como-sucesora-de-hbm",
+      "q": "¿Cómo se denomina la nueva tecnología de memoria DRAM 3D que explora SK hynix como sucesora de HBM?",
+      "opts": [
+        "sHBM",
+        "AI-DRAM",
+        "HyperRAM",
+        "MegaCore"
+      ],
+      "ans": 0,
+      "exp": "La tecnología sHBM está diseñada para mejorar el rendimiento de las aceleradoras empleadas en servidores de inteligencia artificial."
+    },
+    {
+      "id": "ai-1798664411080-fq3fu",
+      "cat": "Ciencia",
+      "date": "2026-12-30T20:00:49.000Z",
+      "headline": "Vasijas egipcias de hace 2.600 años conservan su contenido",
+      "text": "Un equipo de arqueólogos halló en la península del Sinaí vasijas de cerámica pertenecientes a una familia egipcia de hace 2.600 años que aún conservan restos de su contenido original.",
+      "fullText": "Qué comían los egipcios que vivían junto al delta del Nilo hace más de dos milenios es algo que un equipo de arqueólogos de la Universidad de Granada espera averiguar. En octubre de 2026 regresaron al yacimiento de Tell el-Ghaba, en el norte del Sinaí, donde llevaban 16 años sin poder excavar.\n\nAllí han encontrado varios recipientes de cerámica que siguen en el mismo sitio en el que fueron abandonados hace unos 2.600 años. Lo curioso es que algunos todavía tienen intactos los sedimentos de su interior . Según ha explicado la Universidad de Granada , su estudio podría desvelar qué alimentos y bebidas guardaban los habitantes de aquellas casas.\n\nUna casa de 117 metros cuadrados en el antiguo Egipto\n\nEn excavaciones anteriores ya habían dado con una casa de adobe de 117 metros cuadrados y ocho habitaciones. La familia que, al parecer, vivió allí durante varias generaciones tenía incluso una pequeña despensa en la que guardaba sus vasijas. Entre los objetos recuperados había una cuenta de oro, restos de pescado y pequeñas jarras procedentes de Chipre.\n\nSilvio Garattini, oncólogo italiano de 98 años, sobre la longevidad: los alimentos que cree que ayudan a prolongar la vida, desde el desayuno hasta la cena\n\nLa arqueóloga Eva Amanda Calomino, que dirige la misión, estudió los objetos de esta vivienda en una investigación publicada en 2024 en Cuadernos de Prehistoria y Arqueología de la Universidad de Granada. Cree que sus moradores pudieron pertenecer a una familia acomodada .\n\nLa última campaña se ha centrado en una construcción contigua, en la que han aparecido hornos y las vasijas con sedimentos. El equipo quiere estudiar también cómo influyó en la alimentación de sus habitantes el hecho de vivir junto a una de las antiguas rutas comerciales que comunicaban Egipto con el Mediterráneo oriental.\n\nEn Directo al Paladar | Cómo organizar tu cocina para que todo esté más recogido y a mano",
+      "source": "Xataka Ciencia · Gemini",
+      "url": "https://www.xatakaciencia.com/antropologia/casa-familia-egipcia-hace-2-600-anos-peninsula-sinai-se-han-encontrado-vasijas-ceramica-que-tienen-restos-su-contenido-original",
+      "q": "¿En qué península se localizó el yacimiento arqueológico de Tell el-Ghaba con las vasijas intactas?",
+      "opts": [
+        "Península del Sinaí",
+        "Península de Anatolia",
+        "Península del Peloponeso",
+        "Península de Yucatán"
+      ],
+      "ans": 0,
+      "exp": "El descubrimiento en el norte del Sinaí permite investigar la dieta de los antiguos pobladores del delta del Nilo."
+    },
     {
       "id": "ai-1798637449703-ghs71",
       "cat": "Cine & TV",
@@ -2182,101 +2277,6 @@
       ],
       "ans": 0,
       "exp": "Los Problemas del Milenio son siete problemas matemáticos muy complejos seleccionados por el Instituto Matemático Clay en el año 2000."
-    },
-    {
-      "id": "ai-1797778804867-yh4lo",
-      "cat": "Cine & TV",
-      "date": "2026-12-20T11:59:15.000Z",
-      "headline": "Secuela confirmada para Boku no Hero Academia",
-      "text": "A pesar de que el manga y el anime original llegaron a su conclusión, el creador Kohei Horikoshi está preparando una secuela para continuar expandiendo la historia de Izuku Midoriya y el universo de los héroes.",
-      "fullText": "OpenAI CEO Sam Altman at the G20 Leaders' banquet. | AFP via Getty Images\n\nOpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up.\n\nIn a casually worded X post , OpenAI scientist Dan Roberts said the company had made a \"millennial update\" to its online repository of mathematics results , claiming to have found a solution to the Birch and Swinnerton-Dyer conjecture. The conjecture is one of seven Millennium Prize problems that are widely considered s …\n\nRead the full story at The Verge.",
-      "source": "The Verge AI · Gemini",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
-      "q": "¿Cómo se llama el protagonista principal de 'Boku no Hero Academia' cuya historia continuará en una nueva secuela?",
-      "opts": [
-        "Izuku Midoriya",
-        "Katsuki Bakugo",
-        "Shoto Todoroki",
-        "All Might"
-      ],
-      "ans": 0,
-      "exp": "Izuku Midoriya, también conocido como Deku, es el protagonista principal de la exitosa obra de Kohei Horikoshi."
-    },
-    {
-      "id": "ai-1797778804867-rowzp",
-      "cat": "Ciberseguridad",
-      "date": "2026-12-20T14:31:08.000Z",
-      "headline": "Nuevo récord histórico en robo de criptomonedas",
-      "text": "El robo de activos digitales a través de ciberataques alcanzó un nuevo máximo histórico según datos de la firma TRM Labs, impulsado tanto por el incremento de los fondos sustraídos como por el número de empresas afectadas.",
-      "fullText": "Después del final del manga y el anime, los fans de ' Boku no Hero Academia ' se habían mentalizado definitivamente de que la historia de Izuku Midoriya había llegado a su final. Aunque parece que Kohei Horikoshi aún se estaba guardando un as en la manga, porque ahora se ha confirmado que hay en marcha una película secuela.\n\nLa Jump Festa es la gran celebración de la Shonen Jump, y se estaban reservando el momento para el bombazo sobre su anime de superhéroes . Si pensábamos que 'Boku no Hero Academia' ya había concluido con ocho temporadas de anime y un especial , todavía queda mucha mecha por delante para Deku y compañía.\n\nEl nuevo anime de 'Boku no Hero Academia' por fin nos ha presentado a Deku como héroe profesional, y creo que no podría haber adoptado un nombre mejor\n\nEn el panel especial dedicado al anime, se tratará de una película canon ambientada tras el final del anime, y con una historia inédita creada por el propio Horikoshi. Se centrará en el momento en el que One For All deja el interior de Deku, un evento que nunca se llegó a ver en el manga y que Horikoshi confiesa que no llegó a visualizar hasta que había terminado la publicación.\n\nTodavía hay muchos detalles en el aire y nos toca estar pendiente del nombre de esta secuela y de su lanzamiento. Por ahora sabemos que Bones Film se seguirá encargando de 'Boku no Hero Academia' y que volveremos a contar con los veteranos del anime Kenji Nagasaki y Yoshikiho Umakoshi como director y diseñador de personajes.\n\nIlustración realizada por Kohei Horikoshi para acompañar el anuncio\n\n\"Quiero mostraros en la gran pantalla esa etapa de su vida como estudiante de la Academia U.A. que nunca hemos podido ver ni en el manga ni en el anime\", dijo Horikoshi en una carta para los fans que se compartió durante la Jump Festa 2027. \"El director Nagasaki, que lleva al frente del anime desde la primera temporada, me propuso hacer una última película juntos. Me dijo que le gustaría volver a trabajar conmigo una vez más y, así, ha arrancado la producción de la quinta película de 'Boku no Hero Academia\".\n\nHorikoshi afirma que su motivación para esta nueva película de ' Boku no Hero Academia ' es no dejarse nada en el tintero. No quiere quedarse con ganas de contar nada que haya querido dibujar y no haya podido, así que una quinta película para cines es la forma ideal de contar este último capítulo para Deku.",
-      "source": "Espinof · Gemini",
-      "url": "https://www.espinof.com/anime/boku-no-hero-academia-no-ha-terminado-marcha-secuela-ideada-kohei-horikoshi-para-continuar-historia-deku",
-      "q": "¿Qué firma especializada en blockchain destacó el nuevo máximo histórico en el robo de criptomonedas?",
-      "opts": [
-        "TRM Labs",
-        "Chainalysis",
-        "Elliptic",
-        "CipherTrace"
-      ],
-      "ans": 0,
-      "exp": "TRM Labs es la firma especializada en inteligencia de blockchain que reportó este repunte récord en ciberdelitos criptográficos."
-    },
-    {
-      "id": "ai-1797778804867-xqjep",
-      "cat": "Cine & TV",
-      "date": "2026-12-20T14:01:11.000Z",
-      "headline": "Kagurabachi se perfila como el nuevo titán del anime",
-      "text": "Ante la despedida de gigantes históricos de la revista Weekly Shonen Jump como Jujutsu Kaisen o Kimetsu no Yaiba, el manga 'Kagurabachi' ha confirmado su fecha de estreno para reclamar el trono del anime.",
-      "fullText": "Es frecuente que una vivienda luzca fachada de piedra, suelos de mármol y encimera de granito sin que ninguna de esas piezas soporte el peso del edificio. Detrás de los acabados, el esqueleto suele ser de hormigón o acero, algo que no siempre ocurrió cuando los muros pétreos sostenían forjados y cubiertas.\n\nEn muchas masías catalanas todavía sobreviven restos de aquella lógica constructiva, incluidos los bancos de piedra junto a las ventanas conocidos como festejadores, posibles por el grosor de los muros de carga. El arquitecto Héctor Payá explica por qué se abandonó este sistema y cómo un proyecto de seis viviendas sociales en Mallorca ha vuelto a emplear la piedra con función estructural para recuperar el frescor de verano de la casa antigua y mejorar su comportamiento en invierno.\n\nLlevamos décadas enfriando las casas con máquinas cada vez más caras. El método persa no consume un solo vatio desde hace 2.500 años\n\nLos canteros levantaban muros con piedras irregulares unidas con mortero y reservaban las piezas más trabajadas para esquinas, huecos y remates. Ese método exigía resolver los huecos con arcos que repartieran cargas a ambos lados, como ocurre en el castillo de Bellver, en Palma, levantado a principios del siglo XIV. Abrir un hueco mayor en un muro portante obligaba a pensar dónde apoyar las vigas superiores, mientras que el acero y el hormigón armado facilitaron grandes aberturas y plantas más abiertas, con ritmos repetitivos piso a piso para construir más rápido.\n\nQue la piedra dejara de sostener la estructura no la hizo desaparecer, sino que pasó a colocarse como revestimiento sobre armazones que ya cargaban por sí mismos. El propio Payá señala que la supervivencia de una masía centenaria depende del mantenimiento acumulado generación tras generación, y que una casa de hormigón también puede durar generaciones si se cuida.\n\nEn Santa Eugènia, en el interior de Mallorca, los arquitectos Carles Oliver Barceló y Xim Moyá Costa proyectaron seis viviendas de alquiler social para el Institut Balear de l'Habitatge utilizando marès, una piedra local empleada en construcciones históricas como el castillo de Bellver. Tres viviendas se cubren en planta baja con dos bóvedas de piedra y otras tres se sitúan arriba, donde la estructura de madera del tejado descansa sobre la piedra.\n\nReceta tradicional de sopas mallorquinas, un plato único perfecto para entonar el cuerpo (y el alma)\n\nPara evitar que la mano de obra encareciera el proyecto, los apoyos se fijaron a una distancia constante de 1,60 metros y se estandarizaron medidas, algo que Payá vincula a coordinarse con el cantero antes de dibujar las ventanas. También apunta que la piedra extraída y transportada desde canteras cercanas puede reducir emisiones frente a otros materiales estructurales, aunque no carezca de impacto en esos procesos. La idea de recuperar la piedra maciza como estructura , y no solo como revestimiento, ya se discutía en 2023, con el impacto de las canteras sobre la mesa.",
-      "source": "Xataka Ciencia · Gemini",
-      "url": "https://www.xatakaciencia.com/materiales/hector-paya-arquitecto-antiguas-casas-piedra-eran-frescas-verano-hoy-podemos-mejorar-algo-que-nuestros-abuelos-habrian-agradecido-invierno",
-      "q": "¿Qué influyente revista japonesa publica habitualmente éxitos masivos del manga como 'Kagurabachi', 'Naruto' o 'Dragon Ball'?",
-      "opts": [
-        "Weekly Shonen Jump",
-        "Young Animal",
-        "Monthly Shonen Magazine",
-        "Big Comic Spirits"
-      ],
-      "ans": 0,
-      "exp": "Weekly Shonen Jump es la revista de manga más famosa de Japón, hogar de numerosas obras que han marcado la cultura pop global."
-    },
-    {
-      "id": "ai-1797778804867-odcty",
-      "cat": "Ciencia",
-      "date": "2026-12-18T11:16:09.000Z",
-      "headline": "Escarabajo fósil descubierto en ámbar de 53 millones de años",
-      "text": "Un fragmento de ámbar encontrado en el norte de Francia ha permitido descubrir una nueva especie de escarabajo que quedó perfectamente preservada en el interior de una gota de resina fosilizada hace aproximadamente 53 millones de años.",
-      "fullText": "El robo de criptomonedas se ha disparado este año hasta alcanzar un nuevo máximo histórico , según los datos de la firma especializada en blockchain, TRM Labs , que destaca tanto el aumento de fondos sustraídos como el número de empresas que han sufrido brechas de seguridad.\n\nEn total, el informe afirma que en 2026 se robaron casi 9.000 millones de dólares en diversas criptomonedas. Obviamente, la mayor parte de ese dinero (6.360 millones de dólares) corresponde al impactante caso de Binance , la mayor plataforma de intercambio de criptomonedas del mundo, del que supuestamente se recuperaron casi 3.000 millones de dólares.\n\nSin embargo, en general, 2026 fue el año con mayor volumen de robos en la historia . En términos porcentuales, los delincuentes robaron un 210% más de dinero este año que el anterior, y TRM señala que también se registró un aumento del 180% en el número de incidentes detectados en comparación con 2025.\n\nRobo de criptomonedas, impulsados por la IA\n\nLas tecnologías de inteligencia artificial han facilitado los ciberataques en todos los sectores tecnológicos, criptomonedas incluidas. El descubrimiento de vulnerabilidades gracias a la IA contribuyó a que los ataques fueran más frecuentes y potentes, y quizá realizados por grupos menos especializados que hasta ahora no tenían capacidades para ello .\n\nCitando al Centro Nacional de Ciberseguridad del Reino Unido (NCSC), TRM afirma que los modelos de IA ayudaron a los ciberdelincuentes a encontrar fallos de software de forma más rápida y económica , lo que significa que «incluso un objetivo con una recompensa potencial modesta puede llegar a ser un objetivo que merezca la pena perseguir» .\n\nCuriosamente, la mayoría de estos ataques no se debieron a técnicas de ingeniería social, como el phishing o el fraude por correo electrónico. En cambio, gran parte del aumento de los ataques a criptomonedas este año se debió a vulnerabilidades en el código , en las que los ciberdelincuentes encontraron fallos de software (incluidos errores en los contratos inteligentes) y los explotaron para sustraer los tokens de otras personas. Este tipo de incidentes se multiplicó por más de cuatro en comparación con 2025. Los ataques a la infraestructura aumentaron un 172% interanual.\n\nObviamente, más ciberataques significan también más dinero robado: un 73% más, para ser exactos. En cifras absolutas, eso representa 598 millones de dólares, frente a los 346 millones del año pasado. Las pérdidas por ataques a protocolos disminuyeron un 30%, de 277 millones a 195 millones.",
-      "source": "MuyComputerPRO · Gemini",
-      "url": "https://www.muycomputerpro.com/2026/12/18/el-robo-de-criptomonedas-alcanzo-un-nuevo-maximo-historico-en-2026",
-      "q": "¿En qué material milenario quedó conservado casi intacto este insecto durante más de 50 millones de años?",
-      "opts": [
-        "Ámbar",
-        "Turba",
-        "Permafrost",
-        "Yeso cristalizado"
-      ],
-      "ans": 0,
-      "exp": "El ámbar es resina de árbol fosilizada que a menudo actúa como una cápsula del tiempo perfecta para conservar pequeños insectos y flora antigua."
-    },
-    {
-      "id": "ai-1797778804867-t3dpa",
-      "cat": "Tech",
-      "date": "2026-12-20T07:48:49.000Z",
-      "headline": "ASUS lanza mini PC diseñado para IA agéntica",
-      "text": "ASUS ha introducido en el mercado europeo el ProArt GR1X, un mini PC de escritorio optimizado específicamente para funcionar como centro de operaciones de agentes de inteligencia artificial capaces de trabajar de forma continua y autónoma.",
-      "fullText": "TypeScript's new Content Mapper API is a big deal",
-      "source": "Hacker News · Gemini",
-      "url": "https://colinhacks.com/essays/typescript-content-mappers",
-      "q": "¿Cómo se denomina la categoría de IA para la cual está especialmente diseñado el mini PC ProArt GR1X de ASUS?",
-      "opts": [
-        "IA agéntica",
-        "IA cuántica",
-        "IA generativa básica",
-        "IA holográfica"
-      ],
-      "ans": 0,
-      "exp": "La IA agéntica se refiere a sistemas de inteligencia artificial capaces de planificar y ejecutar acciones de manera autónoma para cumplir objetivos complejos."
     }
   ],
   "seenUrls": [
@@ -2724,6 +2724,20 @@
     "https://www.adriankrebs.ch/blog/holiday-shutdowns",
     "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
     "https://www.espinof.com/actores-y-actrices/clint-eastwood-1981-creo-que-television-pago-sera-maxima-comodidad-para-gente-que-tiene-familias-que-no-siempre-puede-permitirse-ninera-para-ir-al-cine",
-    "https://www.muycomputerpro.com/2026/12/30/proofpoint-cierra-compra-varonis-suma-capacidades-proteccion-dato"
+    "https://www.muycomputerpro.com/2026/12/30/proofpoint-cierra-compra-varonis-suma-capacidades-proteccion-dato",
+    "https://ladybird.org/posts/windows-alpha",
+    "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs",
+    "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+    "https://www.espinof.com/actores-y-actrices/error-historico-cameo-margot-robbie-nuevas-desventuras-cliff-booth-que-tarantino-no-quiso-corregir-no-me-importa",
+    "https://www.xatakaciencia.com/antropologia/casa-familia-egipcia-hace-2-600-anos-peninsula-sinai-se-han-encontrado-vasijas-ceramica-que-tienen-restos-su-contenido-original",
+    "https://www.muycomputerpro.com/2026/12/30/sk-hynix-explora-la-tecnologia-dram-3d-como-sucesora-de-hbm",
+    "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+    "https://www.espinof.com/documentales/amanda-seyfried-narra-su-incomodo-enfrentamiento-puedes-verlo-todo-documental-elizabeth-holmes-me-falto-al-respeto",
+    "https://www.xatakaciencia.com/salud/cientificos-revelan-que-se-sirven-frutos-secos-bares-no-cortesia-consumo-alcohol",
+    "https://www.jonathanlhuang.com/llms",
+    "https://www.espinof.com/estrenos/vengadores-doomsday-esconde-detalle-armadura-doctor-doom-que-pelicula-marvel-no-explica-era-muy-importante-historia",
+    "https://www.xatakaciencia.com/materiales/ingeniero-refugiado-construye-casas-desierto-argelia-transformando-6-000-botellas-plastico-sus-estructuras-resisten-tormentas-reducen-temperaturas-50-c",
+    "https://github.com/xraymemory/shrooms.md",
+    "https://www.espinof.com/actores-y-actrices/actor-peliculas-harry-potter-que-fue-despedido-acabo-pasando-ano-carcel-no-podemos-seguir-tolerandolo"
   ]
 }
