@@ -1,8 +1,27 @@
 {
-  "updatedAt": "2026-12-30T04:33:13.815Z",
+  "updatedAt": "2026-12-30T13:30:49.703Z",
   "provider": "Gemini",
   "model": "gemini-3.5-flash-lite",
   "items": [
+    {
+      "id": "ai-1798637449703-ghs71",
+      "cat": "Cine & TV",
+      "date": "2026-12-29T11:16:11.000Z",
+      "headline": "La visión pionera de Clint Eastwood sobre la televisión de pago en 1981",
+      "text": "Mucho antes del boom del streaming, en 1981, Clint Eastwood ya vaticinaba que la televisión de pago se convertiría en la máxima comodidad para las familias que no siempre podían permitirse pagar una niñera para ir al cine.",
+      "fullText": "Why is it so hard to buy things that work? (2022)",
+      "source": "Hacker News · Gemini",
+      "url": "https://danluu.com/nothing-works/",
+      "q": "¿Qué década señaló Clint Eastwood en 1981 como el auge de la comodidad hogareña gracias a la televisión de pago?",
+      "opts": [
+        "La década de 1980",
+        "La década de 1990",
+        "Los años 2000",
+        "Los años 70"
+      ],
+      "ans": 0,
+      "exp": "Eastwood hizo esta acertada predicción en 1981, valorando el impacto familiar de la televisión de pago."
+    },
     {
       "id": "ai-1798605193815-d41yt",
       "cat": "Tech",
@@ -2258,25 +2277,6 @@
       ],
       "ans": 0,
       "exp": "La IA agéntica se refiere a sistemas de inteligencia artificial capaces de planificar y ejecutar acciones de manera autónoma para cumplir objetivos complejos."
-    },
-    {
-      "id": "ai-1797753278632-o0non",
-      "cat": "IA",
-      "date": "2026-12-19T22:47:07.000Z",
-      "headline": "La EFF lanza una extensión para eliminar los resúmenes de IA en buscadores",
-      "text": "La Fundación Frontera Electrónica (EFF) ha lanzado una extensión de navegador gratuita para que los usuarios puedan eliminar por completo los resúmenes generados por inteligencia artificial en Google y Bing, exigiendo mayor control al usuario.",
-      "fullText": "Don't pay Claude API rates",
-      "source": "Hacker News · Gemini",
-      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-      "q": "¿Qué organización digital lanzó una extensión para eliminar los resúmenes de IA en Google y Bing?",
-      "opts": [
-        "EFF (Electronic Frontier Foundation)",
-        "Greenpeace",
-        "Amnesty International",
-        "Mozilla Foundation"
-      ],
-      "ans": 0,
-      "exp": "La EFF introdujo esta herramienta para dar la opción de desactivar los resúmenes automáticos de IA en los principales buscadores."
     }
   ],
   "seenUrls": [
@@ -2710,6 +2710,20 @@
     "https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601",
     "https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html",
     "https://www.assemblee-nationale.fr",
-    "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal"
+    "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
+    "https://danluu.com/nothing-works",
+    "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+    "https://www.espinof.com/actores-y-actrices/pelicula-ciencia-ficcion-que-enfrento-a-brad-pitt-su-director-fue-fracaso-taquilla-quentin-tarantino-le-hizo-critica-demoledora-como-certera",
+    "https://www.xatakaciencia.com/salud/dr-liu-zheng-experto-medicina-china-personas-longevas-mundo-no-que-todo-tiempo-estan-recibiendo-atencion-medica",
+    "https://www.muycomputerpro.com/2026/12/30/nuevas-brechas-seguridad-afectan-citrix-comunidad-ansible-galaxy-red-hat",
+    "https://arxiv.org/abs/2612.42643",
+    "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+    "https://www.espinof.com/criticas/meses-despues-su-exito-taquilla-primetime-se-ha-estrenado-sorpresa-prime-video-thriller-impresionante-como-prometia",
+    "https://www.xatakaciencia.com/psicologia/karl-deisseroth-neurocientifico-premio-nobel-medicina-2026-no-hay-bisturi-preciso-que-palabra-frase-bien-construida",
+    "https://www.muycomputerpro.com/2026/12/30/el-jefe-de-la-ia-de-meta-llama-estupidos-y-retrasados-a-los-humanos",
+    "https://www.adriankrebs.ch/blog/holiday-shutdowns",
+    "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+    "https://www.espinof.com/actores-y-actrices/clint-eastwood-1981-creo-que-television-pago-sera-maxima-comodidad-para-gente-que-tiene-familias-que-no-siempre-puede-permitirse-ninera-para-ir-al-cine",
+    "https://www.muycomputerpro.com/2026/12/30/proofpoint-cierra-compra-varonis-suma-capacidades-proteccion-dato"
   ]
 }
