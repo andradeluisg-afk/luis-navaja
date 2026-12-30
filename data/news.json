@@ -1,8 +1,65 @@
 {
-  "updatedAt": "2026-12-29T21:41:08.996Z",
+  "updatedAt": "2026-12-30T04:33:13.815Z",
   "provider": "Gemini",
   "model": "gemini-3.5-flash-lite",
   "items": [
+    {
+      "id": "ai-1798605193815-d41yt",
+      "cat": "Tech",
+      "date": "2026-12-29T23:33:38.000Z",
+      "headline": "El origen lúdico del código QR",
+      "text": "El ingeniero japonés creador del popular código QR se inspiró originalmente en los tableros y piezas del tradicional juego de estrategia Go mientras jugaba con su padre.",
+      "fullText": "Happy 17th Birthday to Krebsonsecurity.com",
+      "source": "Hacker News · Gemini",
+      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+      "q": "¿En qué juego de mesa clásico se inspiró el creador japonés del código QR?",
+      "opts": [
+        "Go",
+        "Ajedrez",
+        "Shogi",
+        "Mahjong"
+      ],
+      "ans": 0,
+      "exp": "El ingeniero ideó el sistema de matriz de puntos observando la disposición en el tablero del juego tradicional Go."
+    },
+    {
+      "id": "ai-1798605193815-rlkov",
+      "cat": "Tech",
+      "date": "2026-12-30T00:02:26.000Z",
+      "headline": "Sensores de radar económicos y paredes",
+      "text": "Hoy en día es posible adquirir un sensor de movimiento por radar de apenas 6 libras esterlinas capaz de detectar la presencia humana a través de una puerta cerrada.",
+      "fullText": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+      "source": "TechCrunch AI · Gemini",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "q": "¿Cuánto cuesta aproximadamente el sensor de radar capaz de detectar personas a través de puertas cerradas mencionado en recientes descubrimientos tecnológicos?",
+      "opts": [
+        "6 libras esterlinas",
+        "50 libras esterlinas",
+        "100 libras esterlinas",
+        "500 libras esterlinas"
+      ],
+      "ans": 0,
+      "exp": "Estos sensores de radar de bajo costo (6 £) abren nuevas posibilidades para la domótica y la seguridad gracias a su capacidad de atravesar obstáculos sólidos."
+    },
+    {
+      "id": "ai-1798605193815-xyjrb",
+      "cat": "Cine & TV",
+      "date": "2026-12-29T22:44:41.000Z",
+      "headline": "Corrección de IA en Netflix",
+      "text": "El estreno en streaming de 'Las nuevas desventuras de Cliff Booth' corrigió y reemplazó una polémica chapuza de inteligencia artificial generativa que había sido duramente criticada en su estreno limitado en cines.",
+      "fullText": "Alexandr Wang, chief AI officer of Meta, speaks at the Bloomberg Tech conference in San Francisco on June 4th, 2026. | Photo: Bloomberg via Getty Images\n\nAlexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times . In a recording obtained by the paper, he said, \"We're such retards. Humans are so stupid. AI is definitely going to be better at building businesses than humans.\"\n\nThe quotes have a different tone from the way Meta and Mark Zuckerberg have preferred to portray its AI goals in public . Recently, Zuckerberg wrote about entrepreneurship , for example , saying in his manifesto that \"everyone will have powerful …\n\nRead the full story at The Verge.",
+      "source": "The Verge AI · Gemini",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "q": "¿Qué producción en streaming corrigió errores de IA generativa tras recibir críticas en su paso por cines?",
+      "opts": [
+        "Las nuevas desventuras de Cliff Booth",
+        "Los Bridgerton",
+        "Érase una vez en... Hollywood",
+        "Stranger Things"
+      ],
+      "ans": 0,
+      "exp": "El spin-off centrado en Cliff Booth ajustó los elementos generados por IA que habían escandalizado a los espectadores en la gran pantalla."
+    },
     {
       "id": "ai-1798580468996-f11o6",
       "cat": "Ciberseguridad",
@@ -2220,63 +2277,6 @@
       ],
       "ans": 0,
       "exp": "La EFF introdujo esta herramienta para dar la opción de desactivar los resúmenes automáticos de IA en los principales buscadores."
-    },
-    {
-      "id": "ai-1797753278632-pytyb",
-      "cat": "IA",
-      "date": "2026-12-18T22:19:44.000Z",
-      "headline": "El choque entre la cautela de Anthropic y las apuestas de Wall Street",
-      "text": "Mientras Anthropic y diversos investigadores de seguridad reclaman frenar y regular el desarrollo de modelos de IA cada vez más potentes, Wall Street proyecta ingresos de billones de dólares y presiona por acelerar su comercialización.",
-      "fullText": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
-      "source": "TechCrunch AI · Gemini",
-      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-      "q": "¿Qué sector financiero presiona para acelerar el desarrollo de la IA a pesar de las peticiones de cautela de sus creadores?",
-      "opts": [
-        "Wall Street",
-        "El Banco Mundial",
-        "El Fondo Monetario Internacional",
-        "La Reserva Federal exclusiva"
-      ],
-      "ans": 0,
-      "exp": "Wall Street proyecta enormes ingresos económicos con la IA, chocando directamente con las peticiones de los investigadores de frenar el ritmo de desarrollo por seguridad."
-    },
-    {
-      "id": "ai-1797753278632-332nr",
-      "cat": "Tech",
-      "date": "2026-12-19T13:00:00.000Z",
-      "headline": "Expansión del control por voz avanzado de ChatGPT a computadoras Windows",
-      "text": "OpenAI ha lanzado su modo de control por voz avanzado (Skydive) para la aplicación de escritorio de ChatGPT en Windows, ampliando además el acceso a planes de suscripción más económicos.",
-      "fullText": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge -iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage .)\n\nThis week, I've been reading about Mira Murati and AI computers and professional stone skimmers , watching Gary Gulman's excellent new stand-up special , becoming surprisingly emotional at an XKCD comic , turning my Xteink reader into an MP3 player with Crossfade , listening to ProPublica's excellent Paper Trail podcast, wondering how in the world to pronounce Arqorem , and once again getting dangerously close to buying an iPhone Duo .\n\nRead the full story at The Verge.",
-      "source": "The Verge AI · Gemini",
-      "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
-      "q": "¿Para qué sistema operativo de escritorio lanzó OpenAI recientemente su modo de control por voz avanzado tras llegar a macOS?",
-      "opts": [
-        "Windows",
-        "Linux",
-        "ChromeOS",
-        "Ubuntu"
-      ],
-      "ans": 0,
-      "exp": "Tras estrenarse en macOS, la función de voz avanzada llegó a la aplicación de escritorio de ChatGPT para Windows."
-    },
-    {
-      "id": "ai-1797753278632-tttqx",
-      "cat": "Cine & TV",
-      "date": "2026-12-19T19:01:08.000Z",
-      "headline": "Skydance prepara adaptaciones cinematográficas de grandes franquicias de videojuegos",
-      "text": "En su apuesta por llevar exitosas franquicias del entretenimiento interactivo al cine y la televisión, Skydance ha puesto en marcha las esperadas adaptaciones de las sagas de videojuegos 'Halo' y 'Warcraft'.",
-      "fullText": "Andy Serkis acaba de estrenar película como director, 'Desmadre en la granja' , pero es innegable que la mayoría del público lo que está esperando es 'El señor de los anillos: La caza de Gollum' , la nueva entrega de la franquicia basada en unos párrafos escritos por JRR Tolkien y que se estrenará el 16 de diciembre de 2027, compitiendo, salvo esperables atrasos, con 'Vengadores: Secret Wars' .\n\nPor supuesto, en la entrevista que me concedió esta semana tenía que preguntarle sobre ella, a sabiendas de que no me iba a decir nada específico. Pero oye, este pequeño tessssoro que nos llevamos.\n\nUna película para gobernarlas a todas\n\nRandy Meeks (Espinof): Tengo que preguntar esto, sabes que iba a llegar... Ahora estás en la posproducción de 'El Señor de los Anillos: La caza de Gollum'. ¿Cómo te sientes tras lanzar el primer avance y ver la reacción del público?\n\nAndy Serkis: Es emocionante saber que hay tanta gente realmente entusiasmada con la película. Es encantador saber que la base de fanáticos es tan positiva al respecto. Estamos justo en medio del montaje en este momento, así que es un momento muy interesante y emocionante. Espero que esta historia resuene, y tengo la esperanza de que así sea.\n\nAndy Serkis, director de 'Desmadre en la granja': \"Esta película ha causado un debate enorme y mucha gente la odia, pero Orwell no escribió el libro para ser amado\"\n\nRM: Por definición, cada película o serie de 'El Señor de los Anillos' que se haga a partir de ahora va a tener cierto grado de inventiva. ¿Cómo logras el equilibrio adecuado con 'La caza de Gollum' para que sintamos que proviene directamente de la prosa de Tolkien sin caer en el fanfiction ?\n\nAS: Trabajamos muy de cerca con el Tolkien Estate en todo nuestro material, muy de cerca, en verdad. La forma en que la Tierra Media de Peter Jackson se concibió siempre ha consistido en honrar el material original todo lo posible. Obviamente, si estás interpretando una obra literaria para la pantalla tiene que haber un toma y daca , pero no creo que encuentres a un equipo de cineastas más leal a Tolkien que quienes crearon la franquicia original y quienes han sido los guionistas de esto.",
-      "source": "Espinof · Gemini",
-      "url": "https://www.espinof.com/entrevistas/andy-serkis-senor-anillos-caza-gollum-su-fidelidad-a-tolkien-estas-interpretando-obra-literaria-tiene-que-haber-toma-daca",
-      "q": "¿Qué dos reconocidas franquicias de videojuegos adaptará Skydance al cine y la televisión?",
-      "opts": [
-        "Halo y Warcraft",
-        "Zelda y Mario Bros",
-        "God of War y Fortnite",
-        "Call of Duty y Battlefield"
-      ],
-      "ans": 0,
-      "exp": "Skydance continúa expandiendo las adaptaciones de videojuegos a la gran y pequeña pantalla con 'Halo' y 'Warcraft'."
     }
   ],
   "seenUrls": [
@@ -2696,6 +2696,20 @@
     "https://www.muycomputerpro.com/2026/12/29/aire-compra-mast-storage-para-crecer-en-ciberseguridad-para-pymes",
     "https://www.openwall.com/lists/oss-security/2026/12/29/9",
     "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027",
-    "https://www.espinof.com/listas/mejores-planos-2026"
+    "https://www.espinof.com/listas/mejores-planos-2026",
+    "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com",
+    "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture",
+    "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+    "https://www.espinof.com/netflix/estreno-nuevas-desventuras-cliff-booth-netflix-ha-arreglado-sus-chapuzas-ia-generativa-flagrantes",
+    "https://www.muycomputerpro.com/2026/12/29/brecha-seguridad-mistral-ai-pide-cambiar-contrasenas",
+    "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+    "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026",
+    "https://www.espinof.com/netflix/bridgerton-historia-amor-pausada-temporada-5-francesca-michaela-protagonizando-anhelo-intenso-desgarrador",
+    "https://hkattelu.com/blog/why-is-everyone-making-the-same-game",
+    "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
+    "https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601",
+    "https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html",
+    "https://www.assemblee-nationale.fr",
+    "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal"
   ]
 }
