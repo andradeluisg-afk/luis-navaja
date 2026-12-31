@@ -1,8 +1,65 @@
 {
-  "updatedAt": "2026-12-30T21:00:11.080Z",
+  "updatedAt": "2026-12-31T01:35:12.031Z",
   "provider": "Gemini",
   "model": "gemini-3.5-flash-lite",
   "items": [
+    {
+      "id": "ai-1798680912031-ccsy8",
+      "cat": "Cine & TV",
+      "date": "2026-12-30T22:47:32.000Z",
+      "headline": "El mapa de continuidad de Marvel Studios tras 18 años",
+      "text": "Tras 18 años y decenas de películas y series desde el estreno de 'Iron Man' en 2008, Marvel Studios finalmente está desarrollando un 'Canon Map' oficial para ordenar la compleja continuidad de su universo cinematográfico.",
+      "fullText": "NIST – Cryptographic Algorithm Transitions",
+      "source": "Hacker News · Gemini",
+      "url": "https://csrc.nist.gov/projects/crypto-transitions",
+      "q": "¿En qué año se estrenó 'Iron Man', la película que dio inicio al Universo Cinematográfico de Marvel?",
+      "opts": [
+        "2008",
+        "2005",
+        "2010",
+        "2003"
+      ],
+      "ans": 0,
+      "exp": "'Iron Man' se estrenó en cines en 2008, marcando el inicio del exitoso Universo Cinematográfico de Marvel (MCU)."
+    },
+    {
+      "id": "ai-1798680912031-49i2c",
+      "cat": "Tech",
+      "date": "2026-12-30T23:28:39.000Z",
+      "headline": "Windows NT ejecutándose en una PlayStation 2",
+      "text": "Demostrando los límites de la ingeniería inversa y la adaptabilidad del hardware clásico, entusiastas de la tecnología han logrado ejecutar el sistema operativo Windows NT en una consola PlayStation 2.",
+      "fullText": "Uno podría llegar a pensar que, después de casi veinte años de Universo Cinematográfico de Marvel —recordemos que 'Iron Man' se estrenó en un ya lejanísimo 2008—, Kevin Feige y su equipo de Marvel Studios habrían diseñado algún tipo de guía para que sus guionistas pudiesen tener acceso a todos los detalles de una trama horizontal interconectada y cada vez más vasta y difícil de gestionar.\n\nPues bien, en la Meca del cine, a veces el pensamiento lógico no es el prioritario, porque según ha explicado el mandamás del MCU en el podcast 'HUGE Conversations' , ha sido en pleno 2026 cuando la compañía ha empezado a desarrollar un sistema que, usando \"varias tecnologías\", permitirá \"consultar cualquier cosa en cualquier momento\" a sus escribas . A la pregunta de Cleo Abram, \"¿Hay un mapa? ¿Un cuaderno? ¿Una plataforma de software?\", Feige ha contestado lo siguiente.\n\nParte de eso ya existe gracias a las publicaciones, [pero] se están combinando varias tecnologías [para crear una biblioteca completa de tramas]. El sueño es poder hacer eso, recuperar, acceder y consultar cualquier cosa en cualquier momento, y nos estamos acercando a ello. Se llama Canon Map, y estamos trabajando en ello.\n\nLas 8 películas de Marvel más aclamadas por la crítica\n\nEl director de Marvel Studios continuó así su explicación , dejando caer que los reinicios son inevitables después de largas temporadas de continuidad narrativa.\n\nLa verdad es que, durante 65 de los 85 años de historia de Marvel, toda esa narrativa se desarrolló en los cómics, y publicaron 50 o 60 historias cada mes durante 85 años. Esa es la historia de ficción más longeva. Y, como sabrán los aficionados al cómic, esa continuidad puede descontrolarse, y entonces se lleva a cabo un gran reinicio.\n\nTanto DC como Marvel lo hacen. Dicen: “Vaya, esto es demasiado complicado. Vale, tenemos que simplificarlo”. Y de ahí surgen algunas tramas geniales. También surgen otras que no lo son tanto, pero se siguen contando nuevas historias. Eso es lo que resulta tan emocionante de los cómics.\n\nPara Feige, la interconexión de las películas del MCU es al mismo tiempo \"un don y una maldición\": \"Es lo que hace que la gente se pregunte: “Oh, ¿tengo que prepararme demasiado?”. Pero también es, con diferencia, lo que más entusiasma al público\". Con 'Vengadores: Doomsday' ha quedado claro que, por muy caótica e incoherente que sea esta narración compartida a largo plazo , su tirón sigue siendo indiscutible.",
+      "source": "Espinof · Gemini",
+      "url": "https://www.espinof.com/directores-y-guionistas/18-anos-mcu-marvel-studios-esta-desarrollando-canon-map-herramienta-que-deberia-haber-estado-ahi-primer-momento",
+      "q": "¿Cuál es la consola de Sony en la cual entusiastas lograron ejecutar el sistema operativo Windows NT?",
+      "opts": [
+        "PlayStation 2",
+        "PlayStation 3",
+        "PlayStation Portable",
+        "PlayStation 1"
+      ],
+      "ans": 0,
+      "exp": "El logro técnico consistió en hacer funcionar Windows NT precisamente en el hardware clásico de la PlayStation 2."
+    },
+    {
+      "id": "ai-1798680912031-jwgbe",
+      "cat": "Ciencia",
+      "date": "2026-12-30T22:09:49.000Z",
+      "headline": "La disminución nutricional de los vegetales en 60 años",
+      "text": "Diversos análisis y estudios recientes apuntan a que los vegetales que consumimos hoy en día pueden llegar a ser hasta la mitad de nutritivos en comparación con los que se cosechaban hace 60 años.",
+      "fullText": "BBB(3, 3) > 10 ↑↑↑ 3",
+      "source": "Hacker News · Gemini",
+      "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
+      "q": "Según estudios recientes sobre agricultura y nutrición, ¿cómo se comparan los vegetales actuales con los de hace 60 años en términos nutricionales?",
+      "opts": [
+        "Son aproximadamente la mitad de nutritivos",
+        "Tienen el doble de nutrientes",
+        "Mantienen exactamente la misma composición",
+        "Carecen por completo de vitaminas"
+      ],
+      "ans": 0,
+      "exp": "Los datos sugieren que debido a prácticas agrícolas intensivas y cambios en los suelos, el contenido nutricional de los vegetales actuales se ha reducido significativamente a la mitad."
+    },
     {
       "id": "ai-1798664411080-0ujx4",
       "cat": "Cine & TV",
@@ -2220,63 +2277,6 @@
       ],
       "ans": 0,
       "exp": "Martin Casado se volcó tanto en la IA que construyó un entorno persistente en su hogar inspirado directamente en 'Westworld'."
-    },
-    {
-      "id": "ai-1797793911392-5fnxs",
-      "cat": "Ciencia",
-      "date": "2026-12-20T17:01:10.000Z",
-      "headline": "La ventana cerebral ideal para aprender idiomas",
-      "text": "Según el neurocientífico David Bueno, el cerebro humano mantiene una atención óptima y natural para la adquisición y correcta pronunciación de los idiomas desde los seis meses hasta los cinco años de edad.",
-      "fullText": "Durante años, hemos repetido una idea tranquilizadora sobre cuánto vivimos: que los genes explican apenas entre un 20% y un 25% de las diferencias en la duración de la vida de unas personas y otras, y que casi todo lo demás depende de lo que comemos, nos movemos o respiramos. Sin embargo, esa cifra nacía de estimaciones antiguas que mezclaban cosas muy distintas.\n\nUn estudio del Instituto Weizmann de Ciencias, liderado por el doctorando de física Ben Shenhar y con el biólogo de sistemas Uri Alon como autor sénior, publicado en la revista Science sobre heredabilidad de la longevidad intrínseca el 29 de enero de 2026, sostiene que hemos subestimado de forma notable el peso del ADN. Al corregir factores de confusión y separar el desgaste biológico interno de las causas externas, la heredabilidad de la longevidad intrínseca humana ronda el 55%.\n\nQué dicen los centenarios famosos sobre cómo llegar a los 100 años y qué opina la ciencia de sus trucos\n\nLa heredabilidad mide qué parte de las diferencias entre las personas de una población, en un entorno y en una época concretos, se debe a diferencias genéticas. Los estudios clásicos de los años noventa analizaban cohortes de gemelos, sobre todo daneses y suecos, tratando la mortalidad como un bloque único. Si uno de los gemelos moría por un accidente de tráfico a los treinta años y el otro alcanzaba los noventa con un cáncer, el análisis estadístico registraba una distancia enorme entre ambos y atribuía poco papel a la genética.\n\nEl equipo de Shenhar y Alon aborda este problema separando dos conceptos que solían ir juntos. Por un lado está la mortalidad extrínseca, vinculada a factores externos y aleatorios como accidentes, infecciones, pandemias o guerras; por otro, la mortalidad intrínseca, asociada al envejecimiento biológico y al deterioro interno del organismo con el paso del tiempo. Cuando el modelo matemático descuenta ese ruido extrínseco, la correlación genética sube con claridad.\n\nLos autores no se limitaron a una simulación teórica, sino que contrastaron sus modelos con registros históricos y familiares. Reanalizaron los gemelos daneses nacidos entre 1870 y 1900, cuando la mortalidad externa pesaba mucho más, y comprobaron su predicción con gemelos suecos nacidos entre 1900 y 1935: la mortalidad extrínseca se redujo a un tercio y, sin corregirla, la heredabilidad estimada se duplicó. Incluyeron además, por primera vez en este contexto, gemelos criados por separado, y añadieron 2.092 hermanos de centenarios estadounidenses, de 444 familias, para comprobar que el resultado, en torno al 50%, no es exclusivo de las cohortes escandinavas.\n\nTres hermanas brasileñas tienen más de 100 años, igual que su madre: la ciencia está estudiando sus hábitos y genética para dar con su secreto\n\nEl estudio no reparte la otra mitad de la variación. Los autores la atribuyen al entorno (hábitos de vida incluidos), al azar biológico y a otros efectos genéticos, y no calculan cuánto aporta cada uno.",
-      "source": "Xataka Ciencia · Gemini",
-      "url": "https://www.xatakaciencia.com/salud/hemos-estado-midiendo-mal-muerte-ciencia-cree-nuestra-fecha-caducidad-biologica-hereditaria-que-creiamos",
-      "q": "Según la neurociencia, ¿hasta qué edad el cerebro está especialmente atento para aprender idiomas con facilidad?",
-      "opts": [
-        "Cinco años",
-        "Diez años",
-        "Doce años",
-        "Tres años"
-      ],
-      "ans": 0,
-      "exp": "El neurocientífico David Bueno señala que la ventana clave va desde los seis meses hasta los cinco años."
-    },
-    {
-      "id": "ai-1797793911392-cc12e",
-      "cat": "Tech",
-      "date": "2026-12-18T14:51:24.000Z",
-      "headline": "El Bluetooth se prepara para transmitir video en sus próximas versiones",
-      "text": "La popular tecnología de comunicación inalámbrica Bluetooth se está actualizando para permitir próximamente la transmisión directa de video entre dispositivos, superando sus limitaciones históricas de ancho de banda.",
-      "fullText": "Mistral 5 Architecture Notes",
-      "source": "Hacker News · Gemini",
-      "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
-      "q": "¿Qué capacidad completamente nueva sumarán las próximas versiones de Bluetooth según los desarrollos tecnológicos?",
-      "opts": [
-        "Transmitir video",
-        "Conectarse a satélites órbita baja",
-        "Cargar baterías a distancia",
-        "Traducir voz en 50 idiomas sin internet"
-      ],
-      "ans": 0,
-      "exp": "Las próximas iteraciones de Bluetooth incorporarán la capacidad de transmitir video de manera inalámbrica."
-    },
-    {
-      "id": "ai-1797778804867-bhs56",
-      "cat": "IA",
-      "date": "2026-12-20T12:37:23.000Z",
-      "headline": "OpenAI resuelve un Problema del Milenio",
-      "text": "OpenAI ha anunciado que su tecnología ha logrado resolver uno de los problemas matemáticos más complejos y prestigiosos del mundo conocidos como los Problemas del Milenio, un desafío que había desafiado a las mejores mentes matemáticas durante décadas.",
-      "fullText": "Block Anthropic traffic from your websites",
-      "source": "Hacker News · Gemini",
-      "url": "https://github.com/LEXUGE/robotic",
-      "q": "¿Cómo se denominan los famosos y complejos problemas matemáticos a los que pertenece el desafío que OpenAI afirma haber resuelto?",
-      "opts": [
-        "Problemas del Milenio",
-        "Teoremas de Turing",
-        "Conjeturas de Leibniz",
-        "Ecuaciones del Infinito"
-      ],
-      "ans": 0,
-      "exp": "Los Problemas del Milenio son siete problemas matemáticos muy complejos seleccionados por el Instituto Matemático Clay en el año 2000."
     }
   ],
   "seenUrls": [
@@ -2738,6 +2738,18 @@
     "https://www.espinof.com/estrenos/vengadores-doomsday-esconde-detalle-armadura-doctor-doom-que-pelicula-marvel-no-explica-era-muy-importante-historia",
     "https://www.xatakaciencia.com/materiales/ingeniero-refugiado-construye-casas-desierto-argelia-transformando-6-000-botellas-plastico-sus-estructuras-resisten-tormentas-reducen-temperaturas-50-c",
     "https://github.com/xraymemory/shrooms.md",
-    "https://www.espinof.com/actores-y-actrices/actor-peliculas-harry-potter-que-fue-despedido-acabo-pasando-ano-carcel-no-podemos-seguir-tolerandolo"
+    "https://www.espinof.com/actores-y-actrices/actor-peliculas-harry-potter-que-fue-despedido-acabo-pasando-ano-carcel-no-podemos-seguir-tolerandolo",
+    "https://csrc.nist.gov/projects/crypto-transitions",
+    "https://www.espinof.com/directores-y-guionistas/18-anos-mcu-marvel-studios-esta-desarrollando-canon-map-herramienta-que-deberia-haber-estado-ahi-primer-momento",
+    "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
+    "https://www.espinof.com/actores-y-actrices/madre-seth-rogen-sale-a-defender-a-su-hijo-redes-sociales-despues-que-autora-joyce-carol-oates-se-meta-su-fisico-no-eres-buena-persona",
+    "https://www.metzdowd.com/pipermail/cryptography/2026-december/039869.html",
+    "https://xeiaso.net/blog/2026/anubis-steam-deck",
+    "https://chuck.is/usb-c",
+    "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
+    "https://blog.ofdisorder.de/blogs/006.html",
+    "https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote",
+    "https://rgsilva.com/blog/ps2-nt",
+    "https://computerplease.dev"
   ]
 }
