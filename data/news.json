@@ -1,8 +1,84 @@
 {
-  "updatedAt": "2026-12-31T01:35:12.031Z",
+  "updatedAt": "2026-12-31T10:02:50.112Z",
   "provider": "Gemini",
   "model": "gemini-3.5-flash-lite",
   "items": [
+    {
+      "id": "ai-1798711370112-o912e",
+      "cat": "Cine & TV",
+      "date": "2026-12-31T08:50:46.000Z",
+      "headline": "Comentarios en vivo de los hermanos Russo en cines para 'Vengadores: Doomsday'",
+      "text": "Los hermanos Russo harán historia en Marvel Studios al ofrecer una versión exclusiva de 'Vengadores: Doomsday' con comentarios en voz en off de los directores que se podrán escuchar directamente en las salas de cine.",
+      "fullText": "Claude Sift Beacon Evidence",
+      "source": "Hacker News · Gemini",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "q": "¿Qué hito histórico realizarán los hermanos Russo con la película 'Vengadores: Doomsday' en las salas de cine?",
+      "opts": [
+        "Ofrecer un comentario en voz en off de los directores escuchable en la misma sala",
+        "Estrenar la película simultáneamente en 100 países",
+        "Reemplazar por completo los diálogos de los actores principales",
+        "Transmitir la película en formato de realidad virtual 360 grados"
+      ],
+      "ans": 0,
+      "exp": "Por primera vez en la historia de Marvel, los directores incluirán comentarios de audio exclusivos reproducidos en cines como agradecimiento a los fans."
+    },
+    {
+      "id": "ai-1798711370112-eak2i",
+      "cat": "Ciencia",
+      "date": "2026-12-31T09:00:52.000Z",
+      "headline": "La célebre frase neurocientífica de Santiago Ramón y Cajal sobre la plasticidad cerebral",
+      "text": "El premio Nobel de Medicina Santiago Ramón y Cajal ya vislumbraba la plasticidad cerebral en el siglo XIX al afirmar que todo hombre puede ser, si se lo propone, escultor de su propio cerebro.",
+      "fullText": "Los hermanos Russo han encontrado una forma de acercar todavía más ' Vengadores: Doomsday ' a sus fans. Por primera vez en la historia de Marvel Studios, los directores ofrecerán un comentario en voz en off que podrá escucharse en las propias salas de cine, sin necesidad de esperar al lanzamiento de la película en formato doméstico.\n\nLa iniciativa permitirá descubrir algunos de los secretos del rodaje , las decisiones creativas y los detalles que quizá pasaron desapercibidos durante el primer visionado.\n\nEl comentario de los directores estará disponible a partir del viernes y será gratuito a través de TheaterEars . La aplicación permite escuchar la pista sincronizada con la película desde el móvil, por lo que los espectadores podrán disfrutar de las explicaciones de los cineastas durante cualquier sesión en la que se proyecte.\n\nEl servicio incluye anuncios al abrir la aplicación y descargar el audio, pero no durante la película. También existe una suscripción mensual de 2,99 dólares y aún queda por ver cómo se traduce esto en España .\n\nHe visto 'Vengadores: Doomsday' y, en realidad, yo me lo he pasado pipa con lo último de Marvel. Solo hace falta ir al cine con cero expectativas y una bolsa de chucherías\n\n\"Los fans de Marvel son el público más apasionado del mundo. Llevan años con estos personajes y se fijan en todo. Este comentario es nuestra forma de agradecérselo. Nos sentamos en el cine con los fans, les explicamos las decisiones que hay detrás de la película y les señalamos algunos detalles ocultos que quizás se les escaparon la primera vez\".\n\nLa iniciativa es una novedad para Marvel Studios, ya que nunca antes había ofrecido los comentarios de sus directores en las salas meses antes de la llegada de la película al mercado doméstico.\n\nPor el momento, no está claro si esta grabación también se incluirá en la edición para ver en casa o si los hermanos Russo prepararán un comentario diferente para esa versión.",
+      "source": "Espinof · Gemini",
+      "url": "https://www.espinof.com/estrenos/hermanos-russo-haran-historia-marvel-version-exclusiva-vengadores-doomsday-nuestra-forma-agradecerselo-a-fans",
+      "q": "¿Qué científico y premio Nobel español afirmó que 'todo hombre puede ser, si se lo propone, escultor de su propio cerebro'?",
+      "opts": [
+        "Santiago Ramón y Cajal",
+        "Severo Ochoa",
+        "Gregorio Marañón",
+        "Jaime Ferrán y Clúa"
+      ],
+      "ans": 0,
+      "exp": "Ramón y Cajal, padre de la neurociencia moderna, reflexionó de esta manera sobre la capacidad de modificación y aprendizaje del sistema nervioso."
+    },
+    {
+      "id": "ai-1798711370112-5gef2",
+      "cat": "Ciencia",
+      "date": "2026-12-31T09:00:51.000Z",
+      "headline": "La razón geométrica por la cual las tapas de alcantarilla son redondas",
+      "text": "Las tapas de las alcantarillas son circulares porque el círculo es la única figura geométrica bidimensional regular cuya cuerda tiene siempre el mismo diámetro, evitando así que la tapa pueda colarse y caer dentro del propio pozo.",
+      "fullText": "En 1880, un médico recién salido de las aulas, Santiago Ramón y Cajal, anunció en Zaragoza que iba a publicar un trabajo experimental sobre la inflamación. Uno de sus profesores no daba crédito: \"Pero ¡quién es Cajal para atreverse a juzgar los trabajos de los sabios!\". Dieciocho años después, aquel novato ya tenía prestigio internacional y dejó escrita en un prólogo una idea que servía también a quien se viera lejos del genio: \"todo hombre puede ser, si se lo propone, escultor de su propio cerebro\".\n\nCajal firmó aquel prólogo el 20 de diciembre de 1898, a los 46 años, diez días después del Tratado de París que certificó la pérdida de las últimas grandes colonias. Acompañaba una edición que el doctor Lluria costeó para regalarla a los estudiantes, ampliación de su discurso de ingreso en la Real Academia de Ciencias Exactas, Físicas y Naturales. Es el libro conocido como 'Reglas y consejos sobre investigación científica', y su prólogo original puede leerse entero .\n\nLos expertos lo tienen claro: \"El cerebro está atento a aprender idiomas desde los seis meses a los cinco años\"\n\nEl ambiente en el que empezó no ayudaba. Cajal recordaba que en 1880 reinaban en las aulas la rutina y \"la servidumbre mental al extranjero\", y que el profesor del exabrupto era una de las cabezas más modernas de su facultad. Aun así, aquel hombre creía que los hallazgos científicos eran dones del cielo reservados a unos pocos privilegiados de Francia, Inglaterra, Alemania e Italia. De estudiante, Cajal ya echaba de menos nombres españoles en los tratados franceses de anatomía y fisiología, y paseando junto al Ebro se prometió ser uno de los anatómicos que a España le faltaban.\n\nCuando algunos lectores le advirtieron de que daba demasiada importancia a la disciplina de la voluntad y poca al talento, Cajal no negó que este pesara. Admitió que los grandes iniciadores de la ciencia tenían capacidades a las que los trabajadores modestos no llegarían nunca. Su defensa era que cualquiera con un entendimiento normal y ganas de destacar tenía mucho campo por delante, y que incluso el peor dotado podía dar una buena cosecha, como las tierras pobres pero bien cultivadas y abonadas.\n\nMarkel, 20 años, pescadero de Getxo: \"Los jóvenes compran bandejas de salmón en Mercadona porque no saben comprar pescado\"\n\nSe puso a sí mismo como prueba. Contó que en el bachillerato fue uno de los alumnos \"más indóciles, turbulentos y desaplicados\" y que en Medicina, en Zaragoza, no pasó de mediano: en una clase de apenas cuarenta había al menos diez o doce que le superaban en inteligencia, memoria, imaginación o palabra. Se reconocía, eso sí, una \"petulante independencia de juicio\". Y resumió su receta en dos palabras, trabajo y perseverancia .\n\nLa voluntad tampoco lo arreglaba todo. Por desconocer la bibliografía (no siempre por falta de diligencia, también de dinero) y no tener quien lo guiara, más de una vez descubrió hechos anatómicos ya publicados en idiomas que no leía. Su \"triste y enervadora soledad\" le hizo además abandonar trabajos cuando empezaba a asomar una idea nueva. En 1898 celebraba que los investigadores españoles estuvieran menos aislados, y en la edición de 1912 añadió un capítulo sobre el papel de instituciones como la Junta de Pensiones y Ampliación de Estudios en el Extranjero.",
+      "source": "Xataka Ciencia · Gemini",
+      "url": "https://www.xatakaciencia.com/psicologia/reflexion-santiago-ramon-cajal-premio-nobel-medicina-todo-hombre-puede-ser-se-propone-escultor-su-propio-cerebro",
+      "q": "¿Cuál es la razón matemática principal por la cual las tapas de las alcantarillas son redondas?",
+      "opts": [
+        "Es la única figura geométrica cuya tapa no puede colarse ni caer dentro de sí misma",
+        "Es la forma más económica de fabricar hierro fundido",
+        "Permite que el agua de lluvia resbale más rápido hacia los bordes",
+        "Facilita que una sola persona pueda transportarla rodándola con facilidad"
+      ],
+      "ans": 0,
+      "exp": "Al ser redondas, la tapa tiene un diámetro constante en cualquier dirección, impidiendo que caiga al vacío sin importar cómo se gire."
+    },
+    {
+      "id": "ai-1798711370112-cvd9q",
+      "cat": "Ciberseguridad",
+      "date": "2026-12-31T09:42:04.000Z",
+      "headline": "Nuevas técnicas de ciberdelincuencia ocultan 'skimmers' en imágenes invisibles de 1 píxel",
+      "text": "Ciberdelincuentes han logrado camuflar códigos maliciosos de robo de tarjetas (card skimmers) dentro de iconos web utilizando imágenes invisibles de tan solo un píxel.",
+      "fullText": "ARTEX attacks and how to stop them",
+      "source": "Hacker News · Gemini",
+      "url": "https://stopartex.com/ttps",
+      "q": "¿De qué manera ingeniosa ocultan los atacantes modernos algunos 'card skimmers' en sitios web comprometidos?",
+      "opts": [
+        "Dentro de un icono camuflados como una imagen invisible de 1 píxel",
+        "En el código fuente de los videos en streaming en alta definición",
+        "Modificando el certificado SSL del navegador del usuario",
+        "A través de fuentes tipográficas descargadas por CSS"
+      ],
+      "ans": 0,
+      "exp": "Los atacantes esconden el código malicioso en elementos gráficos minúsculos para pasar desapercibidos ante auditorías superficiales de seguridad web."
+    },
     {
       "id": "ai-1798680912031-ccsy8",
       "cat": "Cine & TV",
@@ -2201,82 +2277,6 @@
       ],
       "ans": 0,
       "exp": "El reporte destacó que el ritmo de las vulnerabilidades se multiplicó por 32, evidenciando un aumento exponencial en los ataques."
-    },
-    {
-      "id": "ai-1797811508617-ms29m",
-      "cat": "Tech",
-      "date": "2026-12-17T14:00:17.000Z",
-      "headline": "El daño silencioso de los rayos cósmicos en las cámaras espaciales",
-      "text": "Las cámaras instaladas en el espacio exterior sufren daños y alteraciones constantes en sus sensores debido al impacto directo de los rayos cósmicos que viajan por el universo.",
-      "fullText": "The Load Choker: An Australian Invention That Makes Tie-Down Faster and Safer",
-      "source": "Hacker News · Gemini",
-      "url": "https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer",
-      "q": "¿Qué elemento del espacio exterior causa daños físicos y alteraciones en las cámaras de las naves espaciales?",
-      "opts": [
-        "Los rayos cósmicos",
-        "El viento solar térmico",
-        "Los asteroides microscópicos",
-        "La radiación ultravioleta de la Luna"
-      ],
-      "ans": 0,
-      "exp": "Los rayos cósmicos alteran los píxeles y deterioran gradualmente los sensores de imagen utilizados en misiones espaciales."
-    },
-    {
-      "id": "ai-1797793911392-09ri8",
-      "cat": "Cine & TV",
-      "date": "2026-12-20T18:22:56.000Z",
-      "headline": "Timothée Chalamet pide regulaciones para la IA en Saturday Night Live",
-      "text": "Tras su paso como anfitrión en 'Saturday Night Live', el actor Timothée Chalamet aprovechó las pantallas para lanzar un llamado urgente a la industria tecnológica exigiendo mayores barreras de seguridad frente al avance de la inteligencia artificial.",
-      "fullText": "3FS: High Performance Distributed Filesystem",
-      "source": "Hacker News · Gemini",
-      "url": "https://github.com/deepseek-ai/3fs",
-      "q": "¿Qué actor cerró su participación en Saturday Night Live exigiendo protecciones y límites frente a la IA?",
-      "opts": [
-        "Timothée Chalamet",
-        "Tom Holland",
-        "Ryan Reynolds",
-        "Pedro Pascal"
-      ],
-      "ans": 0,
-      "exp": "Timothée Chalamet cerró su cuarta aparición como anfitrión en SNL con un claro mensaje pidiendo guardarraíles para la industria de la IA."
-    },
-    {
-      "id": "ai-1797793911392-89sii",
-      "cat": "Ciencia",
-      "date": "2026-12-20T17:26:34.000Z",
-      "headline": "La genética influye mucho más en la longevidad de lo que se pensaba",
-      "text": "Durante años se creyó que la genética explicaba apenas un cuarto de nuestra esperanza de vida, pero nuevos estudios sugieren que nuestra fecha de caducidad biológica es mucho más hereditaria de lo que estimaban las viejas mediciones.",
-      "fullText": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
-      "source": "TechCrunch AI · Gemini",
-      "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
-      "q": "Según nuevas investigaciones científicas citadas, ¿qué aspecto sobre la duración de la vida está cambiando?",
-      "opts": [
-        "Se cree que es mucho más hereditaria de lo estimado",
-        "Se ha demostrado que la dieta es el 90% del factor",
-        "La genética ya no importa en absoluto",
-        "El entorno urbano define el 100% de la salud"
-      ],
-      "ans": 0,
-      "exp": "La ciencia actual está recalculando el peso de la genética frente a los factores ambientales en nuestra fecha de caducidad biológica."
-    },
-    {
-      "id": "ai-1797793911392-rpnmw",
-      "cat": "IA",
-      "date": "2026-12-20T19:01:13.000Z",
-      "headline": "Inversores de capital de riesgo construyen mundos al estilo 'Westworld'",
-      "text": "El inversor Martin Casado está tan volcado en la inteligencia artificial que transformó su propia casa para que sea gestionada por un sistema de IA inspirado en la clásica premisa de ciencia ficción 'Westworld'.",
-      "fullText": "Tras años en desarrollo, finalmente Andy Serkis ha conseguido estrenar su propia adaptación de 'Rebelión en la granja' de George Orwe ll . Aunque en España nos ha llegado con el nombre de ' Desmadre en la granja ', que ya adelanta que la sátira original se ha rebajado bastante para acercar la historia al público infantil.\n\nUn repaso al clásico literario que intenta actualizarlo de cara al siglo XXI, pero que creo que tiene más de un agujero de guion y hay un detalle que me lleva molestando desde que vi la película.\n\nHay muchas cosas que no terminan de cuadrar con 'Desmadre en la granja '. En realidad no se trata tanto de entrar o no al juego que propone, porque que los cerdos que hablan con humanos, utilice smartphones o incluso conduzcan no me molesta tanto. El que todos los personajes estén atrapados en una especie de cápsula del tiempo sí que lo hace.\n\n'Ray Gunn' apuntaba a ser una de las películas de ciencia ficción del año, pero Brad Bird no aprovecha el cheque en blanco de Netflix\n\nLa película arranca con el desahucio del antiguo granjero, con el banco quedándose con su granja y sus terrenos y los animales a punto de ser enviados al matadero. Como ya sabemos, los animales se rebelan y deciden tomar la granja, cultivando ellos mismos el grano e incluso poniéndose a vender sus productos para pagar las deudas y asegurar que la granja animal tenga un futuro.\n\nHasta aquí todo bien y sin problemas en una película así, divertido y con el punto justo de suspensión de realidad. Pero en todo el tiempo que pasa, desde que los animales empiezan a sembrar el grano hasta que lo cosechan y lo venden, en el que incluso vemos pasar varias estaciones, los animales más jóvenes no crecen .\n\nEn el caso de Lucky , el cerdito protagonista, podríamos decir que es un adolescente y su crecimiento es un tanto más lento. Pero ya desde el principio de la película se nos presentan a los mismos pollitos, mismos cerditos e incluso un cachorro de perro cuyo aspecto no varía en toda la película. Que sí, es entrar al juego y aceptar que estos animales pueden usar drones y manejar dinero humano, pero una vez me di cuenta de que el tiempo no pasaba, no dejé de pensar en otra cosa durante toda la película.\n\nAún así, no es el peor error de ' Desmadre en la granja '. Aunque también podemos asumir que la película se ambienta en un extraño escenario en el que las cosechas crecen a un ritmo anormalmente acelerado gracias a los avances tecnológicos, y santas pascuas.",
-      "source": "Espinof · Gemini",
-      "url": "https://www.espinof.com/animacion/he-visto-desmadre-granja-hay-detalle-que-no-tiene-ningun-sentido-pelicula-andy-serkis-no-puedo-dejar-pensar",
-      "q": "¿En qué famosa obra de ciencia ficción se inspira el mundo personalizado que creó Martin Casado con IA?",
-      "opts": [
-        "Westworld",
-        "Matrix",
-        "Blade Runner",
-        "Terminator"
-      ],
-      "ans": 0,
-      "exp": "Martin Casado se volcó tanto en la IA que construyó un entorno persistente en su hogar inspirado directamente en 'Westworld'."
     }
   ],
   "seenUrls": [
@@ -2750,6 +2750,17 @@
     "https://blog.ofdisorder.de/blogs/006.html",
     "https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote",
     "https://rgsilva.com/blog/ps2-nt",
-    "https://computerplease.dev"
+    "https://computerplease.dev",
+    "https://github.com/davidbellamy/claude-sift-beacon-evidence",
+    "https://www.espinof.com/estrenos/hermanos-russo-haran-historia-marvel-version-exclusiva-vengadores-doomsday-nuestra-forma-agradecerselo-a-fans",
+    "https://www.xatakaciencia.com/psicologia/reflexion-santiago-ramon-cajal-premio-nobel-medicina-todo-hombre-puede-ser-se-propone-escultor-su-propio-cerebro",
+    "https://stopartex.com/ttps",
+    "https://www.espinof.com/estrenos/dune-parte-3-esquiva-polemica-se-estrenara-china-previsto-termine-ano",
+    "https://www.xatakaciencia.com/matematicas/laura-gomez-profesora-tapas-alcantarillas-redondas-porque-unica-figura-que-no-puede-caerse-dentro-1",
+    "https://symbolic.software/blog/2026-12-30-whatsapp",
+    "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
+    "https://github.com/sunmodza/picgrep",
+    "https://f-droid.org/packages/org.chromium.chrome.fdroid",
+    "https://twitter.com/scott_helme/status/2138230239595503641"
   ]
 }
