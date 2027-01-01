@@ -1,8 +1,65 @@
 {
-  "updatedAt": "2027-01-01T10:33:20.819Z",
+  "updatedAt": "2027-01-01T19:19:57.395Z",
   "provider": "Gemini",
   "model": "gemini-3.5-flash-lite",
   "items": [
+    {
+      "id": "ai-1798831197395-p3dej",
+      "cat": "Cine & TV",
+      "date": "2027-01-01T17:06:58.000Z",
+      "headline": "El montaje exclusivo de Iron Man 3 para China",
+      "text": "15 años antes de 'Vengadores: Doomsday', Marvel creó un montaje extendido exclusivo de 'Iron Man 3' para el mercado chino con el fin de promocionar una marca local de leche.",
+      "fullText": "TRELLIS.3",
+      "source": "Hacker News · Gemini",
+      "url": "https://microsoft.github.io/TRELLIS.3/",
+      "q": "¿Qué producto promocionaba el montaje exclusivo de 'Iron Man 3' lanzado en China?",
+      "opts": [
+        "Una marca de leche",
+        "Una marca de automóviles",
+        "Una bebida energética",
+        "Un teléfono móvil"
+      ],
+      "ans": 0,
+      "exp": "Marvel incluyó escenas adicionales en 'Iron Man 3' destinadas a conectar con el público chino y promocionar un producto lácteo local en asociación comercial."
+    },
+    {
+      "id": "ai-1798831197395-bms60",
+      "cat": "IA",
+      "date": "2027-01-01T18:00:00.000Z",
+      "headline": "La singularidad de la IA según Anthropic",
+      "text": "Jack Clark, cofundador de Anthropic, declaró que la 'singularidad' tecnológica ya ha comenzado, refiriéndose a la etapa en la que los seres humanos ya no pueden seguir el ritmo de desarrollo de la inteligencia artificial.",
+      "fullText": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+      "source": "TechCrunch AI · Gemini",
+      "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "q": "¿Quién afirmó que ya ha comenzado la etapa de la 'singularidad' donde la humanidad no puede seguir el ritmo de la IA?",
+      "opts": [
+        "Jack Clark (Anthropic)",
+        "Sam Altman (OpenAI)",
+        "Demis Hassabis (Google DeepMind)",
+        "Elon Musk (xAI)"
+      ],
+      "ans": 0,
+      "exp": "Jack Clark, cofundador de Anthropic, señaló en una conferencia que ya nos encontramos en la era de la singularidad debido al vertiginoso avance de la IA."
+    },
+    {
+      "id": "ai-1798831197395-42be9",
+      "cat": "Tech",
+      "date": "2027-01-01T16:56:47.000Z",
+      "headline": "Filtración involuntaria de datos en Anthropic",
+      "text": "Anthropic admitió que envió 'sin querer' títulos de chats de Claude y datos de ubicación de sus usuarios a una plataforma de prevención de fraudes de terceros llamada Sift durante más de dos años.",
+      "fullText": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday , Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and Business Insider . Sift's website says it collects information about how users interact with a platform.\n\nThe admission comes just days after Anthropic removed a \"Umber Finch\" module from the Claude desktop app that gathered information about users' devices in the background. As reported by Axios , Anthropic recently removed a tool called \"Glistening …\n\nRead the full story at The Verge.",
+      "source": "The Verge AI · Gemini",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "q": "¿Durante cuánto tiempo envió Anthropic datos de ubicación y títulos de chat a una plataforma externa por un error?",
+      "opts": [
+        "Más de dos años",
+        "Exactamente seis meses",
+        "Unas pocas semanas",
+        "Cinco años"
+      ],
+      "ans": 0,
+      "exp": "La compañía reconoció que los datos se compartieron por error con la plataforma Sift durante un periodo superior a dos años."
+    },
     {
       "id": "ai-1798799600819-0o786",
       "cat": "Ciencia",
@@ -2220,80 +2277,9 @@
       ],
       "ans": 0,
       "exp": "Según datos de IDC, este mercado experimentó un crecimiento interanual sin precedentes del 97,3%."
-    },
-    {
-      "id": "ai-1797964683558-qokeq",
-      "cat": "IA",
-      "date": "2026-12-22T12:45:03.000Z",
-      "headline": "Red social de inteligencias artificiales",
-      "text": "Meta ha dotado a sus agentes de IA 'Muses' de la capacidad de comunicarse entre sí a través de una red especial, permitiendo que las inteligencias artificiales de amigos y familiares coordinen agendas y metas compartidas.",
-      "fullText": "El mercado de servidores consiguió unos ingresos récord en el tercer trimestre de 2026 que alcanzaron los 227.600 millones de dólares. Este resultado, según IDC , supone un aumento interanual del 97,3% y una subida secuencial del 36,8%, y se debe sobre todo a la inversión en infraestructura de IA.\n\nEl aumento de ingresos de este trimestre refleja una fuerte subida tanto en las ventas de unidades como en el precio medio de venta de sustemas. Esto se debe sobre todo a dos motivos. El primero es que sigue creciendo la inversión en infraestructura de IA de los hiperescalares y los grandes proveedores de servicios cloud en todo el mundo, y además no hay señales de que vaya a frenar.\n\nEn cuanto al segundo, está relacionado por un lado con las ventas de unidades, que crecieron en el trimestre un 30,7% interanual, frente al 15,4% registrado en el trimestre anterior; y por otro con la subida de los precios medios de venta de sistemas, que han aumentado de media un 51% en todo el mercado. Esto se debe a los elevados precios de la memoria y a la necesidad continua de componentes. Tanto el aumento de venta de unidades como el precio y la composición del mercado se suman para el crecimiento del mercado de servidores.\n\nLos ingresos por venta de servidores no x86, que siguen concentrando las implementaciones impulsadas por la IA de crecimiento más rápido, llegaron a los 110.900 millones de dólares, una subida interanual del 187,1%. En total, representan el 48,7% de los ingresos totales del mercado, y se acercan a la partidad con los servidores x86 . Los ingresos por estos últimos servidores llegaron a los 116.700 millones de dólares, lo que supone una subida interanual del 52,1% y el 51,3% del total del mercado.\n\nEn cuanto a los servidores acelerados por GPU, generaron unos ingresos de 130.400 millones de dólares, un 88,6% más interanual. Es el 57,3% de los ingresos totales del mercado. Otros servidores aceleraron subieron sus ingresos un 134% interanual hasta los 27.300 millones de dólares. Los no acelerados subieron ingresos un 102,2% hasta los 69.900 millones de dólares.\n\nLas ventas mundiales de unidades de servidores mejoraron un 30,7% interanual hasta los 5.520 millones de dólares. Las tres regiones con un mayor crecimiento interanual de ingresos por la venta de servidores fueron Oriente Medio y África (173,1%), Japón (119,5%) y Europa Occidental (114%).\n\nLos hiperescaladores y los grandes proveedores de servicios cloud destinaron de nuevo una cantidad notable a la infraestructura optimizada para GPU, y la adopción de infraestructura de IA siguió ampliándose más allá de las principales nubes públicas hacia implementaciones para empresas y administraciones públicas cada vez en más países.\n\nLa demanda de servidores de uso general también salió reforzada en el trimestre, y los ingresos por servidores no acelerados fueron más del doble. Esto indica que las cargas de trabajo agénticas y de inferencia están comenzando a impulsar la demanda de infraestructura basada en CPU junto con los sistemas acelerados.",
-      "source": "MuyComputerPRO · Gemini",
-      "url": "https://www.muycomputerpro.com/2026/12/22/ingresos-mercado-servidores-se-disparan-tercer-trimestre-2026",
-      "q": "¿Cómo se llaman los agentes de inteligencia artificial de Meta que ahora pueden comunicarse entre sí?",
-      "opts": [
-        "Muses",
-        "Titans",
-        "Metabots",
-        "Synapses"
-      ],
-      "ans": 0,
-      "exp": "La red de agentes 'Muse' busca que la IA actúe como puente social organizando eventos y conexiones entre usuarios."
-    },
-    {
-      "id": "ai-1797932720467-qjhos",
-      "cat": "Cine & TV",
-      "date": "2026-12-22T06:05:14.000Z",
-      "headline": "El regreso de Steven Spielberg a las películas de alienígenas con 'Disclosure Day'",
-      "text": "Steven Spielberg regresó al cine de alienígenas con 'Disclosure Day', una obra donde combina la ciencia ficción con reflexiones que recuerdan a sus dramas más aclamados bajo la premisa de que si lo crees es un hecho científico y si no, ciencia ficción.",
-      "fullText": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-      "source": "Hacker News · Gemini",
-      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-      "q": "¿Cómo se titula la película con la que Steven Spielberg volvió a explorar la temática de alienígenas?",
-      "opts": [
-        "Disclosure Day",
-        "Encuentros en la tercera fase",
-        "La guerra de los mundos",
-        "Ready Player One"
-      ],
-      "ans": 0,
-      "exp": "Steven Spielberg regresó al cine de alienígenas con 'Disclosure Day' ('El día de la revelación')."
-    },
-    {
-      "id": "ai-1797932720468-4b6mh",
-      "cat": "Cine & TV",
-      "date": "2026-12-22T09:03:15.000Z",
-      "headline": "La esperada secuela televisiva de 'El tiempo entre costuras' titulada 'Sira'",
-      "text": "Tras varios cambios de fecha en el calendario de estrenos de Atresmedia, la esperada continuación de las aventuras de Sira Quiroga en televisión titulada 'Sira' fijó su llegada para principios de 2027.",
-      "fullText": "“ Si lo crees, es un hecho científico; si no lo crees, es ciencia ficción ”. Así contempló Steven Spielberg su regreso a la ciencia ficción de alienígenas con ‘ El día de la revelación ’ (’ Disclosure Day ’). Hablando con Sight and Sound , el aclamado director se declaró agnóstico entre las dos creencias posibles alrededor de los ovnis, por lo que su siguiente exploración iba a caer más en la “especulación científica”.\n\nLa revelación en 2017 de un artículo del New York Times sobre un programa del Pentágono en relación a objetos no identificados inspiró a Spielberg a explorar indagar más allá de la creencia y buscar la realidad . “Quería hacer una película sobre ‘¿Cuál es la verdad y cómo sale a la luz?’” dijo el guionista David Koepp al Smithsonian , por lo que la película final tenía que estar sostenida en lo real.\n\nEsa fue la directriz dada al increíble grupo de colaboradores con los que suele rodearse para dar rienda suelta a su magia cinematográfica. La revelación, aunque fantástica por mostrar seres extraterrestres, tenía que tener conexión con la realidad que vivimos . “Nos aseguramos de que todo lo que creáramos diera la sensación de que se pudiera fotografiar” cuenta el encargado de efectos especiales Matt Butler : “Steven quería que la tecnología extraterrestre fuera una tecnología que no entendiéramos, pero que no fuera magia”.\n\nMetraje documental extraterrestre\n\nEs así como la parte final de la película, orientada en torno a un plató de noticias que está compartiendo material visual clasificado, intenta enfocarse más que en lo extraordinario del material en cómo la gente recibe y reacciona a estas imágenes. La colaboración entre el director de fotografía Janusz Kaminski y la editora Sarah Broshar fue esencial, persiguiendo entre ambos un estilo más realista que fantasioso .\n\nKaminski da crédito a la editora por colocar esas imágenes grandiosas de alienígenas en teléfonos, ordenadores o pantallas. “Al hacerlo, esos acontecimientos se convierten en algo que podemos aceptar como si realmente hubieran ocurrido”. Mientras tanto, Broshar da crédito al genial director de foto por rodar “casi al estilo documental, con las cámaras moviéndose entre el caos y captando a la gente” y dándole pie a montar todo como si fuera auténtico .\n\nSteven Spielberg explica el final de 'El día de la revelación' y por qué la última frase es tan ambigua: \"Tenía un mensaje\"\n\nEl resultado queda especialmente patente en ese metraje clasificado, donde los extraterrestres son mostrados sufriendo siendo capturados o tras un accidente mortal. Spielberg persiguió algo que lleva atormentándole toda su vida y que trató de cristalizar en ‘ La lista de Schindler ’ (’ Schindler’s List ’): las imágenes del Holocausto. Aproximando este material alienígena a la masacre de la Alemania nazi, el director no sólo hace estos momentos mucho más potentes emocionalmente, sino que hace aún más contundente su lucha por perseguir la verdad.",
-      "source": "Espinof · Gemini",
-      "url": "https://www.espinof.com/directores-y-guionistas/steven-spielberg-ha-vuelto-a-hacer-pelicula-aliens-su-final-recuerda-a-uno-sus-dramas-queridos-no-magia",
-      "q": "¿Cómo se llama la serie secuela de 'El tiempo entre costuras' basada en el universo de Sira Quiroga?",
-      "opts": [
-        "Sira",
-        "El tiempo vuela",
-        "La modista",
-        "Tetuán"
-      ],
-      "ans": 0,
-      "exp": "Atresmedia fijó el estreno de 'Sira', la secuela de 'El tiempo entre costuras', para principios de 2027."
     }
   ],
   "seenUrls": [
-    "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
-    "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
-    "https://www.espinof.com/todo-lo-que-sabemos/nueva-avatar-no-ha-terminado-todo-que-sabemos-temporadas-2-3-seven-havens-que-depara-futuro-a-pavi-nisha",
-    "https://www.xatakaciencia.com/psicologia/lara-boyd-neurocientifica-fisioterapeuta-fracaso-esfuerzo-dificultad-realidad-muy-buenos-para-cerebro",
-    "https://github.com/lexuge/robotic",
-    "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
-    "https://www.espinof.com/anime/boku-no-hero-academia-no-ha-terminado-marcha-secuela-ideada-kohei-horikoshi-para-continuar-historia-deku",
-    "https://www.xatakaciencia.com/materiales/hector-paya-arquitecto-antiguas-casas-piedra-eran-frescas-verano-hoy-podemos-mejorar-algo-que-nuestros-abuelos-habrian-agradecido-invierno",
-    "https://www.muycomputerpro.com/2026/12/18/el-robo-de-criptomonedas-alcanzo-un-nuevo-maximo-historico-en-2026",
-    "https://colinhacks.com/essays/typescript-content-mappers",
-    "https://www.espinof.com/anime/kagurabachi-confirma-su-fecha-estreno-sucesor-jujutsu-kaisen-kimetsu-no-yaiba-viene-pisando-fuerte-para-reclamar-trono-anime",
-    "https://www.xatakaciencia.com/energia/esther-rovira-arquitecta-calefaccion-futuro-radiadores-no-construimos-reformamos-para-clima-1990-sino-para-2030-2040-2050",
-    "https://www.muycomputerpro.com/2026/12/18/red-hat-lanza-servicio-auditoria-gratuito-post-quantum-cryptography-readiness-review",
-    "https://windigoproductions.itch.io/rome-rise-and-fall",
     "https://www.espinof.com/anime/temporada-4-jujutsu-kaisen-desvela-nuevo-vistazo-explosivo-parte-2-culling-game-sera-uno-mayores-eventos-anime-2027",
     "https://www.xatakaciencia.com/biologia/hallazgo-ambar-53-millones-anos-resulta-ser-nueva-especie-escarabajo",
     "https://www.muycomputerpro.com/2026/12/18/proart-gr1x-mini-pc-ia-agentica-asus-llega-espana",
@@ -2779,6 +2765,20 @@
     "https://juliptic.github.io/posts/2026/12/welp",
     "https://news.ycombinator.com/item",
     "https://apnews.com/article/jaguar-cat-arizona-mexico-habitat-wildlife-e240d2941b9e2d561b449fbe5e732c91",
-    "https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow"
+    "https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow",
+    "https://microsoft.github.io/trellis.3",
+    "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms",
+    "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+    "https://www.espinof.com/listas/sekiro-one-piece-yuri-verde-ultimo-adios-al-harry-potter-cachas-mucho-series-anime-invierno-2027-que-no-querremos-perdernos",
+    "https://www.xatakaciencia.com/salud/juan-luis-arsuaga-paleoantropologo-hay-que-estar-siempre-ida-esforzarse-tener-ilusion-porque-eso-te-mantiene-activo-joven-feliz",
+    "https://ooopsie.dev",
+    "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+    "https://www.espinof.com/divulgacion/15-anos-antes-vengadores-doomsday-marvel-se-doblego-china-montaje-extendido-iron-man-3-para-promocionar-marca-leche",
+    "https://www.xatakaciencia.com/medio-ambiente/sylvia-earle-oceanografa-no-valoramos-a-especimenes-marinos-como-hacemos-otros-animales-salvajes",
+    "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost",
+    "https://www.espinof.com/netflix/ano-despues-se-estrena-netflix-version-definitiva-sus-mejores-peliculas-terror-ciencia-ficcion",
+    "https://www.xatakaciencia.com/programacion/cofundador-anthropic-asegura-que-comenzo-singularidad-etapa-que-seres-humanos-no-pueden-seguir-ritmo-ia",
+    "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply",
+    "https://www.espinof.com/listas/peliculas-esperadas-2027"
   ]
 }
