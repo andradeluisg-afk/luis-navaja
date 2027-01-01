@@ -1,8 +1,65 @@
 {
-  "updatedAt": "2027-01-01T01:45:57.390Z",
+  "updatedAt": "2027-01-01T10:33:20.819Z",
   "provider": "Gemini",
   "model": "gemini-3.5-flash-lite",
   "items": [
+    {
+      "id": "ai-1798799600819-0o786",
+      "cat": "Ciencia",
+      "date": "2027-01-01T07:21:10.000Z",
+      "headline": "La asombrosa capacidad de reproducción de los hongos",
+      "text": "Una sola seta es capaz de generar alrededor de 200.000 esporas cada minuto, lo que demuestra la increíble eficiencia reproductiva de los hongos en la naturaleza.",
+      "fullText": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+      "source": "Hacker News · Gemini",
+      "url": "https://github.com/openai/codex/issues/71902",
+      "q": "¿Cuántas esporas puede llegar a generar aproximadamente una seta cada minuto?",
+      "opts": [
+        "200.000 esporas",
+        "5.000 esporas",
+        "1 millón de esporas",
+        "50.000 esporas"
+      ],
+      "ans": 0,
+      "exp": "Según expertos en micología, una seta libera cerca de 200.000 esporas por minuto, asegurando así su dispersión."
+    },
+    {
+      "id": "ai-1798799600819-tj26e",
+      "cat": "Tech",
+      "date": "2027-01-01T09:00:47.000Z",
+      "headline": "Juguete infantil espía en Amazon",
+      "text": "Un teléfono de juguete vendido en Amazon ocultaba un programa malicioso diseñado para conectarse a internet y enviar mensajes de texto sin el consentimiento de los usuarios.",
+      "fullText": "El género de terror suele ser el que más sorpresas propicia en taquilla gracias a un público ferviente y también al hecho de que muchas películas no son caras. No obstante, este año se ha vivido algo realmente especial con la irrupción de jóvenes talentos, y ‘ Obsession ’ se ha llevado la palma en todas las áreas .\n\nUna de las mejores películas de terror del año , y también uno de los mayores exitazos al convertir su menos de un millón de dólares de presupuesto en un taquillazo global de 500 millones. Curry Barker hace su película revelación de la mano de una interpretación estelar de Inde Navarrete en esta estremecedora vuelta de tuerca a la comedia romántica que ya puedes ver en streaming a través de SkyShowtime.\n\nBear está profundamente enamorado de su amiga Niki, aunque tiene pánico a expresar sus sentimientos por un posible rechazo. Un día, tras comprar un extraño artefacto que concede deseos, pide que Niki se enamore de él más que de nada en el mundo. Su mayor deseo se convertirá pronto en su mayor pesadilla .\n\nBarker, cuyo pasado haciendo sketches y contenido en YouTube ha sido como su propia escuela cinematográfica, exhibe un interesante uso de los recursos para generar inquietud y sostener tensión. Desde el inteligente uso de la luz, la preferencia por la casquería práctica y también un trabajo actoral que sabe sostener la línea para desviarse puntualmente al humor negro, la película es un gran ejercicio de ingenio .\n\nLa película romántica más relevante del año es de terror: cómo 'Obsession' retuerce las perspectivas y crea una experiencia visceral\n\nAdemás, para salir de la mente de un veinteañero, está dispuesto a meterse en terrenos complejos y también confiar en la capacidad del espectador para interpretarlos. Su manera de señalar las áreas oscuras del deseo y el consentimiento funcionan en un conflicto donde los roles son más intrincados de lo que parecen a simple vista .\n\nHay bastante inteligencia depositada en ‘Obsession’, y también talento para el shock con gusto. Parte se sostiene en la increíble interpretación de Navarrete, que hace un trabajo que será icónico para generaciones venideras. Sostener el mal rollo, mientras ofrece fugas a la risa nerviosa u ocasionalmente la compasión, es algo encomiable que termina de propulsar la película a ser un éxito .\n\nEn Espinof | Las mejores películas de 2026",
+      "source": "Espinof · Gemini",
+      "url": "https://www.espinof.com/en-digital/meses-despues-arrasar-cines-se-estrena-streaming-mejores-sensacionales-peliculas-terror-ano",
+      "q": "¿Qué función ocultaba el programa malicioso encontrado en un teléfono de juguete en Amazon?",
+      "opts": [
+        "Enviar mensajes de texto y conectarse a internet en secreto",
+        "Robar datos bancarios mediante criptomonedas",
+        "Minar bitcoins usando la batería del juguete",
+        "Transmitir video en directo de la habitación"
+      ],
+      "ans": 0,
+      "exp": "El juguete incluía software oculto programado para verificar estado y enviar mensajes de texto de forma fraudulenta."
+    },
+    {
+      "id": "ai-1798799600819-4ag44",
+      "cat": "Ciencia",
+      "date": "2027-01-01T09:00:47.000Z",
+      "headline": "El inusual camino evolutivo de los calamares",
+      "text": "Los calamares han demostrado poseer una ruta evolutiva completamente diferente a la de los vertebrados para desarrollar sistemas nerviosos complejos.",
+      "fullText": "Salir al monte en otoño para llenar la cesta implica tomar decisiones rápidas entre ejemplares parecidos, a menudo sin detenerse a pensar en lo que ocurre cuando una seta se queda en el suelo. El micólogo catalán Enric Gràcia, doctor en Biología por la Universidad de Barcelona y autor de libros de divulgación sobre hongos, ha abordado estas dudas en un vídeo de Instagram dirigido a público general.\n\nGràcia señala que una seta produce alrededor de 200.000 esporas cada minuto , \"día y noche\", una cantidad que compara con llenar dos veces el estadio del Barcelona anterior a su reforma. Esas esporas cumplen un papel equivalente al de las semillas en las plantas, aunque son microscópicas y pasan desapercibidas a simple vista, de modo que cada ejemplar que se queda en el terreno, en palabras del micólogo, \"va intentando multiplicarse, hace su trabajo\". De ahí proviene su recomendación de recoger solo las setas que se vayan a consumir y dejar el resto en su sitio.\n\nCorn ribs o costillas de maíz, un aperitivo muy original y crujiente totalmente vegetal\n\nSumadas durante toda su vida, las esporas de algunas setas con láminas se cuentan por miles de millones, y a un solo bejín gigante (Calvatia gigantea) se le calculan unos siete billones. El viento las reparte, y el aire guarda de media entre 1.000 y 10.000 esporas de hongos de todo tipo por metro cúbico.\n\nEl micólogo también aclara que, aunque se pueden encontrar setas durante todo el año, incluidos los níscalos, el otoño es la época más favorable con diferencia. El motivo está en la micorriza , la alianza de muchos hongos con las raíces de los árboles: antes del invierno, los árboles mandan abundantes azúcares hacia abajo y los hongos los aprovechan para fructificar siempre que acompañen la lluvia y las temperaturas. La seta es solo la parte que asoma de un organismo que vive bajo tierra, y en Oregón hay un hongo que ocupa cientos de hectáreas .\n\nMarkel, 20 años, pescadero de Getxo: \"Los jóvenes compran bandejas de salmón en Mercadona porque no saben comprar pescado\"\n\nA la hora de recolectar, Gràcia advierte de que conviene conservar rasgos anatómicos como el sombrero, el pie, el anillo y, en ciertas especies, la bolsa basal llamada volva . Su propuesta es acercar el dedo a la base, apretar por debajo y dejar que la seta caiga sobre la mano, sin cuchillo. Sujetarla por el pie y el anillo puede deshacerla, y cortarla con navaja deja la volva enterrada y oculta. Esa bolsa resulta decisiva para identificar amanitas como la oronja verde (Amanita phalloides). Sus toxinas, las amanitinas, presentes también en otras especies, causan alrededor del 90% de las muertes por intoxicación con setas según el Instituto Nacional de Toxicología y Ciencias Forenses , que pide no comer ninguna que no esté perfectamente identificada.\n\nFrente a la idea extendida de que cortar siempre con navaja protege al hongo, un estudio suizo publicado en 2006 en la revista Biological Conservation por Simon Egli, Martina Peter, Christoph Buser, Werner Stahel y François Ayer comparó parcelas donde se arrancaban o cortaban setas comestibles con otras sin recolección, en una reserva de 74 hectáreas. Tras 29 años, recogerlas de forma sistemática, de una u otra manera, no había reducido las cosechas futuras ni la diversidad de especies. En una segunda reserva, el pisoteo sí recortó alrededor de un 30% la aparición de setas, sin indicios de daño en el micelio, la red subterránea del hongo.",
+      "source": "Xataka Ciencia · Gemini",
+      "url": "https://www.xatakaciencia.com/biologia/enric-gracia-experto-micologia-seta-genera-alrededor-200-000-esporas-cada-minuto-eso-importante-coger-solo-que-necesitamos",
+      "q": "¿Qué grupo animal destaca por haber desarrollado un sistema nervioso complejo a través de una ruta evolutiva distinta a la de los vertebrados?",
+      "opts": [
+        "Los calamares",
+        "Los insectos",
+        "Los anfibios",
+        "Los cetáceos"
+      ],
+      "ans": 0,
+      "exp": "Estudios recientes revelan que los calamares lograron sistemas nerviosos avanzados por un camino evolutivo único y alternativo."
+    },
     {
       "id": "ai-1798767957390-eb5kt",
       "cat": "IA",
@@ -2220,80 +2277,9 @@
       ],
       "ans": 0,
       "exp": "Atresmedia fijó el estreno de 'Sira', la secuela de 'El tiempo entre costuras', para principios de 2027."
-    },
-    {
-      "id": "ai-1797932720468-yew2e",
-      "cat": "Cine & TV",
-      "date": "2026-12-22T09:01:09.000Z",
-      "headline": "Llegada a Netflix de la aclamada película 'Richard Jewell' dirigida por Clint Eastwood",
-      "text": "La aclamada película biográfica dirigida por Clint Eastwood que narra la historia del vigilante injustamente acusado tras los atentados de los Juegos Olímpicos de Atlanta llegó temporalmente al catálogo de Netflix.",
-      "fullText": "Hay molestias, como las de la espalda o la boca del estómago , que cuesta relacionar con el corazón aunque estén avisando de un infarto. El cardiólogo José Abellán recuerda una guardia de fin de semana en la que su equipo atendió nueve infartos. \"Cinco eran mujeres que llevaban al menos tres días con dolor\", relata.\n\nQuien le hizo reparar en la demora fue una auxiliar de enfermería de aquel equipo, que advirtió cuánto tiempo llevaban varias de las pacientes aguantando molestias. Una de ellas sumaba ya una semana de dolor al ser atendida en el hospital. Abellán recupera la escena en una conversación del pódcast Roca Project, mientras compara la manera en que el infarto da la cara en uno y otro sexo.\n\nEl síntoma principal, explica el médico, es el dolor en el pecho. La Fundación Española del Corazón (FEC) incluye entre las manifestaciones clásicas del infarto , comunes a ambos sexos, un dolor opresivo en mitad del tórax o en la zona del estómago, con posible extensión hacia brazos, cuello, mandíbula y espalda. Pueden sumarse sudor, náuseas o dificultad respiratoria. En las mujeres, advierte la misma fundación, el dolor del pecho puede ser menos específico, y ellas refieren con más frecuencia náuseas, vómitos, indigestión y dolor en la mandíbula o en el centro de la espalda.\n\nAbellán añade el factor de las expectativas. Una mujer convencida de que un ataque al corazón tiene que doler mucho en el pecho puede leer en otra clave un malestar localizado en la espalda o a la altura del estómago, sin sospechar su origen cardiaco. La FEC apunta además que las mujeres se demoran más que los hombres en pedir auxilio médico ante un infarto.\n\nLa mayor parte de las pacientes de aquella guardia todavía no había consultado por su dolor, hasta donde recuerda el cardiólogo. No sabría decir si alguna lo había hecho antes y recibió por respuesta que aquello carecía de importancia. Como posibles frenos plantea que algunas quitaran peso al dolor, confiadas en que remitiría solo, o que temieran presentarse en el hospital para oír que no tenían nada.\n\nA menos de una hora de Madrid y todavía es un secreto para muchos: el bonito pueblo de la sierra que cumplió un papel fundamental en la llegada a la luna\n\nFrente a ese temor, su argumento es que sale mucho más a cuenta pasar el mal trago de una crisis de ansiedad en urgencias que sufrir un infarto en casa. Cuando hay síntomas que apuntan a un infarto, los cardiólogos de la FEC piden llamar al 112 sin demora, y un dolor opresivo en el pecho de más de diez minutos ya obliga a avisar a emergencias.\n\nOtra historia que cuenta tiene como protagonista a una venezolana afincada en España. La noticia de un terremoto en su país la llevó a intentar contactar con los suyos, que por fortuna se encontraban bien. Pasadas unas horas aparecieron las molestias y, al hacer repaso, ella no las asoció de entrada con el sobresalto de la víspera. La pista, añade el especialista, surgió al preguntar por el día anterior: salieron entonces el seísmo y la preocupación.",
-      "source": "Xataka Ciencia · Gemini",
-      "url": "https://www.xatakaciencia.com/salud/jose-abellan-cardiologo-guardia-atendimos-nueve-infartos-cinco-eran-mujeres-que-llevaban-al-tres-dias-dolor",
-      "q": "¿Qué director firmó la película 'Richard Jewell' incorporada al catálogo de Netflix?",
-      "opts": [
-        "Clint Eastwood",
-        "Steven Spielberg",
-        "Martin Scorsese",
-        "Christopher Nolan"
-      ],
-      "ans": 0,
-      "exp": "'Richard Jewell' es una aclamada película dirigida por Clint Eastwood que retrata el caso del guardia de seguridad tras el atentado de Atlanta."
-    },
-    {
-      "id": "ai-1797906683437-38mau",
-      "cat": "Tech",
-      "date": "2026-12-21T23:34:20.000Z",
-      "headline": "El director ejecutivo de Microsoft critica a los laboratorios de IA",
-      "text": "Satya Nadella criticó duramente a los laboratorios de IA por crear una crisis de ciberseguridad con sus modelos y luego lucrarse vendiendo soluciones para resolver el mismo problema que provocaron.",
-      "fullText": "Opus 5.6 can't write a tokenizer",
-      "source": "Hacker News · Gemini",
-      "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
-      "q": "¿Qué aspecto de la industria de la IA criticó Satya Nadella en su blog?",
-      "opts": [
-        "Crear crisis de ciberseguridad y luego lucrarse vendiéndole soluciones a las empresas",
-        "Gastar demasiada energía en entrenar modelos lingüísticos masivos",
-        "Monopolizar el mercado de los microchips de alta gama en Estados Unidos",
-        "Negarse a compartir sus avances científicos con la comunidad de código abierto"
-      ],
-      "ans": 0,
-      "exp": "Nadella señaló la paradoja de que los propios creadores de IA se benefician económicamente de los problemas de seguridad que sus herramientas generan."
-    },
-    {
-      "id": "ai-1797906683437-0viey",
-      "cat": "IA",
-      "date": "2026-12-21T21:55:48.000Z",
-      "headline": "Primer agente de IA con acceso oficial a Amazon",
-      "text": "El asistente 'Instinct' se ha convertido en el primer agente de inteligencia artificial de terceros en obtener una integración oficial aprobada por Amazon para incluir sus productos en recomendaciones de compra.",
-      "fullText": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
-      "source": "TechCrunch AI · Gemini",
-      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-      "q": "¿Qué hito comercial logró el asistente de inteligencia artificial llamado 'Instinct'?",
-      "opts": [
-        "Ser el primer agente externo con integración oficial de compras en Amazon",
-        "Superar las ventas de la propia plataforma de comercio electrónico de Amazon",
-        "Comprar el 100% de las acciones de Amazon de forma autónoma",
-        "Diseñar y fabricar todos los servidores logísticos de Amazon"
-      ],
-      "ans": 0,
-      "exp": "Instinct logró una alianza pionera al permitir que su IA recomiende e integre listados directamente desde el catálogo de Amazon de forma aprobada."
     }
   ],
   "seenUrls": [
-    "https://www.xatakaciencia.com/paleontologia/dos-cuernos-parte-posterior-cabeza-investigadores-descubren-dragon-prehistorico-156-millones-anos",
-    "https://www.muycomputerpro.com/2026/12/18/micron-vende-toda-hbm-2027-escasez-dram",
-    "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
-    "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse",
-    "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-    "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension",
-    "https://www.theverge.com/tech/1059462/best-things-installer-2026",
-    "https://www.espinof.com/entrevistas/andy-serkis-senor-anillos-caza-gollum-su-fidelidad-a-tolkien-estas-interpretando-obra-literaria-tiene-que-haber-toma-daca",
-    "https://www.xatakaciencia.com/salud/personas-mayores-que-calientan-su-casa-combustible-solido-pierden-funcion-pulmonar-rapido-estudio",
-    "https://quin.fyi/posts/what-code-looks-like.html",
-    "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration",
-    "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-    "https://www.espinof.com/proyectos/skydance-apuesta-videojuegos-marcha-adaptaciones-halo-warcraft-al-cine-television",
-    "https://www.xatakaciencia.com/psicologia/psicologia-dice-que-personas-que-hablan-alto-a-veces-gritan-no-agresivas-realidad-sienten-emociones-fuerza-que-resto",
     "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
     "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
     "https://www.espinof.com/todo-lo-que-sabemos/nueva-avatar-no-ha-terminado-todo-que-sabemos-temporadas-2-3-seven-havens-que-depara-futuro-a-pavi-nisha",
@@ -2779,6 +2765,20 @@
     "https://spacexsi.com/news/grok-5",
     "https://fil-c.org/forks",
     "https://github.com/exoharness/firecracker-macos",
-    "https://english.elpais.com/science-tech/2026-12-29/a-womans-cavity-fighting-kisses-inspire-a-toothpaste-made-with-dead-bacteria.html"
+    "https://english.elpais.com/science-tech/2026-12-29/a-womans-cavity-fighting-kisses-inspire-a-toothpaste-made-with-dead-bacteria.html",
+    "https://github.com/openai/codex/issues/71902",
+    "https://www.espinof.com/en-digital/meses-despues-arrasar-cines-se-estrena-streaming-mejores-sensacionales-peliculas-terror-ano",
+    "https://www.xatakaciencia.com/biologia/enric-gracia-experto-micologia-seta-genera-alrededor-200-000-esporas-cada-minuto-eso-importante-coger-solo-que-necesitamos",
+    "https://www.muycomputerpro.com/2027/01/01/la-ia-en-2027-segun-el-jefe-de-inteligencia-artificial-de-microsoft",
+    "https://thelastshelf.org",
+    "https://www.espinof.com/cine-espanol/se-ha-convertido-fenomeno-cine-espanol-ano-ahora-fin-bola-negra-se-estrena-streaming",
+    "https://www.xatakaciencia.com/sabias-que/arquimedes-matematico-hombre-siempre-ha-aprendido-pasado-despues-todo-no-puedes-aprender-historia-a-inversa",
+    "https://www.muycomputerpro.com/2027/01/01/el-pentagono-saca-a-cxmt-de-la-lista-negra-un-alivio-para-el-memopocalipsis",
+    "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana",
+    "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
+    "https://juliptic.github.io/posts/2026/12/welp",
+    "https://news.ycombinator.com/item",
+    "https://apnews.com/article/jaguar-cat-arizona-mexico-habitat-wildlife-e240d2941b9e2d561b449fbe5e732c91",
+    "https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow"
   ]
 }
