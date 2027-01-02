@@ -1,8 +1,65 @@
 {
-  "updatedAt": "2027-01-02T01:47:32.761Z",
+  "updatedAt": "2027-01-02T09:49:33.375Z",
   "provider": "Gemini",
   "model": "gemini-3.5-flash-lite",
   "items": [
+    {
+      "id": "ai-1798883373375-pc4k6",
+      "cat": "Ciencia",
+      "date": "2027-01-02T02:42:33.000Z",
+      "headline": "Arnold Schwarzenegger y su reforestación en Uganda",
+      "text": "A través de su iniciativa climática, Arnold Schwarzenegger impulsó la plantación de 15.000 árboles en Uganda en colaboración con el instituto de la primatóloga Jane Goodall.",
+      "fullText": "Stewart Brand has died",
+      "source": "Hacker News · Gemini",
+      "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+      "q": "¿Qué famosa organización colaboró con la iniciativa climática de Arnold Schwarzenegger para plantar 15.000 árboles en Uganda?",
+      "opts": [
+        "Jane Goodall Institute",
+        "Greenpeace",
+        "World Wildlife Fund",
+        "Sierra Club"
+      ],
+      "ans": 0,
+      "exp": "El proyecto se realizó junto al Jane Goodall Institute Austria entre 2020 y 2023."
+    },
+    {
+      "id": "ai-1798883373375-hgwr8",
+      "cat": "Tech",
+      "date": "2027-01-02T09:00:48.000Z",
+      "headline": "Impresión 3D de piezas de servidores",
+      "text": "En el sector tecnológico avanzado, algunas compañías ya fabrican sus propias piezas de servidores utilizando tecnología de impresión 3D para acelerar procesos y personalizar hardware.",
+      "fullText": "Javier Calvo ha desvelado algunos de los secretos del proceso creativo de ' La bola negra ', la película que ha dirigido junto a Javier Ambrossi y que se ha convertido en uno de los proyectos más comentados de su trayectoria. Durante un encuentro organizado por Variety en el que compartió conversación con cineastas como Denis Villeneuve y Olivia Wilde, el director español explicó cómo consiguieron sacar adelante la producción y por qué las limitaciones económicas terminaron convirtiéndose en una oportunidad creativa.\n\nSiempre hay un lado positivo\n\nDurante la conversación, Calvo reconoció que disponer de un presupuesto limitado no fue necesariamente un obstáculo para desarrollar la película.\n\n\"Hubo muchas decisiones creativas y los límites son buenos. Si hubiéramos tenido todo el dinero del mundo, no habríamos tenido las ideas que tuvimos para contar las cosas de cierta manera\".\n\nUna de las decisiones más importantes fue apostar por escenarios reales y reducir al mínimo el uso de efectos visuales. El cineasta se mostró especialmente orgulloso de esta elección y resumió el planteamiento de producción con una frase muy clara: \"Todo fueron localizaciones naturales\" . Para conseguirlo, el equipo pasó varios meses viajando por España en busca de los paisajes y espacios que mejor encajaban con la historia.\n\nAlberto Conejero, guionista de 'La bola negra': \"Los Javis me dijeron tú escribe como si no fuera a existir el rodaje\"\n\n\"Estábamos en un autobús todo el equipo tratando de encontrar el mejor lugar. Esa comunicación durante esos meses de estar juntos en autobús nos hizo entender qué película queríamos hacer. Íbamos a cada río, hasta el último pueblo, para ver las localizaciones y las texturas de los edificios abandonados\".\n\nEl objetivo era encontrar los espacios adecuados y aprovechar al máximo los recursos disponibles, sin gastar dinero innecesariamente en soluciones técnicas que podían resolverse de otra manera.",
+      "source": "Espinof · Gemini",
+      "url": "https://www.espinof.com/directores-y-guionistas/javier-calvo-director-bola-negra-recorrimos-espana-todo-equipo-autobus-tratando-encontrar-mejores-localizaciones",
+      "q": "¿Qué tecnología utilizan algunas empresas innovadoras para fabricar sus propias piezas de servidores internos?",
+      "opts": [
+        "Impresión 3D",
+        "Nanotecnología",
+        "Corte láser de plasma",
+        "Fundición en arena"
+      ],
+      "ans": 0,
+      "exp": "La impresión 3D se ha abierto paso en la fabricación a medida de componentes para infraestructura de servidores."
+    },
+    {
+      "id": "ai-1798883373375-hnoeb",
+      "cat": "Cine & TV",
+      "date": "2027-01-02T09:00:48.000Z",
+      "headline": "El rescate histórico de StarCraft Ghost",
+      "text": "El legendario videojuego cancelado de Blizzard, 'StarCraft Ghost', ha logrado ser restaurado casi en su totalidad gracias al esfuerzo de preservación de la comunidad.",
+      "fullText": "En 2020, la Schwarzenegger Climate Initiative anunció un proyecto de reforestación en el oeste de Uganda junto al Jane Goodall Institute Austria. No es una novedad: duró tres años , de noviembre de 2020 a noviembre de 2023, y la propia iniciativa anunció su conclusión con éxito tres años más tarde. Arnold Schwarzenegger, 38.º gobernador de California entre 2003 y 2011, figura como impulsor a través de su iniciativa climática. La iniciativa lo llama Proyecto Mutuba, y también aparece como Wrapping Nature in Culture.\n\nLa iniciativa planteó el proyecto como respuesta a la deforestación, que amenaza al Mutuba y a la tradición de la tela de corteza, y cita entre sus consecuencias graves la extinción de especies y la contaminación de aguas subterráneas. El Mutuba es una higuera tradicional. Su corteza se cosecha de forma periódica sin dañar el árbol y de ella se obtiene la tela de corteza.\n\nRoberto Gutiérrez, analista de Defensa: \"Los americanos te leen el software de misión del F-35 y saben los planes que tienes con Marruecos o con Argelia\"\n\nAl concluir, la iniciativa contó 15.000 esquejes de Mutuba repartidos entre más de 300 hogares, además de agricultores de diez aldeas formados en silvicultura sostenible, cuidado de los árboles, cosecha y producción de tela de corteza. Entre los objetivos figuraba proteger el hábitat de los chimpancés en el corredor Budongo-Bugoma, ya que el fruto de la higuera es una de sus principales fuentes de alimento. La web de la iniciativa sostiene que restaurar ese hábitat aseguraría parte de su población.\n\nEl corredor Budongo-Bugoma es una zona de estudio con fragmentos de bosque sin protección. Un estudio genético de BMC Ecology, publicado en 2015, analizó 865 muestras fecales en 633 km² e identificó 182 chimpancés distintos. Sus autores estiman entre 256 y 319 chimpancés , frente a unos 70 de una estimación previa basada en nidos.\n\nLos autores creen muy improbable que la diferencia se deba a un aumento de población. Calculan que mejorar el corredor beneficiaría al 30% de la población ugandesa de chimpancés. Budongo y Bugoma albergan aproximadamente una cuarta parte de los unos 5.000 chimpancés de Uganda. Maureen McCarthy, primera autora, afirma en una nota de prensa que \"incluso los hábitats sin protección y degradados pueden tener un alto valor de conservación\".\n\nEl dueño de Parquesur tiene una idea: rastrear lo que llevas puesto con IA para subir su alquiler y sus ventas\n\nLa pérdida de bosque empuja a los chimpancés hacia cultivos y huertos, lo que genera conflicto con las personas. La tela de corteza se hace con la corteza interna del Mutuba ( Ficus natalensis ), que se extrae en la estación lluviosa. La UNESCO la inscribió en 2008 en su lista representativa del patrimonio cultural inmaterial. Su producción se fue apagando con la llegada del algodón en el siglo XIX, introducido por comerciantes árabes, hasta quedar limitada a usos culturales y espirituales, y el propio organismo recoge que se ha impulsado de nuevo en el reino de Buganda.",
+      "source": "Xataka Ciencia · Gemini",
+      "url": "https://www.xatakaciencia.com/biologia/arnold-schwarzenegger-planto-15-000-arboles-uganda",
+      "q": "¿A qué franquicia de videojuegos pertenece el título cancelado 'StarCraft Ghost', cuya versión completa fue recientemente restaurada?",
+      "opts": [
+        "StarCraft",
+        "Warcraft",
+        "Diablo",
+        "Overwatch"
+      ],
+      "ans": 0,
+      "exp": "'StarCraft Ghost' era un esperado juego de acción táctica en tercera persona ambientado en el universo de StarCraft que fue cancelado originalmente por Blizzard."
+    },
     {
       "id": "ai-1798854452761-zdmxz",
       "cat": "Cine & TV",
@@ -2225,73 +2282,9 @@
       ],
       "ans": 0,
       "exp": "Brad Bird, reconocido por su trabajo en Pixar y misiones cinematográficas previas, firmó este ambicioso proyecto de ciencia ficción."
-    },
-    {
-      "id": "ai-1797987411086-m3zyd",
-      "cat": "Ciencia",
-      "date": "2026-12-22T11:19:14.000Z",
-      "headline": "Túneles lunares a 100 metros de profundidad",
-      "text": "Científicos descubrieron un sistema de túneles y cuevas naturales en la Luna ubicados a 100 metros bajo la superficie, ideales para proteger a futuros astronautas de la radiación y temperaturas extremas.",
-      "fullText": "Imagina intentar pasar una noche en la superficie lunar sin un refugio sólido por encima: el termómetro oscila entre los 173 grados bajo cero de la noche y los 127 grados al sol, mientras la radiación espacial y los impactos de micrometeoritos castigan el suelo sin respiro. En ese escenario extremo, dos investigadores de la Universidad de Illinois en Chicago, Juan Manuel Losarcos y Andrew Dombard, han analizado datos orbitales y han identificado cuatro posibles estructuras subterráneas parecidas a túneles a unos 100 metros bajo la superficie de la Luna.\n\nEl trabajo, publicado en la revista científica Icarus , revisa observaciones de la sonda Lunar Reconnaissance Orbiter (LRO) y de la misión GRAIL de la NASA, estas últimas con un modelo de gravedad de alta resolución. Las dos sondas gemelas de GRAIL , llamadas Ebb y Flow, operaron entre 2011 y 2012 midiendo variaciones diminutas en el campo gravitatorio lunar. Como un hueco pesa menos que la roca que lo rodea, deja una merma mínima de gravedad, y esa señal es la que los investigadores localizaron en cuatro formaciones prometedoras en el entorno de Vallis Schröteri, Rima Mairan y Wollaston.\n\nA Europa se le ha ocurrido tirar tres robots a un tubo de lava volcánica y ahora colonizar la Luna o Marte está más cerca\n\nLas cavidades propuestas corresponden a antiguos tubos de lava formados hace miles de millones de años por actividad volcánica. En un proceso similar al de los conductos volcánicos terrestres, una colada de lava fluida enfría su capa externa y forma una costra rígida mientras el magma sigue circulando por el interior; cuando el aporte de lava cesa y el material fundido drena, queda un hueco protegido bajo la roca solidificada.\n\nLos modelos asociados a estas señales sitúan las estructuras a unos 100 metros de profundidad, con anchos de hasta dos kilómetros. Ese tamaño resulta más contenido que el de hipótesis previas basadas en modelos de gravedad más antiguos, que llegaron a plantear tubos de entre 3,5 y nueve kilómetros de ancho. A esa escala la mecánica de rocas ponía pegas: un tubo de unos cuatro kilómetros solo se sostendría con un techo de más de 600 metros de espesor, mucho más que los 100 metros de estos candidatos.\n\nCómo construir paso a paso un bancal elevado para tu huerto urbano usando palets y otros materiales reciclados\n\nEl interés práctico llega mientras la NASA y la agencia espacial china preparan misiones tripuladas a la Luna antes de 2030. Unos 100 metros de roca podrían amortiguar las variaciones térmicas y el impacto de fragmentos, además de una radiación que en superficie va de 200 a 1.000 veces la que recibimos en la Tierra, según las mediciones de la sonda china Chang'e 4.\n\nCon todo, los autores del estudio mantienen la cautela y subrayan que estos cuatro hallazgos son candidatos a túneles de lava, no una confirmación definitiva: una zona fracturada o una bolsa de roca poco densa podrían dejar una señal de gravedad parecida. La NASA ya ha seleccionado, el 30 de septiembre de 2026, una misión llamada GIMLI que estudiará sobre el terreno si un pozo de Marius Hills, en otra región de la Luna, esconde un tubo de lava.",
-      "source": "Xataka Ciencia · Gemini",
-      "url": "https://www.xatakaciencia.com/astronomia/cientificos-encuentran-sistema-tuneles-luna-a-100-metros-superficie",
-      "q": "¿A qué profundidad bajo la superficie lunar se encontró el sistema de túneles naturales?",
-      "opts": [
-        "A 100 metros",
-        "A 10 metros",
-        "A 1 kilómetro",
-        "A 500 metros"
-      ],
-      "ans": 0,
-      "exp": "Estos refugios naturales son clave porque la superficie lunar oscila entre -173 °C y 127 °C, además de recibir constante radiación espacial."
-    },
-    {
-      "id": "ai-1797987411086-ly5ej",
-      "cat": "Cine & TV",
-      "date": "2026-12-22T20:33:31.000Z",
-      "headline": "El documental de 1973 que destruyó a una familia",
-      "text": "El primer reality show de la historia, emitido en 1973 por la cadena PBS para retratar el día a día de una familia estadounidense promedio, terminó fracturando y destruyendo la convivencia familiar.",
-      "fullText": "OpenRouter Introduces \"Verified ZDR\"",
-      "source": "Hacker News · Gemini",
-      "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
-      "q": "¿En qué año se emitió el considerado primer reality show de la historia en la televisión de EE.UU.?,En 1973,En 1985,En 1960,En 1992",
-      "opts": [],
-      "ans": 0,
-      "exp": "El programa 'An American Family' expuso la intimidad de los Loud de forma cruda, un experimento social que terminó con el divorcio de los padres y tensiones insostenibles."
-    },
-    {
-      "id": "ai-1797964683558-jngrf",
-      "cat": "Tech",
-      "date": "2026-12-22T15:58:09.000Z",
-      "headline": "Agente de programación para iPhone",
-      "text": "Cognition ha llevado su agente de inteligencia artificial Devin al iPhone y iPad, permitiendo a los desarrolladores delegar tareas de código, revisar solicitudes y fusionar cambios sin necesidad de estar frente a un ordenador.",
-      "fullText": "Mistral Discovery: Frontier AI in the hands of scientists",
-      "source": "Hacker News · Gemini",
-      "url": "https://mistral.ai/news/mistral-discovery/",
-      "q": "¿Qué dispositivo móvil ha recibido la llegada del agente de IA Devin para programar?",
-      "opts": [
-        "iPhone y iPad",
-        "Samsung Galaxy",
-        "Google Pixel",
-        "Nintendo Switch"
-      ],
-      "ans": 0,
-      "exp": "Devin ahora permite a los desarrolladores gestionar tareas de código directamente desde dispositivos iOS."
     }
   ],
   "seenUrls": [
-    "https://www.xatakaciencia.com/psicologia/david-bueno-neurocientifico-cerebro-esta-atento-a-aprender-idiomas-seis-meses-a-cinco-anos",
-    "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
-    "https://www.espinof.com/actores-y-actrices/robert-niro-a-83-anos-me-levanto-a-5-manana-desayuno-cafe-solo-zumo-naranja-huevos-pan-integral",
-    "https://luxir.org",
-    "https://www.espinof.com/entretenimiento/esta-pelicula-nominada-al-oscar-marco-antes-despues-para-toda-generacion-25-anos-despues-su-magia-sigue-intacta",
-    "https://www.uab.edu/medicine/cinl/images/kfriston_freeenergy_braintheory.pdf",
-    "https://www.makeuseof.com/the-next-version-of-bluetooth-will-stream-video",
-    "https://paul.koeck.dev/writeups/gemini-chat-titles",
-    "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film",
-    "https://www.espinof.com/divulgacion/vengadores-doomsday-caotica-como-su-modelo-produccion-marcado-improvisacion-parones-luchas-actores",
-    "https://www.core77.com/posts/145995/the-load-choker-an-australian-invention-that-makes-tie-down-faster-and-safer",
-    "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls",
     "https://www.espinof.com/actores-y-actrices/scarlett-johansson-confiesa-motivo-que-le-llevo-a-fichar-the-batman-parte-ii-llevaba-mucho-tiempo-intentandolo",
     "https://github.com/wojfil/iskierka",
     "https://www.petervijeh.com/projects/hacks-and-outages",
@@ -2779,6 +2772,18 @@
     "https://openaudible.org",
     "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102",
     "https://media.ccc.de/v/40c3-2663-the-kernel-is-optional-running-wi-fi-drivers-in-userspace",
-    "https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c"
+    "https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c",
+    "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+    "https://www.espinof.com/directores-y-guionistas/javier-calvo-director-bola-negra-recorrimos-espana-todo-equipo-autobus-tratando-encontrar-mejores-localizaciones",
+    "https://www.xatakaciencia.com/biologia/arnold-schwarzenegger-planto-15-000-arboles-uganda",
+    "https://www.muycomputerpro.com/2027/01/02/aws-marketplace-it-index-2026-agentes-ia",
+    "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
+    "https://www.xatakaciencia.com/biologia/margarita-salas-bioquimica-seguir-trabajando-a-80-anos-no-concibo-vida-estar-trabajando-investigando-yendo-todos-dias-al-laboratorio",
+    "https://ghost.hack.build",
+    "https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts",
+    "https://font.subf.dev",
+    "https://simonwillison.net/2027/jan/1/2026-in-llms",
+    "https://journals.sagepub.com/doi/epub/10.1177/0265407518761225",
+    "https://suvirbhargav.github.io/claymaid"
   ]
 }
