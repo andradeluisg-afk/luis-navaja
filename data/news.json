@@ -1,8 +1,84 @@
 {
-  "updatedAt": "2027-01-01T19:19:57.395Z",
+  "updatedAt": "2027-01-02T01:47:32.761Z",
   "provider": "Gemini",
   "model": "gemini-3.5-flash-lite",
   "items": [
+    {
+      "id": "ai-1798854452761-zdmxz",
+      "cat": "Cine & TV",
+      "date": "2026-12-28T19:09:21.000Z",
+      "headline": "El mayor fracaso cinematográfico de James Cameron",
+      "text": "Aunque James Cameron es famoso por reventar la taquilla mundial, su mayor fracaso comercial en cines sirvió como un experimento crucial de efectos visuales que sentó las bases directas para la creación de 'Avatar' y 'Titanic'.",
+      "fullText": "Vim flaw allows Linux, macOS command execution when opening files",
+      "source": "Hacker News · Gemini",
+      "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
+      "q": "¿Qué famosa película de James Cameron funcionó como precedente directo en efectos y tecnología para 'Avatar' a pesar de haber fracasado en cines?",
+      "opts": [
+        "The Abyss",
+        "Piraña II: Los vampiros del mar",
+        "True Lies",
+        "Terminator 3"
+      ],
+      "ans": 0,
+      "exp": "'The Abyss' (Abismo) fue un tropiezo financiero en su estreno, pero su pionera tecnología digital con el alienígena de agua cambió la historia del cine y preparó el camino para 'Titanic' y 'Avatar'."
+    },
+    {
+      "id": "ai-1798854452761-ykkvn",
+      "cat": "Tech",
+      "date": "2027-01-01T21:08:31.000Z",
+      "headline": "Vulnerabilidad en Vim permitía ejecución de comandos",
+      "text": "Un fallo de seguridad en el clásico editor de texto Vim permitía la ejecución remota de comandos en sistemas Linux y macOS simplemente con abrir un archivo manipulado maliciosamente.",
+      "fullText": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach , one where a hacker actually accessed the data.\n\nPlaud is one of the most popular brands of standalone AI voice recorders and notetakers, one that may have recently crossed half a billion dollars in total sales . It sells AI pins and credit-card-shaped recording devices , as well as a new set of AI recording earbuds , and says it has over 3 million users worldwide.\n\nOn December 15th, the company says it detected a \"cybersecurity incident …\n\nRead the full story at The Verge.",
+      "source": "The Verge AI · Gemini",
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "q": "¿Cómo se llamaba el popular editor de texto basado en terminal que presentó una vulnerabilidad permitiendo ejecutar comandos al abrir archivos?",
+      "opts": [
+        "Vim",
+        "Nano",
+        "Emacs",
+        "Sublime"
+      ],
+      "ans": 0,
+      "exp": "Vim, heredero del clásico vi de Unix, sufrió un fallo que comprometía sistemas Linux y macOS mediante el procesamiento inseguro de ciertos archivos."
+    },
+    {
+      "id": "ai-1798854452761-l4gqi",
+      "cat": "Ciencia",
+      "date": "2027-01-01T21:00:51.000Z",
+      "headline": "La vitalidad mental de Rita Levi-Montalcini a los 99 años",
+      "text": "La neuróloga y premio Nobel Rita Levi-Montalcini afirmó con agudeza a sus 99 años que su cerebro funcionaba mejor que cuando era joven, gracias a una vida entera dedicada a la investigación y la estimulación mental.",
+      "fullText": "A sus 72 años, la filmografía de James Cameron está repleta de grandes éxitos de taquilla, pero en su filmografía como director también hay una película que fracasó en cines (como productor tiene más de un batacazo). Sin embargo, fue una obra muy importante dentro de su carrera . La película en cuestión es ' Abyss ' (1989), un precedente directo de ' Avatar ' (2009) que además también fue fundamental a la hora de sacar adelante ' Titanic ' (1997) y que lograse un taquillazo histórico.\n\nEscrita y dirigida por el propio Cameron , 'Abyss' es una aventura en la que un grupo de científicos acude al rescate de un submarino nuclear que ha quedado atrapado en extrañas circunstancias. No tardarán en descubrir que no están solos...\n\n'Abyss' fue una sonada decepción en taquilla ya que apenas ingresó 90 millones de dólares en todo el mundo cuando su presupuesto oscilaba (según la fuente consultada) entre los 45 y los 70 millones. Es la única película de James Cameron que dejó pérdidas económicas en su paso por los cines , algo en lo que seguramente influyó que el montaje estrenado en salas no era el idóneo.\n\nUn montaje fallido y los vínculos con 'Avatar' y 'Titanic'\n\nAquellos que se acercasen a un cine en 1989 encontraron una versión de 139 minutos, pero en 1993 se lanzó un montaje extendido que era lo que a Cameron le hubiese gustado mostrar de entrada. Sin embargo, su contrato le obligaba a rebajar la duración hasta un metraje que no obligase a reducir el número de sesiones en aquel momento, y el resultado fue una película que se resentía especialmente durante su tramo final.\n\nEl final alternativo más delirante de James Cameron: \"No sé qué decir a una mujer que intentó saltar del Titanic cuando no se estaba hundiendo y que después volvió a subirse cuando sí lo hacía\"\n\nA pesar de todo, los fans del director no se olvidaron nunca de la película y siempre la han reivindicado, especialmente tras el éxito de la saga 'Avatar' , que no habría existido sin 'Abyss'. El cineasta Colin Trevorrow ( 'Jurassic World' ) fue más lejos y no sólo la considera un precedente directo sino que llegó a preguntar a James Cameron si ambas películas compartían universo . El cineasta respondió así:\n\n\"Sólo el universo de mi cerebro. Y, obviamente, me encanta la bioluminiscencia. Desde mi más tierna infancia he sentido un profundo asombro y fascinación por todas las maravillas de la naturaleza, tanto por encima como por debajo del agua. Eso es, sin duda, lo que impulsó la creación de Avatar.\"",
+      "source": "Espinof · Gemini",
+      "url": "https://www.espinof.com/directores-y-guionistas/mayor-fracaso-james-cameron-precedente-directo-avatar-esta-espectacular-pelicula-ciencia-ficcion-titanic-seria-peor",
+      "q": "¿A qué edad afirmó la premio Nobel Rita Levi-Montalcini que su cerebro era mejor que cuando era joven?",
+      "opts": [
+        "99 años",
+        "80 años",
+        "70 años",
+        "90 años"
+      ],
+      "ans": 0,
+      "exp": "La científica italiana, galardonada con el Nobel de Medicina, mantuvo una lucidez envidiable hasta edad muy avanzada, visitando Madrid para ser investida doctora honoris causa a los 99 años."
+    },
+    {
+      "id": "ai-1798854452761-yn9jv",
+      "cat": "Tech",
+      "date": "2027-01-01T20:00:47.000Z",
+      "headline": "El recetario clásico 'Joy of Cooking' adaptado a ePub",
+      "text": "El icónico y legendario libro de cocina 'Joy of Cooking' en su edición original de 1931 ha sido adaptado y optimizado en formato ePub para leerse cómodamente en cualquier teléfono o lector de libros electrónicos.",
+      "fullText": "A sus 81 años, Oliver Sacks todavía nadaba alrededor de un kilómetro y medio al día. En febrero de 2015, el neurólogo británico y autor de libros como El hombre que confundió a su mujer con un sombrero recibió una noticia que cambiaría sus planes: el cáncer de ojo que le habían diagnosticado nueve años atrás se había extendido al hígado.\n\nSacks decidió contar lo que estaba viviendo en un artículo publicado en The New York Times . En él también recordó a los amigos y compañeros de su generación que habían fallecido durante los últimos años. Cada una de esas pérdidas le había hecho sentir que desaparecía una parte de su propia vida.\n\nLo que hace irrepetible a cada persona\n\n«Cuando las personas mueren, no pueden ser reemplazadas. Dejan huecos que no se pueden llenar», escribió. Sacks relacionaba esta idea con su propia disciplina, la neurología, pero también con la genética y con la singularidad de las experiencias que acumulamos desde que nacemos.\n\nUn estudio del Hospital público Gregorio Marañón revela que casi la mitad de las adicciones digitales en adolescentes coexisten con dos o más conductas adictivas\n\nResulta curioso leer cuáles eran sus prioridades en aquel momento. Todavía tenía ganas de viajar, varios libros pendientes de terminar y amigos con los que quería pasar más tiempo. En cambio, había decidido que dejaría de dedicar parte de sus noches a ver las noticias en televisión.\n\nEl neurólogo falleció el 30 de agosto de aquel mismo año. En su texto reconocía que tenía miedo a morir, aunque predominaba otro sentimiento: la gratitud . Entre las cosas que agradecía estaban haber tenido la oportunidad de leer, escribir, conocer mundo y, especialmente, haber querido a otras personas y haberse sentido querido.\n\nEn Directo al Paladar | Esta es la receta que me hacía mi abuela para cenar y que hoy preparo para volver a la infancia, un clásico infalible",
+      "source": "Xataka Ciencia · Gemini",
+      "url": "https://www.xatakaciencia.com/psicologia/oliver-sacks-neurologo-cuando-personas-mueren-no-pueden-ser-reemplazadas-dejan-huecos-que-no-se-pueden-llenar",
+      "q": "¿De qué año es la edición histórica del libro de cocina 'Joy of Cooking' que fue adaptada al formato digital ePub para lectores modernos?",
+      "opts": [
+        "1931",
+        "1950",
+        "1920",
+        "1945"
+      ],
+      "ans": 0,
+      "exp": "La edición de 1931 de este clásico culinario estadounidense ahora puede consultarse en dispositivos modernos gracias a su conversión a ePub."
+    },
     {
       "id": "ai-1798831197395-p3dej",
       "cat": "Cine & TV",
@@ -2201,96 +2277,9 @@
       ],
       "ans": 0,
       "exp": "Devin ahora permite a los desarrolladores gestionar tareas de código directamente desde dispositivos iOS."
-    },
-    {
-      "id": "ai-1797964683558-ba9fg",
-      "cat": "IA",
-      "date": "2026-12-22T16:41:50.000Z",
-      "headline": "Menos tráfico web por la IA de Google",
-      "text": "Google ha admitido en documentos internos que sus funciones de búsqueda basadas en inteligencia artificial están reduciendo drásticamente el tráfico web que reciben los editores y sitios web originales.",
-      "fullText": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
-      "source": "TechCrunch AI · Gemini",
-      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-      "q": "Según admisiones de Google, ¿qué efecto están causando sus funciones de búsqueda con IA en los sitios web?",
-      "opts": [
-        "Reducen significativamente su tráfico",
-        "Aumentan sus ingresos por publicidad",
-        "Eliminan la necesidad de usar bases de datos",
-        "Duplican la velocidad de carga"
-      ],
-      "ans": 0,
-      "exp": "Las respuestas directas de la IA hacen que menos usuarios visiten las páginas web de origen."
-    },
-    {
-      "id": "ai-1797964683558-wtnjh",
-      "cat": "Cine & TV",
-      "date": "2026-12-22T13:27:18.000Z",
-      "headline": "La condición de Liam Neeson para 'Venganza 4'",
-      "text": "Liam Neeson descartó protagonizar una cuarta entrega de 'Venganza' (Taken), bromeando con que solo lo haría si los secuestrados fueran los nietos de su personaje, Bryan Mills, ya que la trama original está totalmente agotada.",
-      "fullText": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable , Google representatives Vinod Muralidhar and Mike Hansen said that \"far fewer people\" are clicking through to the sources cited by AI answer engines, and that most websites were never built to handle this scenario.\n\nFor twenty-five years, the contract between websites and crawlers was simple: a bot indexes your HTML, ranks it against competitors, and hands a human ten blu …\n\nRead the full story at The Verge.",
-      "source": "The Verge AI · Gemini",
-      "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-      "q": "¿A qué edad se convirtió Liam Neeson en una gran estrella global del cine de acción?",
-      "opts": [
-        "A los 54 años",
-        "A los 30 años",
-        "A los 40 años",
-        "A los 65 años"
-      ],
-      "ans": 0,
-      "exp": "Neeson reinventó su carrera como héroe de acción en 2002 con 54 años gracias a la película dirigida por Pierre Morel."
-    },
-    {
-      "id": "ai-1797964683558-syhu4",
-      "cat": "Ciencia",
-      "date": "2026-12-22T18:31:12.000Z",
-      "headline": "Búho frena centro de datos en Noruega",
-      "text": "Un proyecto para construir un centro de datos destinado a inteligencia artificial valorado en 2.400 millones de euros fue suspendido en Noruega tras descubrirse en la zona un búho en peligro de extinción.",
-      "fullText": "Pasan los años y sigue resultando fascinante mirar atrás y comprobar cómo un actor como Liam Neeson terminó convirtiéndose en una de las grandes estrellas del cine de acción con 54 años . Fue en el año 2002, cuando el cineasta francés Pierre Morel convirtió al actor en el agente especial Bryan Mills, cuyas \"habilidades específicas\" convirtieron 'Venganza' en un auténtico jolgorio para los fans de la acción.\n\nDesde entonces, además de convertirse en uno de los hombres de confianza para Jaume Collet-Serra en thrillers como 'Sin identidad' , 'Non Stop' , 'El pasajero' o 'Una noche para sobrevivir' —todos ellos de lo más apetecibles con sus peculiares miradas al cine de referentes como Hitchcock o Walter Hill—, Neeson repitió como Mills en dos secuelas de la mencionada 'Venganza' que no estuvieron a la altura de la original.\n\n\"Querían que hiciera una con Jackie Chan\". Liam Neeson, sobre la única película de acción que ha rechazado en toda su carrera\n\nAhora, cuando se cumplen 11 años del estreno de 'V3nganza' , el irlandés ha confirmado que la idea de hacer una 'Veng4nza' está totalmente descartada . Ha sido durante una entrevista con The Direct , en la que ha explicado que el motivo que deja fuera de la ecuación una cuarta parte es, simple y llanamente, el agotamiento de la trama.\n\nNo, no ha habido ninguna conversación. Creo que, tal vez, hemos agotado la trama. ¿Sabes a qué me refiero? Maggie Grace, una actriz maravillosa que interpretó a mi hija, ahora tiene dos hijos. Así que, a menos que tenga que ver con el secuestro de mi nieto, no lo creo. Creo que ya lo hemos agotado.\n\nNeeson, que ya dejó clara su intención de dejar atrás las ensaladas de tiros y tortas en 2024, asegurando que a sus 72 primaveras \"tiene que terminar en algún momento\" porque \"no puedes engañar al público\", además de la continuación de la inesperadamente solvente 'Ice Road' , ha estrenado este mismo año 'La mangosta' y 'Operación Teherán'. Parece que, después de todo, la acción no entiende de edades .\n\nEn Espinof | Las 35 mejores películas de acción de la historia\n\nEn Espinof | \"Le supliqué al director si podía eliminarla\". Liam Neeson admite que se avergüenza de una de las mejores escenas de su carrera",
-      "source": "Espinof · Gemini",
-      "url": "https://www.espinof.com/actores-y-actrices/liam-neeson-descarta-cuarta-parte-venganza-a-no-ser-que-secuestrados-sean-nietos-bryan-mills-hemos-agotado-trama",
-      "q": "¿Qué animal provocó la suspensión de un centro de datos de 2.400 millones de euros en Noruega?",
-      "opts": [
-        "Un búho en peligro de extinción",
-        "Un oso pardo siberiano",
-        "Una especie rara de lince",
-        "Un castor protegido"
-      ],
-      "ans": 0,
-      "exp": "El hallazgo de un búho protegido detuvo la macroinfraestructura tecnológica para proteger la fauna local."
-    },
-    {
-      "id": "ai-1797964683558-d4fu2",
-      "cat": "Tech",
-      "date": "2026-12-22T17:15:08.000Z",
-      "headline": "Récord histórico en servidores",
-      "text": "El mercado mundial de servidores disparó sus ingresos hasta alcanzar la cifra récord de 227.600 millones de dólares en el tercer trimestre de 2026, impulsado mayoritariamente por la demanda tecnológica.",
-      "fullText": "El debate sobre cuánto espacio le queda a la fauna salvaje cuando crece la infraestructura digital suele sonar a conflicto teórico hasta que choca con una obra concreta. En Noruega, el proyecto de un centro de datos para inteligencia artificial valorado en 2,4 mil millones de euros ha quedado en pausa después de que el Estado anulara el trámite urbanístico que lo permitía, en una zona donde vecinos y ecologistas alertan de la presencia de una rapaz nocturna amenazada.\n\nLa promotora británica GreenScale , respaldada por más de 1,4 mil millones de euros de financiación de la firma alemana DTCP, planeaba levantar el complejo Tonstad Datapark en Sirdal, uno de los polos hidroeléctricos más relevantes del sur de Noruega. Aunque los responsables locales apoyaban la iniciativa, el representante de la administración estatal en la región de Agder anuló el 10 de noviembre la modificación del plan urbanístico que permitía el centro de datos, al considerar que debía tramitarse por la vía ordinaria y no por el procedimiento simplificado que usó el municipio, y que faltaba la evaluación de impacto exigida.\n\nEl gran desplazamiento de los centros de datos en Europa: están dejando el centro para acudir a la periferia del continente\n\nEn Noruega, el búho real ( Bubo bubo ), considerado la especie de búho más grande de Europa, está catalogado como especie en peligro de extinción. A simple vista, llama la atención por sus ojos de un naranja intenso y por los penachos de plumas que recuerdan a orejas. Según detalla The Peregrine Fund , sus poblaciones cayeron con fuerza durante la primera mitad del siglo XX a causa de la caza y el envenenamiento, y aunque las medidas de conservación ayudaron a su recuperación en Europa, la electrocución y los atropellos siguen siendo amenazas para la especie.\n\nLos cargos políticos locales habían impulsado esa aprobación bajo el argumento de que los terrenos estaban reservados para uso industrial desde 2013, con margen para albergar centros de datos. Frente a ese respaldo institucional, los vecinos alertaron sobre el ruido, el consumo de recursos y el calor generado por el recinto, y los grupos ecologistas sostuvieron que no se evaluó bien el impacto sobre la fauna local, incluido el hubro , nombre con el que se conoce a este búho en Noruega. Entre las alegaciones que recoge la resolución figura que se han registrado ejemplares en la zona y que el ave está gravemente amenazada, pero el texto no entra a valorar esa presencia y se centra en el procedimiento seguido y en la falta de evaluación de impacto.\n\nEn 2016, Suecia trasladó toda una ciudad en lugar de cerrar su mina. Literalmente, levantó sus edificios para colocarlos a tres kilómetros de distancia\n\nLos dirigentes locales mantienen que la biodiversidad no sufre un impacto significativo y se apoyan en un estudio ornitológico independiente de tres semanas, presentado en marzo de 2025, que no detectó actividad del ave en el emplazamiento. Desde GreenScale, un portavoz aseguró que la compañía mantiene su compromiso con el proyecto y que Tonstad Datapark cumplirá todos los procedimientos exigidos. Para seguir adelante, el municipio deberá decidir si pide una nueva aprobación, que tendría que pasar por la vía ordinaria, con estudios de impacto y consulta pública, lo que podría retrasar las obras varios meses.\n\nFoto | Adrian Pingstone vía Wikimedia Commons",
-      "source": "Xataka Ciencia · Gemini",
-      "url": "https://www.xatakaciencia.com/biologia/suspendido-noruega-proyecto-centro-datos-2-400-millones-euros-identificarse-zona-buho-peligro-extincion",
-      "q": "¿A cuánto ascendieron los ingresos globales del mercado de servidores en el tercer trimestre de 2026?",
-      "opts": [
-        "227.600 millones de dólares",
-        "50.000 millones de dólares",
-        "500.000 millones de dólares",
-        "10.000 millones de dólares"
-      ],
-      "ans": 0,
-      "exp": "Según datos de IDC, este mercado experimentó un crecimiento interanual sin precedentes del 97,3%."
     }
   ],
   "seenUrls": [
-    "https://www.espinof.com/anime/temporada-4-jujutsu-kaisen-desvela-nuevo-vistazo-explosivo-parte-2-culling-game-sera-uno-mayores-eventos-anime-2027",
-    "https://www.xatakaciencia.com/biologia/hallazgo-ambar-53-millones-anos-resulta-ser-nueva-especie-escarabajo",
-    "https://www.muycomputerpro.com/2026/12/18/proart-gr1x-mini-pc-ia-agentica-asus-llega-espana",
-    "https://www.dcaulfield.com/memorisation-chatgpt",
-    "https://github.com/deepseek-ai/3fs",
-    "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails",
-    "https://www.espinof.com/animacion/he-visto-desmadre-granja-hay-detalle-que-no-tiene-ningun-sentido-pelicula-andy-serkis-no-puedo-dejar-pensar",
-    "https://www.xatakaciencia.com/salud/hemos-estado-midiendo-mal-muerte-ciencia-cree-nuestra-fecha-caducidad-biologica-hereditaria-que-creiamos",
-    "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
-    "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld",
-    "https://www.espinof.com/estrenos/oficial-vengadores-doomsday-supera-a-spider-man-brand-new-day-consigue-mejor-estreno-historia-cines-estados-unidos",
     "https://www.xatakaciencia.com/psicologia/david-bueno-neurocientifico-cerebro-esta-atento-a-aprender-idiomas-seis-meses-a-cinco-anos",
     "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
     "https://www.espinof.com/actores-y-actrices/robert-niro-a-83-anos-me-levanto-a-5-manana-desayuno-cafe-solo-zumo-naranja-huevos-pan-integral",
@@ -2779,6 +2768,17 @@
     "https://www.espinof.com/netflix/ano-despues-se-estrena-netflix-version-definitiva-sus-mejores-peliculas-terror-ciencia-ficcion",
     "https://www.xatakaciencia.com/programacion/cofundador-anthropic-asegura-que-comenzo-singularidad-etapa-que-seres-humanos-no-pueden-seguir-ritmo-ia",
     "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply",
-    "https://www.espinof.com/listas/peliculas-esperadas-2027"
+    "https://www.espinof.com/listas/peliculas-esperadas-2027",
+    "https://github.com/vim/vim/security/advisories/ghsa-f7c2-f595-5frh",
+    "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+    "https://www.espinof.com/directores-y-guionistas/mayor-fracaso-james-cameron-precedente-directo-avatar-esta-espectacular-pelicula-ciencia-ficcion-titanic-seria-peor",
+    "https://www.xatakaciencia.com/psicologia/oliver-sacks-neurologo-cuando-personas-mueren-no-pueden-ser-reemplazadas-dejan-huecos-que-no-se-pueden-llenar",
+    "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader",
+    "https://www.xatakaciencia.com/salud/rita-levi-montalcini-premio-nobel-medicina-mi-cerebro-casi-cien-anos-mejor-que-cuando-era-joven",
+    "https://arxiv.org/abs/2612.49265",
+    "https://openaudible.org",
+    "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102",
+    "https://media.ccc.de/v/40c3-2663-the-kernel-is-optional-running-wi-fi-drivers-in-userspace",
+    "https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c"
   ]
 }
